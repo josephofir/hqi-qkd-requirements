@@ -1,0 +1,14 @@
+PREFIX hqi: <http://example.org/hqi#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?facet ?category (COUNT(DISTINCT ?question) AS ?count) WHERE {
+  ?question a hqi:PrimaryPrompt ;
+            hqi:role "System Architects" ;
+            hqi:stage "Analysis" ;
+            hqi:elicits ?topic .
+  ?topic a ?category .
+  ?category rdfs:subClassOf ?facet .
+  ?facet rdfs:subClassOf hqi:Requirement .
+}
+GROUP BY ?facet ?category
+ORDER BY ?facet ?category

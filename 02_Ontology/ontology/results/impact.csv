@@ -1,0 +1,51 @@
+scope,class,rows_scanned,candidate_count,ids
+direct,BlockchainIntegration,47,12,Q11 Q12 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q41 Q45
+direct,CloudIoTIntegration,47,5,Q26 Q28 Q29 Q30 Q38
+direct,Compliance,47,0,
+direct,DataIntegrityDesign,47,0,
+direct,Distance,47,1,Q46
+direct,IntegrationArchitecture,47,10,Q01 Q03 Q09 Q11 Q15 Q16 Q22 Q25 Q40 Q41
+direct,InteroperabilityQuality,47,1,Q47
+direct,KeyManagement,47,13,Q06 Q07 Q10 Q14 Q17 Q20 Q21 Q28 Q32 Q33 Q34 Q43 Q44
+direct,KeyManagementSystemDesign,47,2,Q07 Q43
+direct,Latency,47,2,Q44 Q46
+direct,PhysicalLayerDesign,47,3,Q16 Q45 Q47
+direct,Privacy,47,0,
+direct,QuantumChannelParameters,47,0,
+direct,QuantumThreatProtection,47,6,Q06 Q27 Q30 Q36 Q38 Q41
+direct,Resilience,47,2,Q07 Q19
+direct,ResourceUtilization,47,1,Q28
+direct,Scalability,47,4,Q32 Q33 Q42 Q45
+direct,SecureKeyRate,47,0,
+direct,Security,47,13,Q02 Q12 Q13 Q18 Q20 Q26 Q29 Q30 Q31 Q34 Q35 Q37 Q40
+direct,StakeholderCommunication,47,2,Q04 Q05
+direct,SystemArchitecture,47,5,Q08 Q13 Q17 Q39 Q42
+direct,SystemInteroperability,47,1,Q15
+direct,Throughput,47,2,Q44 Q47
+direct,TrustModelArchitecture,47,4,Q24 Q38 Q39 Q42
+direct,Usability,47,0,
+one conflict,BlockchainIntegration,47,12,Q11 Q12 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q41 Q45
+one conflict,CloudIoTIntegration,47,5,Q26 Q28 Q29 Q30 Q38
+one conflict,Compliance,47,0,
+one conflict,DataIntegrityDesign,47,0,
+one conflict,Distance,47,1,Q46
+one conflict,IntegrationArchitecture,47,10,Q01 Q03 Q09 Q11 Q15 Q16 Q22 Q25 Q40 Q41
+one conflict,InteroperabilityQuality,47,1,Q47
+one conflict,KeyManagement,47,13,Q06 Q07 Q10 Q14 Q17 Q20 Q21 Q28 Q32 Q33 Q34 Q43 Q44
+one conflict,KeyManagementSystemDesign,47,2,Q07 Q43
+one conflict,Latency,47,2,Q44 Q46
+one conflict,PhysicalLayerDesign,47,3,Q16 Q45 Q47
+one conflict,Privacy,47,0,
+one conflict,QuantumChannelParameters,47,0,
+one conflict,QuantumThreatProtection,47,6,Q06 Q27 Q30 Q36 Q38 Q41
+one conflict,Resilience,47,2,Q07 Q19
+one conflict,ResourceUtilization,47,1,Q28
+one conflict,Scalability,47,4,Q32 Q33 Q42 Q45
+one conflict,SecureKeyRate,47,13,Q02 Q12 Q13 Q18 Q20 Q26 Q29 Q30 Q31 Q34 Q35 Q37 Q40
+one conflict,Security,47,13,Q02 Q12 Q13 Q18 Q20 Q26 Q29 Q30 Q31 Q34 Q35 Q37 Q40
+one conflict,StakeholderCommunication,47,2,Q04 Q05
+one conflict,SystemArchitecture,47,5,Q08 Q13 Q17 Q39 Q42
+one conflict,SystemInteroperability,47,10,Q01 Q03 Q09 Q11 Q15 Q16 Q22 Q25 Q40 Q41
+one conflict,Throughput,47,2,Q44 Q47
+one conflict,TrustModelArchitecture,47,4,Q24 Q38 Q39 Q42
+one conflict,Usability,47,0,

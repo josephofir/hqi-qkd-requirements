@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HQI | Evidence and instrument</title>
+<style>
+ *{box-sizing:border-box}
+ body{margin:0;background:#f3f6f7;color:#182f3e;font:16px/1.55 system-ui,sans-serif}
+ main,header>div,nav>div,footer{max-width:1080px;padding:0 32px;margin:auto}
+ header{background:#132d3f;color:#fff;padding:24px 0}
+ header p{margin:0;color:#b8d7dc;font:600 .76em/1.6 system-ui;letter-spacing:.12em;text-transform:uppercase}
+ h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.2;text-wrap:balance;break-after:avoid}
+ h1{margin:.25em 0;font-size:clamp(1.9rem,4vw,2.5rem)}
+ h2{font-size:1.75em;padding-top:.6em;margin-top:1.15em;border-top:2px solid #a6c4ca}
+ h3{font-size:1.3em;margin-bottom:.4em;color:#144d60}
+ nav{background:white;border-bottom:1px solid #c4d5dc}nav>div{display:flex;gap:22px;flex-wrap:wrap}
+ nav a{padding:12px 0;border-bottom:3px solid transparent;text-decoration:none;font-weight:600;font-size:.9rem}
+ nav a[aria-current]{border-color:#087274;color:#132d3f}
+ main{padding-top:20px;padding-bottom:24px}
+ a{color:#005b6d;text-underline-offset:3px;overflow-wrap:anywhere}
+ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #378a95;outline-offset:4px}
+ p{margin:.55em 0 1em}
+ .rich{max-width:850px}
+ blockquote{margin:1em 0;border-left:4px solid #287d82;padding:5px 16px;background:#e5eff1}blockquote p{margin:0}
+ table{border-collapse:collapse;border-bottom:1px solid #c6d8de;width:100%;font-size:.91em;background:white}
+ td,th{padding:10px 12px;vertical-align:top;text-align:left}
+ tbody tr{border-top:1px solid #d5e0e4}thead{background:#224359;color:#fff}
+ code{font-size:.96em}pre{padding:.85em 1em;background:#e0eaed;white-space:pre-wrap;overflow-wrap:anywhere}
+ .filters{display:flex;align-items:end;gap:14px;flex-wrap:wrap;padding:14px 0 8px}
+ .filters label{display:block;flex:1 1 180px;font-size:.83em;font-weight:600}
+ input,select,button{display:block;margin-top:5px;height:42px;border-radius:4px;border:1px solid #95b0b7;background:#fff;padding:7px 9px;font:normal 15px/1.3 system-ui;color:#153445}
+ input,select{width:100%}
+ button{cursor:pointer;background:#0e5966;color:white;padding:7px 16px}
+ .result{font-size:.88em;color:#2e6271}
+ .listing{border-top:1px solid #abc5cc;margin-top:1em}
+ article{padding:16px 16px 14px 16px;border-bottom:1px solid #c7d9dc;display:grid;grid-template-columns:58px 1fr;background:white;gap:12px;break-inside:avoid}
+ [hidden]{display:none!important}
+ article:target{border-left:5px solid #067278;background:#edf9f8}
+ article p{margin:0 0 .3em}
+ .metadata{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:.83rem;color:#405f68}
+ .qid{font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums}
+ .follow{background:#e7f1f2}
+ .archived{font:1.13rem/1.45 Georgia,serif}
+ details{margin:12px 0}summary{cursor:pointer;font-weight:600;color:#125764}
+ .tableview{overflow-x:auto}.tableview table{min-width:650px;font-size:.86em}
+ .tableview th{white-space:nowrap}
+ .tableview tbody td{overflow-wrap:anywhere}
+ .tableview td span{display:block;font-size:.8rem;margin-top:.33em;color:#496471}
+ .note{color:#425f6b;font-size:.92em}
+ footer{border-top:1px solid #a6c4ca;padding:16px 32px;font-size:.9em;color:#3b5e6d}
+ .jump{display:flex;gap:8px 20px;flex-wrap:wrap;font-size:.91em}
+ .jump a{text-decoration:underline;text-underline-offset:3px}
+ @media screen and (max-width:700px){main,nav>div,header>div,footer{padding-left:15px;padding-right:15px}nav>div{gap:4px 16px}nav a{padding:7px 0;font-size:.85em}.filters{gap:8px}.filters label{flex-basis:100%}article{grid-template-columns:40px 1fr;gap:5px;padding:12px 10px}.archived{font-size:1.06rem}.tableview table{min-width:0}.tableview thead{display:none}.tableview tbody td,.tableview tbody tr{display:block}.tableview tbody td{padding:4px 10px}.tableview tbody tr{padding:8px 0}.tableview tbody td::before{content:attr(data-label) " ";font-weight:700;color:#114b5f;font-size:.83em}.rich table{font-size:.8em}.rich td,.rich th{padding:8px 5px}}
+ @media print{body{background:white;font-size:10pt}p{widows:3;orphans:3;break-inside:avoid}h3{break-after:avoid}.listing{margin-top:.5em}header,nav,main,footer{margin:0;padding:0;color:#111;background:white}header p,footer{color:#444}nav,.filters,button,.jump{display:none}header>div{padding:0}.rich{max-width:none}h1{font-size:20pt}h2{font-size:16pt}h3{font-size:14pt}tr,article{break-inside:avoid}thead{color:#182f3e;background:#e5edee}a{color:inherit}.archived{font-size:11pt}article{padding:8px 6px;grid-template-columns:35px 1fr}.metadata{font-size:9.25pt}.tableview{overflow:visible}.tableview table{min-width:0}.tableview td,.tableview th{padding:6px 3px}.tableview td span{font-size:8pt}}
+ </style></head>
+<body id="top"><header><div><p>Holistic Quantum Integration &nbsp; / &nbsp; Study material</p><h1>Evidence and instrument</h1></div></header><nav aria-label="Supplement"><div><a href="index.html" aria-current="page">Evidence guide</a><a href="instrument.html" >Questionnaire</a><a href="register.html" >Source records</a><a href="../ontology/index.html" >Ontology explorer</a></div></nav>
+<main><div class="rich"><div class="jump"><a href="#questionnaire">Questionnaire</a><a href="#search-provenance">Search provenance</a><a href="#record-reconciliation">Record reconciliation</a><a href="#coding-and-analytical-bounds">Coding and analytical bounds</a><a href="#comparison-of-the-two-thematic-summaries">Theme comparison</a><a href="#reproduction">Reproduction</a></div>
+<p>The evidence files document the original HQI instrument and the sources used to develop it. The analysis distinguishes the wording of the questions, the classification of source records and the frequencies reported in the original synthesis. The comparisons below assess how differences between the available records affect interpretation of the results.</p>
+<h3 id="historical-sources">Historical sources</h3>
+<p>Appendices D, E and F in this guide refer to the archived document <em>HQI Supplementary</em>. They contain the questionnaire, candidate questions with source labels, and search account respectively. The report <em>Thematic Analysis</em> has its own appendix numbering, which the comparison of theme frequencies identifies separately. Each reference to a historical table or appendix identifies its source independently of the accompanying article.</p>
+<p><a href="instrument.html">Questionnaire</a> · <a href="instrument.csv">Primary prompts and follow-ups</a> · <a href="prompt_history.csv">Prompt history</a> · <a href="coverage.csv">Coverage matrix</a> · <a href="records.csv">Record comparison</a> · <a href="locators.csv">Source locators</a></p>
+<h2 id="questionnaire">Questionnaire</h2>
+<h3 id="archived-instrument">Archived instrument</h3>
+<p>The <a href="instrument.html">questionnaire</a> reproduces Appendix D of <em>HQI Supplementary</em>, preserving its examples and follow-up passages. Its role assignments describe the intended audience for each question in the instrument. The analysis uses these assignments to examine how filtering by role affects the range of available questions.</p>
+<p>The primary identifiers Q01–Q47 follow the order of the question paragraphs across eight sections. Four passages marked “Follow-up” receive identifiers F01–F04 separately so that repeated questions remain visible. The security and performance sections repeat the same central trade-off question with different parenthetical text. Counting the labelled paragraphs gives a consistent basis for comparing these occurrences.</p>
+<p><a href="instrument.csv">Instrument data</a> retain the question text, section facet and stakeholder assignments in distinct fields. The role field follows each item’s explicit assignment wherever the questionnaire supplies one. The remaining assignments follow section headings, with typography and capitalisation standardised across role names. The source paragraph counts top-level paragraphs from one, including the document title and empty paragraphs.</p>
+<p>The earlier <em>Annex 1</em> workbook supplies a stage for each primary prompt at the corresponding position. The column named <code>annex_row</code> identifies the worksheet number and objective cell within that workbook. Worksheet one contains general project questions and worksheet two contains category-specific questions. The stage labels describe those earlier worksheets, with 46 analysis entries and one elicitation entry. Blank stage and worksheet fields designate the follow-up passages drawn directly from Appendix D.</p>
+<h3 id="candidate-history">Candidate history</h3>
+<p><a href="prompt_history.csv">Prompt history</a> compares the candidate questions in the final column of Appendix E with objectives in the <em>Annex 1</em> workbook. The comparison uses Unicode case folding, NFKD decomposition and retention of alphanumeric characters. Forty-six candidate prompts match a workbook objective under this rule, including the earlier MACsec wording at E11. The healthcare question E45 shares its focus on operational drivers with the broader formulation in Q03. Candidate E51 addresses deployment barriers separately and therefore retains its own position in the history.</p>
+<p>The workbook and Appendix D preserve the same ordered sequence of 47 primary topics. Under the same normalisation rule, two prompts retain identical wording and 45 show revisions. An earlier summary entitled <em>QKD Integration Question Set Development and Validation Process</em> reports 46 items after four exclusions from an initial pool of 50. The analysis uses the 47 primary prompts common to the final instrument and the workbook.</p>
+<h3 id="use-in-a-new-interview">Use in a new interview</h3>
+<p>Several archived prompts assume a technical benefit or a particular prior deployment. For example, Q29 invites a claim concerning cloud infrastructure that requires independent technical evidence. The following neutral follow-up supports prospective use and remains separate from the archived instrument.</p>
+<blockquote>
+<p>Which system component changes, what evidence supports that change, and which risks remain within the original trust boundary?</p>
+</blockquote>
+<p>Role assignments overlap because multiple specialists may contribute to a single answer. The system architect role occurs on 44 primary prompts, security experts on 18 and network engineers on seven. These counts measure the reach of role filters, while observed interviewing effort requires separate measurement.</p>
+<h2 id="search-provenance">Search provenance</h2>
+<p>The original manuscript dates the search to 1 July 2025 and identifies IEEE Xplore, Google Scholar, Scite.ai and selected vendor materials. Its example query combines the QKD concept with alternative terms for integration, deployment, networks, blockchain and cloud services.</p>
+<pre class="text"><code>(&quot;quantum key distribution&quot; OR QKD) AND
+(integration OR deployment OR network OR blockchain OR cloud)</code></pre>
+<p>The scope prioritises English-language evidence concerning integration with classical infrastructure, key management, cloud services or blockchain systems. The selection criteria emphasise design guidance, evidence from implementation and specific integration constraints. The archived scoring register also contains contextual sources covering adjacent technologies and governance.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Source</th>
+<th style="text-align: right;">Reported hits after date filter</th>
+<th style="text-align: left;">Reported boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">IEEE Xplore</td>
+<td style="text-align: right;">2,636</td>
+<td style="text-align: left;">Title, abstract and keywords</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Google Scholar</td>
+<td style="text-align: right;">≈17,400</td>
+<td style="text-align: left;">First 500 results by relevance</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Scite.ai</td>
+<td style="text-align: right;">49</td>
+<td style="text-align: left;">Metadata</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Vendor material</td>
+<td style="text-align: right;">≈200</td>
+<td style="text-align: left;">Selected technical sources</td>
+</tr>
+</tbody>
+</table>
+<p>The arithmetic sum of the displayed estimates is approximately 20,285 hits before allowing for overlap. Substituting the reported Google Scholar screening boundary gives approximately 3,385 potential records across sources before overlap. Both calculations describe retrieval boundaries and leave the number of distinct screened records undetermined.</p>
+<p>Appendix F of <em>HQI Supplementary</em> gives approximately 20,300 as both the initial estimate and the deduplicated count. The original manuscript describes normalisation of titles, author names and identifiers together with the inspection of near duplicates. The earlier protocol in <em>PRISMA Analysis</em> describes a January–June 2025 search, an initial estimate of 25,900 records, 54 full texts, six exclusions and 48 retained entries. The earlier protocol specifies one screener, while the original manuscript describes two researchers. The authors confirm that they screened titles and abstracts independently and then compared their inclusion decisions.</p>
+<p>Both accounts report 48 retained records, which define the denominator for the documentary trade-off analysis. The retained records leave both the number of unique records screened and the extent of overlapping screening uncertain. Estimating agreement before comparison would require the independent decisions for each shared record.</p>
+<h2 id="record-reconciliation">Record reconciliation</h2>
+<p><a href="records.csv">The register</a> places the two archival label sets side by side by their shared numerical positions. The first set contains the row number, title label, year, domain and score from <em>PRISMA Evidence</em>. The second set preserves the title label, year and priority from Appendix E of <em>HQI Supplementary</em>. Original labels serve as transcription data, including abbreviated titles and possible transcription errors. The matching procedure treats a shared position as a comparison key and requires independent evidence for article identity.</p>
+<p>The normalised labels in Appendix E agree with all 48 retained labels in the <em>SLR</em> workbook. Only ten of those labels agree with the labels in the separate <em>PRISMA Evidence</em> register under the same textual rule. Seven positions agree on both label and year, while 28 show different recorded years. Label differences include both minor wording changes and assignments to substantively different topics. Consequently, the candidate history uses Appendix E for prompt text and the score analysis uses <em>PRISMA Evidence</em> for quality categories.</p>
+<p><a href="locators.csv">Source locators</a> provide independent lookup links for investigating the scoring register and its available excerpts. Title lookups point to matching titles, while label variants cover abbreviations, subtitles and appended date text. The comparison at position 11 concerns the product title alone, irrespective of edition or pagination. At positions 33 and 38, the lookup follows distinctive LACChain and Origami evidence excerpts because the registered titles differ. The corresponding articles are <a href="https://doi.org/10.1038/s41598-023-32701-6">Quantum-resistance in blockchain networks</a> and <a href="https://doi.org/10.1109/ACCESS.2021.3085413">Origami Store</a>. These links explain the basis for each comparison and preserve the distinction between finding a related publication and identifying the edition originally assessed.</p>
+<h3 id="scoring-conventions">Scoring conventions</h3>
+<p>The three-point rubric in the scoring workbook describes the type of support associated with a record. Score three denotes deployment or testing with stakeholder or organisational context, score two denotes partial validation of a design, and score one denotes conceptual material. These values preserve historical scoring judgements across a heterogeneous collection of sources. The register contains 26 entries at score three, 14 at score two and eight at score one. Appendix E uses a separate relevance priority, with 37 of 48 entries reaching seven or higher. That priority describes the initial prompt pool and remains distinct from the evidence rubric.</p>
+<h2 id="coding-and-analytical-bounds">Coding and analytical bounds</h2>
+<p><a href="counts.csv">Reported counts</a> reproduce Tables 2 and 3 of the original HQI manuscript, with separate units and denominators. The report <em>Thematic Analysis</em> describes one evidence statement from each of 26 highly scored records. The report describes how a single analyst coded the extracted statements and developed the themes. <a href="coding_examples.csv">Three coding examples</a> reproduce the initial codes and assignments in Appendix A of that report. Each example summarises the assigned topic and identifies the corresponding extraction by content.</p>
+<p>The report <em>Trade-offs</em> describes single-reviewer summative coding across the wider set of 48 records. Its frequency table agrees with all eight counts in the original manuscript. Each document contributes at most once per category and may contribute to several categories.</p>
+<h3 id="comparison-of-the-two-thematic-summaries">Comparison of the two thematic summaries</h3>
+<p>Section 4 of <em>Thematic Analysis</em> reports the same five frequencies as the original HQI manuscript. Summing the six rows in the <a href="thematic_domains.csv">domain breakdown</a> from Appendix E.2 of <em>Thematic Analysis</em> gives different totals for every theme. The two summaries describe 26 statements each and support multiple assignments per statement.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Theme</th>
+<th style="text-align: right;">Main summary</th>
+<th style="text-align: right;">Sum by domain</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">T1 · Standardisation and integration complexity</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">21</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">T2 · Deployment validation</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">T3 · Performance and security</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">T4 · Integration architecture</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">T5 · Domain-specific patterns</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">13</td>
+</tr>
+</tbody>
+</table>
+<p>Standardisation and deployment validation are the two most frequent themes in both summaries, although their order changes. The analysis treats these themes jointly and attributes each frequency to its respective source. The comparison of domains below also shows why equal totals alone provide limited evidence of a shared set of statements.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Domain</th>
+<th style="text-align: right;">Score-three records</th>
+<th style="text-align: right;">Statements in the domain breakdown</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Infrastructure</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Blockchain</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">QKD</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MACsec</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Software-defined networking</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Other domains</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Total</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">26</td>
+</tr>
+</tbody>
+</table>
+<p>The first column of counts uses the domain assignments in the <a href="records.csv">scoring register</a>. The second uses the six domain labels from the thematic report, expanding SDN for readability. Appendix E.1 of <em>Thematic Analysis</em> gives individual theme assignments for seven statements, limiting reconciliation across all 26 positions. The calculations therefore keep the two summaries separate and quantify the consequences of each reported distribution.</p>
+<h3 id="feasible-intersections">Feasible intersections</h3>
+<p><a href="overlap.csv">Pairwise bounds</a> quantify the possible intersection of any two categories sharing an analytical unit. If A and B are their counts among N units, the smallest possible overlap is max(0, A + B − N) and the largest is min(A, B). These are combinatorial bounds under the reported marginal counts and a common universe of coded units. Each interval describes a separate pair and leaves the joint arrangement of all categories open.</p>
+<p>The main summary permits 19 to 22 statements to cover both standardisation and deployment validation. The domain breakdown separately permits 20 or 21 such statements when the feasible intersections are calculated within each domain and then summed. Both ranges describe possible joint counts conditional on the corresponding summary. The two largest trade-off categories permit any joint count from zero through 21 documents. These intervals describe documentary overlap and leave causal relationships to separate investigation.</p>
+<h3 id="temporal-sensitivity">Temporal sensitivity</h3>
+<p>The working date fields place <a href="https://grouper.ieee.org/groups/802/1/files/public/docs2006/af-weis-key-management-lks-051506.pdf">position 15</a> in 2006 and <a href="https://doi.org/10.1088/2058-9565/aabc6b">position 51</a> in 2018. Retaining only years from 2019 through 2025 in that field leaves 46 records, including 25 with score three. A second scenario also removes position 12 because the <a href="https://developers.redhat.com/blog/2016/10/14/macsec-a-different-solution-to-encrypt-network-traffic">matching Red Hat article</a> first appeared in 2016 and received an update in 2024. This additional check leaves 45 records under a first-publication convention for that article. Both scenarios hold other archived assignments fixed and address only the stated date discrepancies.</p>
+<p><a href="sensitivity.csv">Deletion bounds</a> assume that the main summary counts correspond to the scored register and that each score-three record contributed one thematic unit. Removing k eligible units from N units with c positive codes leaves between max(0, c − k) and min(c, N − k) positive codes. The endpoints divided by N − k give the feasible percentage range for each category. Both scenarios remove one score-three entry, leaving standardisation at 22–23 of 25 and deployment validation at 21–22 of 25. Changes in the remaining articles, full recoding and alternative eligibility criteria would require another analysis.</p>
+<h2>Original submission</h2><p>The <a href="quotation_index.md">historical quotation index</a> gives topic descriptions and page references for the five passages in the original submission.</p>
+<h2 id="feedback">Documented practitioner feedback</h2><p>The report <em>Questionnaire Validation and Enhancement</em> describes purposive consultations with 26 practitioners. The paragraph immediately before the traceability matrix identifies four concerns for refinement. The <a href="feedback.csv">feedback table</a> lists each concern, the related assessment row where applicable, all explicit and contextual links to the comparison subclass, selected working prompts and the proposed compliance question.</p><p>The design report supplies the four concerns. The alignment with the 25 subclasses represents a retrospective interpretation. Integration without trusted nodes has a broader comparator in trust model architecture and a blank matrix row because the report gives that specific concern no separate rating. Blank question fields represent empty sets. N02 belongs exclusively to the proposed extensions. The archived wording demonstrates differences between versions, while attribution to individual practitioners would require separate records.</p><p>The paired ratings describe 48 design judgements across 16 categories. Seventeen retained full coverage, thirteen changed from partial to full, sixteen from minimal or absent to full and two from minimal or absent to partial. The unit of analysis is the pairing of a category with an assessment dimension.</p><p>Run <a href="check_feedback.py">check_feedback.py</a> to verify the links, transitions, selected wording changes and C05 cross-reference from the distributed tables. The internal report supplies the aggregate account and remains restricted because it contains participant details. The script checks the distributed tables and their correspondence, leaving the source account and individual interview conditions outside its scope.</p>
+<h2 id="scope-of-the-design-assessment">Scope of the design assessment</h2>
+<p>This assessment uses the questionnaire, its recorded assignments and the documented coverage criteria. The ratings describe the content of successive guide versions and the extent of coverage within each version. The MACsec comparison uses the separate application archive described in the accompanying materials.</p>
+<p><a href="coverage.csv">Coverage data</a> reproduce Table 2 in <em>Questionnaire Validation and Enhancement</em> across 16 categories and three dimensions. Objectives concern the purpose of a requirement, trade-offs capture competing considerations, and stages concern its treatment throughout requirements engineering. The recorded categories distinguish full, partial and minimal or absent coverage before and after refinement. The number of full judgements rises from 17 to 46 across 48 cells. The two partial judgements after refinement concern objectives and trade-offs for quantum threat protection. These cells describe documentary assessments of coverage, with separate evidence needed to evaluate usability or field outcomes.</p>
+<h2 id="wording">Expert review and terminology</h2><p>The study account describes interviews with 26 practitioners concerning the relevance, clarity and coverage of the ontology and questionnaire. Two authors independently coded interview statements and then compared their interpretations of practitioner feedback. The authors describe this procedure in the original study account and confirm it in the revision. The paired design ratings compare two versions of the instrument against the same criteria. Estimating agreement between researchers would require separate decisions on the same units before comparison. The aggregate summary records appreciation of explicit trade-offs and a request for terminology accessible to specialists from other fields. The <a href="quotation_index.md">wording index</a> locates the four priorities in the development report and distinguishes them from the actual question texts. Both accounts describe the same study. The earlier account and the final instrument differ in their item counts. All computations here use the 47 final primary questions and their corresponding working prompts.</p><p>The participant table and the project roster agree on all 26 recorded experience labels and QKD experience indicators. Nineteen entries indicate at least twenty years of professional experience. Twenty explicitly record QKD experience and six leave that field unspecified. The public materials contain group summaries and exclude participant names and organisational affiliations. These group descriptions differ from the ten roles specified in the questionnaire. The ratings in <a href="coverage.csv">coverage.csv</a> concern 48 category and dimension pairs. They describe the design assessment at two stages.</p><p>The <a href="wording.csv">paired wording comparison</a> joins each primary identifier in <a href="instrument.csv">instrument.csv</a> to its working entry in <a href="prompt_history.csv">prompt_history.csv</a>. The working text comes from the annex_prompt field. The final text comes from the prompt field. Each record also preserves the location in the working document. The eight phrase comparisons illustrate changes to terminology or specificity. Blank phrase fields identify the other prompts. The comparison describes the wording in each version and leaves attribution to particular practitioners outside its scope.</p><p>The marker columns equal one when the question uses at least one of the case-insensitive expressions e.g., for example or for instance. The corresponding totals are zero working questions and sixteen final questions. These expressions identify a particular convention for introducing examples. Other language also serves that purpose, as illustrated by the word like in E01. The analysis measures wording and provides no estimate of respondent comprehension.</p><p>Run <a href="check_wording.py">check_wording.py</a> from the evidence directory to reproduce these checks using Python. The option --csv writes the 47 paired observations to standard output. The public checks cover the instrument and mappings, with review of participant characteristics requiring authorised access to the restricted study documents.</p>
+<h2 id="reproduction">Reproduction</h2>
+<p>Run the following command from the evidence directory using a standard Python 3 installation.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> verify.py</span></code></pre></div>
+<p>The <a href="verify.py">audit script</a> compares identifiers and textual matches, recomputes domain totals and checks the ordering of the leading themes in each summary. It enumerates 38 pairwise intervals, the additional intersection for the domain breakdown and 26 deletion intervals. These checks establish the arithmetic consequences of the archived summaries and preserve the distinction between aggregate counts and individual coding decisions.</p>
+</div></main><footer><a href="#top">Return to top</a> &nbsp; / &nbsp; HQI &nbsp; &nbsp; Quantum key distribution</footer>
+<script></script></body></html>

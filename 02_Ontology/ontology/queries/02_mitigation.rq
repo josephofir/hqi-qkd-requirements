@@ -1,0 +1,9 @@
+PREFIX hqi: <http://example.org/hqi#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?category WHERE {
+  ?candidate hqi:mitigates hqi:topicSecureKeyRate ;
+             a ?category .
+  ?category rdfs:subClassOf hqi:DesignConstraint .
+}
+ORDER BY ?category

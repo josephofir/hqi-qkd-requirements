@@ -1,0 +1,224 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=22mm,top=22mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,tabularx,ragged2e,fancyhdr,hyperref}
+\hypersetup{hidelinks,pdfauthor={},pdftitle={HQI | Questionnaire and supplementary analyses}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textsf{Holistic Quantum Integration}}\rhead{\small\textsf{Supplementary materials}}
+\lfoot{\small\textsf{QKD network integration}}\rfoot{\small\textsf{S\thepage}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\newcommand{\sect}[2]{\pdfbookmark[1]{#2}{#1}\hypertarget{#1}{}{\sffamily\bfseries\small #1\par}\vspace{4pt}{\huge\bfseries #2\par}\vspace{5pt}}
+\newcommand{\hd}[1]{\par\vspace{8pt}{\sffamily\bfseries #1\par}}
+\newcommand{\entry}[4]{\noindent\begin{minipage}[t]{.094\linewidth}{\sffamily\bfseries #1}\end{minipage}%
+\begin{minipage}[t]{.902\linewidth}\RaggedRight #2\par\vspace{3pt}{\small\sffamily #3\par}{\small\itshape #4\par}\end{minipage}\par}
+\newcommand{\rulegap}{\vfill\hrule height .25pt\vfill}
+\RaggedRight
+\begin{document}
+\sect{S1}{Questionnaire and reproducible analyses}
+\textit{Holistic Quantum Integration (HQI): Ontology-Based Requirements Elicitation for Quantum Key Distribution Networks}
+
+This supplement connects the archived questionnaire to its topic assignments, the analysis of changed wording and a set of questions about a key delivery interface. The associated archive includes the underlying tables, executable checks and an interactive ontology browser.
+
+\hd{How to read the question records}
+Identifiers beginning with Q denote the 47 primary prompts in their original order. Identifiers beginning with F denote the four follow-up occurrences, including one repeated stem. Each entry reproduces the original question and lists the roles that the source guide associates with that prompt or its section. The italic line shows the annotations used for the analysis, with an asterisk marking each link inferred from context.
+
+\hd{How to use the guide}
+Start by identifying a service change, the evidence it requires and the person authorised to decide. Select prompts for those responsibilities before using the ontology to reduce duplication. If a question presumes adoption, invite the respondent to describe alternatives and the grounds for choosing among them. Record each question actually asked and any follow-up in its original form.
+
+\hd{Contents and source files}
+\renewcommand{\arraystretch}{1.27}
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule Pages & Material & Primary file\\\midrule
+\hyperlink{S2}{S2--S9} & Original questions, roles and links & \texttt{evidence/instrument.csv}\\
+\hyperlink{S10}{S10} & Six proposed questions for open topics & \texttt{ontology/additional\_probes.csv}\\
+\hyperlink{S11}{S11--S12} & Selected interface requirements & \texttt{clauses/topics.csv}\\
+\hyperlink{S13}{S13} & Wording, coverage and decision tests & \texttt{verify.py}\\
+\bottomrule\end{tabularx}
+\hd{Evidence boundaries}
+The archived working guide and final questionnaire supply the two versions for the wording comparison. The final questionnaire determines every question budget and every comparison with the MACsec archive. The article repository and Supplement~S1 contain the same questionnaire, graph and analyses. The file \texttt{provenance/README.md} identifies the historical fields shared by the two versions.
+
+The accompanying \texttt{index.html} connects the entries here to the interactive analysis after extraction. The main article describes the contribution of OpenAI Codex (GPT-6) to editing, annotation and code development.
+
+\newpage\sect{S2}{Project scope and stakeholder engagement}
+\entry{Q01}{What key drivers or use cases led your organization to explore QKD-based solutions (e.g., secure TLS or IPSec channels)?}{System Architects, Security Experts}{Integration architecture*}
+\rulegap
+\entry{Q02}{How did your organization assess its readiness for adopting QKD-based secure communication?}{System Architects, Security Experts}{Security}
+\rulegap
+\entry{F01}{What are the trade-offs between rigorous real-world testing and pressures for rapid deployment of QKD systems?}{System Architects, Project Managers}{Follow-up outside the primary mapping}
+\rulegap
+\entry{Q03}{What are the operational drivers for adopting QKD in your data exchange systems (e.g., critical infrastructure or enterprise network)?}{System Architects, Network Engineers}{Integration architecture*}
+\rulegap
+\entry{Q04}{What challenges did your team face when trying to communicate QKD technology limitations or expectations to other stakeholders (e.g., management, customers)?}{Project Managers, Requirements Engineers}{Stakeholder communication}
+\rulegap
+\entry{Q05}{What forms of stakeholder feedback were incorporated into the QKD validation process (for example, during a metropolitan testbed deployment)?}{Requirements Engineers, Testbed Coordinators}{Stakeholder communication}
+\rulegap
+\entry{F02}{How do diverse stakeholder perspectives and varying levels of technical literacy affect requirements communication and conflict resolution in QKD integration projects?}{Project Managers, Requirements Engineers}{Follow-up outside the primary mapping}
+
+\newpage\sect{S3}{General integration considerations I}
+\entry{Q06}{Why was QKD preferred over post-quantum cryptography (PQC) or manual keying methods in your distributed energy or similar infrastructure?}{System Architects, Security Experts}{Quantum threat protection*, Key management}
+\rulegap
+\entry{Q07}{What planning and resilience factors were most critical in implementing a QKD-based key management system in your organization?}{System Architects, Network Engineers}{Key management, Resilience, Key management system design}
+\rulegap
+\entry{Q08}{What role can software-defined networking (SDN) control or management systems play in the deployment and adaptability of QKD networks?}{System Architects, Network Engineers}{System architecture*}
+\rulegap
+\entry{Q09}{What infrastructure-level trade-offs need to be considered when integrating QKD into existing Internet backbone systems?}{System Architects, Network Engineers}{Integration architecture}
+\rulegap
+\entry{Q10}{How has your organization implemented (or planned to implement) QKD for key provisioning, and what operational challenges or benefits have been observed?}{System Architects, Operations Managers}{Key management}
+\rulegap
+\entry{Q11}{What are the proposed integration strategies between QKD-based key services and distributed ledger (blockchain) infrastructures in your use case?}{System Architects, Blockchain Specialists}{Blockchain integration, Integration architecture}
+\rulegap
+\entry{Q12}{How might QKD improve the confidentiality and verifiability of smart contracts in distributed systems your organization uses?}{System Architects, Blockchain Specialists}{Security, Blockchain integration*}
+
+\newpage\sect{S4}{General integration considerations II}
+\entry{Q13}{What novel data structures or coordination protocols in your systems might require QKD to maintain cryptographic guarantees (that classical methods can’t easily provide)?}{System Architects, Application Architects}{System architecture*, Security}
+\rulegap
+\entry{Q14}{How might QKD enhance trust scoring or key provisioning in decentralized identity or reputation systems relevant to your organization?}{System Architects, Security Experts}{Key management}
+\rulegap
+\entry{Q15}{What technical challenges and benefits did you observe when integrating QKD into existing control-plane or physical infrastructure (e.g., electrical grid, telecom backbone)?}{System Architects, Network Engineers}{Integration architecture, System interoperability*}
+\rulegap
+\entry{Q16}{What technical adaptations were needed to integrate QKD into your optical transport network, and how did it impact your network’s control or management plane?}{System Architects, Network Engineers}{Integration architecture, Physical layer design*}
+\rulegap
+\entry{Q17}{How did the SDN controller (if used) influence QKD key management, topology configuration, or link monitoring in your deployment?}{System Architects, Network Engineers}{Key management, System architecture}
+\rulegap
+\entry{Q18}{What specific operational or threat models motivated your consideration of QKD in a defense context (or similarly high-security context)?}{System Architects, Security Experts}{Security}
+\rulegap
+\entry{Q19}{What impact did QKD integration have on your grid or network’s resilience, particularly under partitioning or reconfiguration events?}{System Architects, Operations Managers}{Resilience}
+
+\newpage\sect{S5}{Integration with blockchain services}
+\entry{Q20}{How can QKD-based key exchange improve identity authentication or consensus reliability in blockchain systems you are involved with?}{System Architects (section)}{Blockchain integration, Security, Key management}
+\rulegap
+\entry{Q21}{What approaches have been evaluated to ensure key synchronization when using QKD for blockchain-based timestamping or transactions?}{System Architects (section)}{Blockchain integration, Key management}
+\rulegap
+\entry{Q22}{What network orchestration strategies have been explored for integrating QKD into software-defined blockchain overlays or consortium networks?}{System Architects (section)}{Blockchain integration, Integration architecture}
+\rulegap
+\entry{Q23}{How can QKD-generated quantum randomness enhance entropy sources or randomness validation in blockchain consensus mechanisms?}{System Architects (section)}{Blockchain integration}
+\rulegap
+\entry{Q24}{What role does QKD play in the trust model of any quantum-enabled blockchain platforms you’ve considered (e.g., securing communication between nodes)?}{System Architects (section)}{Blockchain integration, Trust model architecture}
+\rulegap
+\entry{Q25}{What integration patterns support the use of QKD in improving decentralized blockchain governance or data routing (if applicable)?}{System Architects (section)}{Blockchain integration, Integration architecture}
+\rulegap
+\entry{Q26}{How can QKD assist in authenticating and securing IoT devices in blockchain-managed ecosystems (e.g., supply chain IoT devices recording data on a ledger)?}{System Architects (section)}{Blockchain integration, Cloud and IoT integration, Security}
+
+\newpage\sect{S6}{Blockchain, cloud services and security}
+\entry{Q27}{What organizational factors influence your decision between adopting post-quantum cryptography vs. “quantum blockchain” approaches (integrating QKD) for securing distributed ledger systems?}{System Architects (section)}{Quantum threat protection*, Blockchain integration}
+\rulegap
+\entry{Q28}{How does your system distribute and manage QKD-derived keys across low-power or embedded IoT devices, if at all? Are there specific challenges in those environments (memory, compute constraints)?}{System Architects (section)}{Cloud and IoT integration, Key management, Resource utilisation}
+\rulegap
+\entry{Q29}{What attack surfaces are mitigated by adopting side-channel-resistant QKD schemes in your cloud-based services (e.g., protection against cloud hypervisor attacks via quantum keys)?}{System Architects (section)}{Cloud and IoT integration, Security}
+\rulegap
+\entry{Q30}{What are the key technical or operational differences you’ve seen when securing cloud storage with QKD versus using lattice-based post-quantum cryptography? Do you use both in a complementary way?}{System Architects (section)}{Cloud and IoT integration, Quantum threat protection*, Security}
+\rulegap
+\entry{Q31}{How does your organization currently secure outbound communications, and what limitations exist in your link-layer encryption (e.g., MACsec) deployment that QKD might address?}{System Architects, Security Experts}{Security}
+\rulegap
+\entry{Q32}{What challenges have you encountered in scaling or managing cryptographic key distribution, and how would a quantum-secure approach improve this process?}{System Architects, Security Experts}{Scalability, Key management}
+\rulegap
+\entry{Q33}{What challenges are faced when distributing and managing keys across dynamic or large-scale quantum-secure networks (for instance, in a multinational corporate network or between data centers)?}{System Architects, Security Experts}{Scalability, Key management}
+
+\newpage\sect{S7}{Security and associated trade-offs}
+\entry{Q34}{How can QKD integration improve the security posture in software-defined network (SDN) managed enterprise or government networks? (E.g., securing control traffic or key exchanges in SDN contexts.)}{System Architects, Security Experts}{Security, Key management}
+\rulegap
+\entry{Q35}{How does QKD support identity management or secure credential propagation in any digital twin or simulation environments your organization uses?}{System Architects, Security Experts}{Security}
+\rulegap
+\entry{Q36}{How is QKD positioned within your organization’s strategy for post-quantum secure infrastructure, alongside classical PQC solutions?}{System Architects, Security Experts}{Quantum threat protection}
+\rulegap
+\entry{Q37}{What security properties or attacker models were evaluated during your QKD system trials, and how did they influence the final configuration or policies?}{Security Experts, Risk Analysts}{Security}
+\rulegap
+\entry{Q38}{What role does QKD play in your cloud infrastructure’s transition to zero-trust or post-quantum security models?}{System Architects, Security Experts}{Cloud and IoT integration, Quantum threat protection, Trust model architecture}
+\rulegap
+\entry{F03}{What trade-offs exist between maintaining quantum-theoretic security and achieving acceptable performance for your digital infrastructure? (E.g., would you ever relax a QKD security setting to gain speed?)}{System Architects, Security Experts}{Follow-up outside the primary mapping}
+
+\newpage\sect{S8}{Model and architecture design}
+\entry{Q39}{What architectural or system design considerations shaped your QKD network deployment (e.g., topology, placement of trusted nodes, use of quantum repeaters)?}{System Architects, Security Experts (section)}{System architecture, Trust model architecture}
+\rulegap
+\entry{Q40}{How has your overall security architecture incorporated QKD protocols in addition to or instead of classical methods? (For example, do you run QKD parallel to existing VPNs, or did it replace certain PKI elements?)}{System Architects, Security Experts (section)}{Integration architecture, Security}
+\rulegap
+\entry{Q41}{How does your architecture differentiate or combine PQC and QKD mechanisms to secure blockchain data flows (if applicable)?}{System Architects, Security Experts (section)}{Blockchain integration, Quantum threat protection*, Integration architecture}
+\rulegap
+\entry{Q42}{What topological models and protocol designs have you evaluated to support scalable QKD for multi-user or multi-site networks (e.g., hub-and-spoke vs. mesh, trusted repeater chains, etc.)?}{System Architects, Security Experts (section)}{Scalability, System architecture, Trust model architecture}
+\rulegap
+\entry{Q43}{How is entropy from QKD integrated into your key generation workflows, and how does it affect your hybrid cryptosystem design (if you use QKD-generated randomness for other cryptographic processes)?}{System Architects, Security Experts (section)}{Key management, Key management system design*}
+
+\newpage\sect{S9}{Performance and associated trade-offs}
+\entry{Q44}{How do performance limitations in classical encryption protocols influence your interest in alternate key provisioning technologies such as QKD? (E.g., is there a latency or throughput issue with current key exchange that you hope QKD will solve?)}{System Architects (section)}{Key management, Throughput, Latency}
+\rulegap
+\entry{Q45}{What performance or scalability challenges arise when deploying QKD across multi-core fiber (MCF) infrastructure potentially used for high-bandwidth networks or blockchain networks?}{System Architects (section)}{Scalability, Physical layer design, Blockchain integration*}
+\rulegap
+\entry{Q46}{What constraints or adaptations are required for QKD when securing long-latency or deep-space communication links (if applicable to your context, such as satellite QKD or interplanetary communication)?}{System Architects (section)}{Latency, Distance*}
+\rulegap
+\entry{Q47}{What were the key lessons from deploying QKD over existing optical infrastructure in terms of performance, compatibility, and error rates? (For instance, did you observe significant throughput drop, or need special amplifiers, etc.)}{System Architects (section)}{Physical layer design, Interoperability quality, Throughput}
+\rulegap
+\entry{F04}{What trade-offs exist between maintaining quantum-theoretic security and achieving acceptable performance for your digital infrastructure? (These repeats to ensure performance specialists also address it.)}{System Architects (section)}{Follow-up outside the primary mapping}
+\newpage\sect{S10}{Proposed probes for six open topics}
+The original 47 primary questions reach 19 of the 25 subclasses under combined coding. These six proposed additions address the remaining topics and stay outside the original coverage calculations. The identifier beneath each question links it to an entry in the class register.
+\vfill
+\entry{N01}{Which participants may access key service metadata and how long may they retain it?}{Privacy}{Privacy}
+\rulegap
+\entry{N02}{Which obligations govern the key service and what evidence demonstrates compliance with each obligation?}{Compliance}{Compliance}
+\rulegap
+\entry{N03}{Which key management tasks must operators complete and how will you assess their usability?}{Usability}{Usability}
+\rulegap
+\entry{N04}{Which channel parameters and operating ranges must the proposed quantum link accommodate?}{Quantum channel parameters}{QuantumChannelParameters}
+\rulegap
+\entry{N05}{Which integrity checks must the integration design apply to key identifiers and associated metadata?}{Data integrity design}{DataIntegrityDesign}
+\rulegap
+\entry{N06}{What minimum secure key rate must the link sustain under each specified operating condition?}{Secure key rate}{SecureKeyRate}
+\rulegap
+\hd{Worked example}
+Open the local ontology browser and select secure key rate as the target topic. The direct query returns an empty set for the archived primary questions. Expanding the conflict relation by one step retrieves thirteen prompts, including Q31 on protecting outbound links. An engineer can inspect those prompts and ask N06 separately to establish the required rate under each operating condition.
+
+\newpage\sect{S11}{Selected interface requirements I}
+These proposed checks use \href{https://www.etsi.org/deliver/etsi_gs/QKD/001_099/014/01.01.01_60/gs_qkd014v010101p.pdf}{ETSI GS QKD 014 V1.1.1 (2019)}, with clause references and possible evidence listed below. A Q identifier marks an interview entry point, while direct review concerns the interface specification itself.
+\vfill
+\entry{EO01}{Which site diagram places each application and its connected key manager inside the same security boundary?}{Site boundary   /   Q39   /   4}{Deployment diagram with site and interface boundaries}
+\rulegap
+\entry{EO02}{What evidence links every authenticated request to the unique identity of the calling application?}{Caller authentication   /   Q37   /   4}{Request audit records with pseudonymous application identifiers}
+\rulegap
+\entry{EO03}{How does the receiving application use the supplied key identifiers to retrieve matching keys from its local manager?}{Retrieval by identifier   /   Q10   /   5.3 Table 5 and 5.4 Table 7}{Paired delivery and retrieval trace with sensitive values redacted}
+\rulegap
+\entry{EO04}{How does each key manager update its key pool following a successful delivery to an application?}{Pool update   /   Q07   /   5.3 Table 5 and 5.4 Table 7}{Local pool state transitions for both successful operations}
+\rulegap
+\entry{EO05}{Which records bind each key to its designated recipients, and what response follows an ineligible retrieval request?}{Recipient eligibility   /   Q33   /   5.4 Table 7}{Recipient designation per key and response to a mixed request}
+\rulegap
+\entry{EO06}{Which transport settings enforce HTTPS with TLS version 1.2 or later between the application and key manager?}{Transport profile   /   Q01   /   5.1 Table 1 and accompanying text}{Endpoint transport policy and negotiated version}
+
+\newpage\sect{S12}{Selected interface requirements II}
+These proposed checks use \href{https://www.etsi.org/deliver/etsi_gs/QKD/001_099/014/01.01.01_60/gs_qkd014v010101p.pdf}{ETSI GS QKD 014 V1.1.1 (2019)}, with clause references and possible evidence listed below. A Q identifier marks an interview entry point, while direct review concerns the interface specification itself.
+\vfill
+\entry{EO07}{How does each endpoint validate its peer’s certificate and confirm the corresponding application or key manager identifier?}{Certificate binding   /   Q40   /   5.1}{Bilateral certificate validation and identity checks}
+\rulegap
+\entry{EO08}{Which status fields show the available key count and permitted key sizes for the selected peer?}{Status for a specified peer   /   Q32   /   5.2 Table 3 and 6.1 Table 9}{Peer-specific status response and advertised limits}
+\rulegap
+\entry{EO09}{Which checks establish that request and response bodies use JSON with the specified character encoding?}{Message format   /   Direct review   /   4 and 5.1 Table 1}{Content type and encoding checks for message bodies}
+\rulegap
+\entry{EO10}{Which HTTP method and endpoint apply to each operation and its permitted request variants?}{Operation routing   /   Direct review   /   5.1 Table 2 and request conditions in 6.2 and 6.4}{Operation and request variant matrix}
+\rulegap
+\entry{EO11}{How does the interface distinguish an unsupported mandatory extension from one whose conditions exceed current capabilities?}{Mandatory extensions   /   Direct review   /   6.2 Table 10 and accompanying text}{Distinct response outcomes for the two mandatory extension cases}
+\rulegap
+\entry{EO12}{How does the application prevent API calls while verification of the key manager’s identity remains incomplete?}{Verification before API use   /   Q37   /   5.1}{Application state transition and evidence of blocked use}
+\newpage\sect{S13}{Reproducing the main comparisons}
+Run the following commands from the extracted root directory using Python 3.12. The expanded suite requires the additional dependencies installed by the second command.
+\begin{verbatim}
+python verify.py
+python -m pip install -r requirements.txt
+python verify.py --full
+\end{verbatim}
+\hd{Which questions does a minimum cover preserve?}
+Run \texttt{python decision/structure.py} to inspect the two certificates and their corresponding feasible selections. The base minimum is nine questions under either mapping of the original guide. Requiring the three readiness prompts raises the minimum to ten, while requiring both Q01 and Q03 instead raises it to eleven. Combining both requirements yields twelve primary questions, as checked by \texttt{maintenance/check.py}.
+
+\hd{How much evidence remains linked to each guide?}
+Under the recorded combined mapping, all 94 minimum guides omit Q01 and Q03. Interpreting Q01 as an additional security question yields 98 minimum guides, four of which include Q01. For the narrower target, exchanging two questions changes the match from 112 to 81 primary records. Among records matching complete respondent turns, the corresponding counts are 101 and 72.
+
+\hd{What changes when prompts are rewritten?}
+Run \texttt{python maintenance/check.py} to compare each final question with its earlier wording. After normalisation, 45 of the 47 questions differ across the two versions. The earlier wording contains 71 of the 89 final cues literally and 72 under the whole-token rule.
+
+\hd{What does a technical term establish?}
+Run \texttt{python clauses/check.py -{}-inspect EO06} to examine the sole indicator match in the original questionnaire. Q01 mentions TLS as an example of an application channel, whereas the specification concerns the connection between the application and key manager.
+
+\hd{What size criterion does the implementation satisfy?}
+Run \texttt{python decision/size\_check.py -{}-peers 2 -{}-limit 104} to compare both observed layouts against the extended size. Changing the limit to 103 admits the original layout alone under that criterion. These boundaries refer to the encoded record lengths measured in this implementation.
+
+\hd{Which roles remain eligible?}
+The role analysis counts questions assigned directly or through section headings. Requiring every eligible role together with the nineteen reachable subclasses raises the minimum from nine questions to thirteen.
+
+\hd{Scope of the checks}
+The suite tests reproducibility and consistency of the recorded inputs and computations. Independent studies would establish how the selection process affects engineering effort, negotiation and deployment outcomes.
+\end{document}

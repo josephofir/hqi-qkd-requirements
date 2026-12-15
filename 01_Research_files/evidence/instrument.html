@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HQI | Integration requirements questionnaire</title>
+<style>
+ *{box-sizing:border-box}
+ body{margin:0;background:#f3f6f7;color:#182f3e;font:16px/1.55 system-ui,sans-serif}
+ main,header>div,nav>div,footer{max-width:1080px;padding:0 32px;margin:auto}
+ header{background:#132d3f;color:#fff;padding:24px 0}
+ header p{margin:0;color:#b8d7dc;font:600 .76em/1.6 system-ui;letter-spacing:.12em;text-transform:uppercase}
+ h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.2;text-wrap:balance;break-after:avoid}
+ h1{margin:.25em 0;font-size:clamp(1.9rem,4vw,2.5rem)}
+ h2{font-size:1.75em;padding-top:.6em;margin-top:1.15em;border-top:2px solid #a6c4ca}
+ h3{font-size:1.3em;margin-bottom:.4em;color:#144d60}
+ nav{background:white;border-bottom:1px solid #c4d5dc}nav>div{display:flex;gap:22px;flex-wrap:wrap}
+ nav a{padding:12px 0;border-bottom:3px solid transparent;text-decoration:none;font-weight:600;font-size:.9rem}
+ nav a[aria-current]{border-color:#087274;color:#132d3f}
+ main{padding-top:20px;padding-bottom:24px}
+ a{color:#005b6d;text-underline-offset:3px;overflow-wrap:anywhere}
+ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #378a95;outline-offset:4px}
+ p{margin:.55em 0 1em}
+ .rich{max-width:850px}
+ blockquote{margin:1em 0;border-left:4px solid #287d82;padding:5px 16px;background:#e5eff1}blockquote p{margin:0}
+ table{border-collapse:collapse;border-bottom:1px solid #c6d8de;width:100%;font-size:.91em;background:white}
+ td,th{padding:10px 12px;vertical-align:top;text-align:left}
+ tbody tr{border-top:1px solid #d5e0e4}thead{background:#224359;color:#fff}
+ code{font-size:.96em}pre{padding:.85em 1em;background:#e0eaed;white-space:pre-wrap;overflow-wrap:anywhere}
+ .filters{display:flex;align-items:end;gap:14px;flex-wrap:wrap;padding:14px 0 8px}
+ .filters label{display:block;flex:1 1 180px;font-size:.83em;font-weight:600}
+ input,select,button{display:block;margin-top:5px;height:42px;border-radius:4px;border:1px solid #95b0b7;background:#fff;padding:7px 9px;font:normal 15px/1.3 system-ui;color:#153445}
+ input,select{width:100%}
+ button{cursor:pointer;background:#0e5966;color:white;padding:7px 16px}
+ .result{font-size:.88em;color:#2e6271}
+ .listing{border-top:1px solid #abc5cc;margin-top:1em}
+ article{padding:16px 16px 14px 16px;border-bottom:1px solid #c7d9dc;display:grid;grid-template-columns:58px 1fr;background:white;gap:12px;break-inside:avoid}
+ [hidden]{display:none!important}
+ article:target{border-left:5px solid #067278;background:#edf9f8}
+ article p{margin:0 0 .3em}
+ .metadata{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:.83rem;color:#405f68}
+ .qid{font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums}
+ .follow{background:#e7f1f2}
+ .archived{font:1.13rem/1.45 Georgia,serif}
+ details{margin:12px 0}summary{cursor:pointer;font-weight:600;color:#125764}
+ .tableview{overflow-x:auto}.tableview table{min-width:650px;font-size:.86em}
+ .tableview th{white-space:nowrap}
+ .tableview tbody td{overflow-wrap:anywhere}
+ .tableview td span{display:block;font-size:.8rem;margin-top:.33em;color:#496471}
+ .note{color:#425f6b;font-size:.92em}
+ footer{border-top:1px solid #a6c4ca;padding:16px 32px;font-size:.9em;color:#3b5e6d}
+ .jump{display:flex;gap:8px 20px;flex-wrap:wrap;font-size:.91em}
+ .jump a{text-decoration:underline;text-underline-offset:3px}
+ @media screen and (max-width:700px){main,nav>div,header>div,footer{padding-left:15px;padding-right:15px}nav>div{gap:4px 16px}nav a{padding:7px 0;font-size:.85em}.filters{gap:8px}.filters label{flex-basis:100%}article{grid-template-columns:40px 1fr;gap:5px;padding:12px 10px}.archived{font-size:1.06rem}.tableview table{min-width:0}.tableview thead{display:none}.tableview tbody td,.tableview tbody tr{display:block}.tableview tbody td{padding:4px 10px}.tableview tbody tr{padding:8px 0}.tableview tbody td::before{content:attr(data-label) " ";font-weight:700;color:#114b5f;font-size:.83em}.rich table{font-size:.8em}.rich td,.rich th{padding:8px 5px}}
+ @media print{body{background:white;font-size:10pt}p{widows:3;orphans:3;break-inside:avoid}h3{break-after:avoid}.listing{margin-top:.5em}header,nav,main,footer{margin:0;padding:0;color:#111;background:white}header p,footer{color:#444}nav,.filters,button,.jump{display:none}header>div{padding:0}.rich{max-width:none}h1{font-size:20pt}h2{font-size:16pt}h3{font-size:14pt}tr,article{break-inside:avoid}thead{color:#182f3e;background:#e5edee}a{color:inherit}.archived{font-size:11pt}article{padding:8px 6px;grid-template-columns:35px 1fr}.metadata{font-size:9.25pt}.tableview{overflow:visible}.tableview table{min-width:0}.tableview td,.tableview th{padding:6px 3px}.tableview td span{font-size:8pt}}
+ </style></head>
+<body id="top"><header><div><p>Holistic Quantum Integration &nbsp; / &nbsp; Archived instrument</p><h1>Integration requirements questionnaire</h1></div></header><nav aria-label="Supplement"><div><a href="index.html" >Evidence guide</a><a href="instrument.html" aria-current="page">Questionnaire</a><a href="register.html" >Source records</a><a href="../ontology/index.html" >Ontology explorer</a></div></nav>
+<main><p>Appendix D of the archived HQI supplement contains 47 primary prompts and four follow-up passages, preserved here in their original sequence. The <a href="prompt_history.csv">candidate history</a> and <a href="../ontology/index.html">ontology explorer</a> use the same identifiers to connect each question with its annotations.</p>
+<p><a href="instrument.csv">Complete instrument in CSV</a> &nbsp; / &nbsp; <a href="index.html#questionnaire">Source notes</a></p>
+<details><summary>Original instructions and guidance for reuse</summary>
+<blockquote>The following questionnaire is organized by requirement category and indicates the primary stakeholder roles relevant to each question. It is intended to guide the elicitation of requirements for a quantum-enhanced security system (specifically QKD integration). Stakeholders should answer the questions in their areas of expertise, but all responses will be considered in a holistic requirements analysis. Please provide as much detail as possible, and feel free to note any assumptions or constraints relevant to your context.</blockquote>
+<p>Questions can presuppose benefits, as illustrated by the cloud security example in <a href="#Q29">Q29</a>. A facilitator can ask for supporting evidence, competing explanations and remaining trust assumptions. The role filters follow the archived labels and permit multiple assignments per prompt.</p></details>
+<div class="filters"><label>Keyword or ID<input type="search" id="term" placeholder="MACsec, key, Q31"></label><label>Stakeholder role<select id="role"><option value="">All roles</option><option>Application Architects</option><option>Blockchain Specialists</option><option>Network Engineers</option><option>Operations Managers</option><option>Project Managers</option><option>Requirements Engineers</option><option>Risk Analysts</option><option>Security Experts</option><option>System Architects</option><option>Testbed Coordinators</option></select></label><label>Section<select id="section"><option value="">All sections</option><option>General Project Questions</option><option>Stakeholder Engagement</option><option>General Integration Considerations</option><option>Domain-Specific Integration: Blockchain</option><option>Domain-Specific Integration: Cloud &amp; IoT</option><option>Security</option><option>Model &amp; Architecture Design</option><option>Performance</option></select></label><button id="reset">Reset</button><button id="print">Print selection</button></div>
+<div class="result" aria-live="polite" id="total">47 primary prompts · 4 follow-ups</div><div id="all"><section><h3>General Project Questions</h3><div class="listing"><article id="Q01" class="primary" data-roles="System Architects, Security Experts" data-section="General Project Questions">
+<a class="qid" href="#Q01">Q01</a><div><p class="archived">What key drivers or use cases led your organization to explore QKD-based solutions (e.g., secure TLS or IPSec channels)?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Security Experts</span></div></div></article><article id="Q02" class="primary" data-roles="System Architects, Security Experts" data-section="General Project Questions">
+<a class="qid" href="#Q02">Q02</a><div><p class="archived">How did your organization assess its readiness for adopting QKD-based secure communication?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Security Experts</span></div></div></article><article id="F01" class="follow" data-roles="System Architects, Project Managers" data-section="General Project Questions">
+<a class="qid" href="#F01">F01</a><div><p class="archived">What are the trade-offs between rigorous real-world testing and pressures for rapid deployment of QKD systems?</p>
+<div class="metadata"><span>Follow-up &nbsp; FR</span><span>System Architects, Project Managers</span></div></div></article><article id="Q03" class="primary" data-roles="System Architects, Network Engineers" data-section="General Project Questions">
+<a class="qid" href="#Q03">Q03</a><div><p class="archived">What are the operational drivers for adopting QKD in your data exchange systems (e.g., critical infrastructure or enterprise network)?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Network Engineers</span></div></div></article></div></section><section><h3>Stakeholder Engagement</h3><div class="listing"><article id="Q04" class="primary" data-roles="Project Managers, Requirements Engineers" data-section="Stakeholder Engagement">
+<a class="qid" href="#Q04">Q04</a><div><p class="archived">What challenges did your team face when trying to communicate QKD technology limitations or expectations to other stakeholders (e.g., management, customers)?</p>
+<div class="metadata"><span>Primary &nbsp; FR/QR</span><span>Project Managers, Requirements Engineers</span></div></div></article><article id="Q05" class="primary" data-roles="Requirements Engineers, Testbed Coordinators" data-section="Stakeholder Engagement">
+<a class="qid" href="#Q05">Q05</a><div><p class="archived">What forms of stakeholder feedback were incorporated into the QKD validation process (for example, during a metropolitan testbed deployment)?</p>
+<div class="metadata"><span>Primary &nbsp; FR/QR</span><span>Requirements Engineers, Testbed Coordinators</span></div></div></article><article id="F02" class="follow" data-roles="Project Managers, Requirements Engineers" data-section="Stakeholder Engagement">
+<a class="qid" href="#F02">F02</a><div><p class="archived">How do diverse stakeholder perspectives and varying levels of technical literacy affect requirements communication and conflict resolution in QKD integration projects?</p>
+<div class="metadata"><span>Follow-up &nbsp; FR/QR</span><span>Project Managers, Requirements Engineers</span></div></div></article></div></section><section><h3>General Integration Considerations</h3><div class="listing"><article id="Q06" class="primary" data-roles="System Architects, Security Experts" data-section="General Integration Considerations">
+<a class="qid" href="#Q06">Q06</a><div><p class="archived">Why was QKD preferred over post-quantum cryptography (PQC) or manual keying methods in your distributed energy or similar infrastructure?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Security Experts</span></div></div></article><article id="Q07" class="primary" data-roles="System Architects, Network Engineers" data-section="General Integration Considerations">
+<a class="qid" href="#Q07">Q07</a><div><p class="archived">What planning and resilience factors were most critical in implementing a QKD-based key management system in your organization?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Network Engineers</span></div></div></article><article id="Q08" class="primary" data-roles="System Architects, Network Engineers" data-section="General Integration Considerations">
+<a class="qid" href="#Q08">Q08</a><div><p class="archived">What role can software-defined networking (SDN) control or management systems play in the deployment and adaptability of QKD networks?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Network Engineers</span></div></div></article><article id="Q09" class="primary" data-roles="System Architects, Network Engineers" data-section="General Integration Considerations">
+<a class="qid" href="#Q09">Q09</a><div><p class="archived">What infrastructure-level trade-offs need to be considered when integrating QKD into existing Internet backbone systems?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Network Engineers</span></div></div></article><article id="Q10" class="primary" data-roles="System Architects, Operations Managers" data-section="General Integration Considerations">
+<a class="qid" href="#Q10">Q10</a><div><p class="archived">How has your organization implemented (or planned to implement) QKD for key provisioning, and what operational challenges or benefits have been observed?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Operations Managers</span></div></div></article><article id="Q11" class="primary" data-roles="System Architects, Blockchain Specialists" data-section="General Integration Considerations">
+<a class="qid" href="#Q11">Q11</a><div><p class="archived">What are the proposed integration strategies between QKD-based key services and distributed ledger (blockchain) infrastructures in your use case?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Blockchain Specialists</span></div></div></article><article id="Q12" class="primary" data-roles="System Architects, Blockchain Specialists" data-section="General Integration Considerations">
+<a class="qid" href="#Q12">Q12</a><div><p class="archived">How might QKD improve the confidentiality and verifiability of smart contracts in distributed systems your organization uses?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Blockchain Specialists</span></div></div></article><article id="Q13" class="primary" data-roles="System Architects, Application Architects" data-section="General Integration Considerations">
+<a class="qid" href="#Q13">Q13</a><div><p class="archived">What novel data structures or coordination protocols in your systems might require QKD to maintain cryptographic guarantees (that classical methods can’t easily provide)?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Application Architects</span></div></div></article><article id="Q14" class="primary" data-roles="System Architects, Security Experts" data-section="General Integration Considerations">
+<a class="qid" href="#Q14">Q14</a><div><p class="archived">How might QKD enhance trust scoring or key provisioning in decentralized identity or reputation systems relevant to your organization?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Security Experts</span></div></div></article><article id="Q15" class="primary" data-roles="System Architects, Network Engineers" data-section="General Integration Considerations">
+<a class="qid" href="#Q15">Q15</a><div><p class="archived">What technical challenges and benefits did you observe when integrating QKD into existing control-plane or physical infrastructure (e.g., electrical grid, telecom backbone)?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Network Engineers</span></div></div></article><article id="Q16" class="primary" data-roles="System Architects, Network Engineers" data-section="General Integration Considerations">
+<a class="qid" href="#Q16">Q16</a><div><p class="archived">What technical adaptations were needed to integrate QKD into your optical transport network, and how did it impact your network’s control or management plane?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Network Engineers</span></div></div></article><article id="Q17" class="primary" data-roles="System Architects, Network Engineers" data-section="General Integration Considerations">
+<a class="qid" href="#Q17">Q17</a><div><p class="archived">How did the SDN controller (if used) influence QKD key management, topology configuration, or link monitoring in your deployment?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Network Engineers</span></div></div></article><article id="Q18" class="primary" data-roles="System Architects, Security Experts" data-section="General Integration Considerations">
+<a class="qid" href="#Q18">Q18</a><div><p class="archived">What specific operational or threat models motivated your consideration of QKD in a defense context (or similarly high-security context)?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Security Experts</span></div></div></article><article id="Q19" class="primary" data-roles="System Architects, Operations Managers" data-section="General Integration Considerations">
+<a class="qid" href="#Q19">Q19</a><div><p class="archived">What impact did QKD integration have on your grid or network’s resilience, particularly under partitioning or reconfiguration events?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects, Operations Managers</span></div></div></article></div></section><section><h3>Domain-Specific Integration: Blockchain</h3><div class="listing"><article id="Q20" class="primary" data-roles="System Architects" data-section="Domain-Specific Integration: Blockchain">
+<a class="qid" href="#Q20">Q20</a><div><p class="archived">How can QKD-based key exchange improve identity authentication or consensus reliability in blockchain systems you are involved with?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects</span></div></div></article><article id="Q21" class="primary" data-roles="System Architects" data-section="Domain-Specific Integration: Blockchain">
+<a class="qid" href="#Q21">Q21</a><div><p class="archived">What approaches have been evaluated to ensure key synchronization when using QKD for blockchain-based timestamping or transactions?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects</span></div></div></article><article id="Q22" class="primary" data-roles="System Architects" data-section="Domain-Specific Integration: Blockchain">
+<a class="qid" href="#Q22">Q22</a><div><p class="archived">What network orchestration strategies have been explored for integrating QKD into software-defined blockchain overlays or consortium networks?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects</span></div></div></article><article id="Q23" class="primary" data-roles="System Architects" data-section="Domain-Specific Integration: Blockchain">
+<a class="qid" href="#Q23">Q23</a><div><p class="archived">How can QKD-generated quantum randomness enhance entropy sources or randomness validation in blockchain consensus mechanisms?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects</span></div></div></article><article id="Q24" class="primary" data-roles="System Architects" data-section="Domain-Specific Integration: Blockchain">
+<a class="qid" href="#Q24">Q24</a><div><p class="archived">What role does QKD play in the trust model of any quantum-enabled blockchain platforms you’ve considered (e.g., securing communication between nodes)?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects</span></div></div></article><article id="Q25" class="primary" data-roles="System Architects" data-section="Domain-Specific Integration: Blockchain">
+<a class="qid" href="#Q25">Q25</a><div><p class="archived">What integration patterns support the use of QKD in improving decentralized blockchain governance or data routing (if applicable)?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects</span></div></div></article><article id="Q26" class="primary" data-roles="System Architects" data-section="Domain-Specific Integration: Blockchain">
+<a class="qid" href="#Q26">Q26</a><div><p class="archived">How can QKD assist in authenticating and securing IoT devices in blockchain-managed ecosystems (e.g., supply chain IoT devices recording data on a ledger)?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects</span></div></div></article><article id="Q27" class="primary" data-roles="System Architects" data-section="Domain-Specific Integration: Blockchain">
+<a class="qid" href="#Q27">Q27</a><div><p class="archived">What organizational factors influence your decision between adopting post-quantum cryptography vs. “quantum blockchain” approaches (integrating QKD) for securing distributed ledger systems?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects</span></div></div></article></div></section><section><h3>Domain-Specific Integration: Cloud &amp; IoT</h3><div class="listing"><article id="Q28" class="primary" data-roles="System Architects" data-section="Domain-Specific Integration: Cloud &amp; IoT">
+<a class="qid" href="#Q28">Q28</a><div><p class="archived">How does your system distribute and manage QKD-derived keys across low-power or embedded IoT devices, if at all? Are there specific challenges in those environments (memory, compute constraints)?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects</span></div></div></article><article id="Q29" class="primary" data-roles="System Architects" data-section="Domain-Specific Integration: Cloud &amp; IoT">
+<a class="qid" href="#Q29">Q29</a><div><p class="archived">What attack surfaces are mitigated by adopting side-channel-resistant QKD schemes in your cloud-based services (e.g., protection against cloud hypervisor attacks via quantum keys)?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects</span></div></div></article><article id="Q30" class="primary" data-roles="System Architects" data-section="Domain-Specific Integration: Cloud &amp; IoT">
+<a class="qid" href="#Q30">Q30</a><div><p class="archived">What are the key technical or operational differences you’ve seen when securing cloud storage with QKD versus using lattice-based post-quantum cryptography? Do you use both in a complementary way?</p>
+<div class="metadata"><span>Primary &nbsp; FR</span><span>System Architects</span></div></div></article></div></section><section><h3>Security</h3><div class="listing"><article id="Q31" class="primary" data-roles="System Architects, Security Experts" data-section="Security">
+<a class="qid" href="#Q31">Q31</a><div><p class="archived">How does your organization currently secure outbound communications, and what limitations exist in your link-layer encryption (e.g., MACsec) deployment that QKD might address?</p>
+<div class="metadata"><span>Primary &nbsp; QR</span><span>System Architects, Security Experts</span></div></div></article><article id="Q32" class="primary" data-roles="System Architects, Security Experts" data-section="Security">
+<a class="qid" href="#Q32">Q32</a><div><p class="archived">What challenges have you encountered in scaling or managing cryptographic key distribution, and how would a quantum-secure approach improve this process?</p>
+<div class="metadata"><span>Primary &nbsp; QR</span><span>System Architects, Security Experts</span></div></div></article><article id="Q33" class="primary" data-roles="System Architects, Security Experts" data-section="Security">
+<a class="qid" href="#Q33">Q33</a><div><p class="archived">What challenges are faced when distributing and managing keys across dynamic or large-scale quantum-secure networks (for instance, in a multinational corporate network or between data centers)?</p>
+<div class="metadata"><span>Primary &nbsp; QR</span><span>System Architects, Security Experts</span></div></div></article><article id="Q34" class="primary" data-roles="System Architects, Security Experts" data-section="Security">
+<a class="qid" href="#Q34">Q34</a><div><p class="archived">How can QKD integration improve the security posture in software-defined network (SDN) managed enterprise or government networks? (E.g., securing control traffic or key exchanges in SDN contexts.)</p>
+<div class="metadata"><span>Primary &nbsp; QR</span><span>System Architects, Security Experts</span></div></div></article><article id="Q35" class="primary" data-roles="System Architects, Security Experts" data-section="Security">
+<a class="qid" href="#Q35">Q35</a><div><p class="archived">How does QKD support identity management or secure credential propagation in any digital twin or simulation environments your organization uses?</p>
+<div class="metadata"><span>Primary &nbsp; QR</span><span>System Architects, Security Experts</span></div></div></article><article id="Q36" class="primary" data-roles="System Architects, Security Experts" data-section="Security">
+<a class="qid" href="#Q36">Q36</a><div><p class="archived">How is QKD positioned within your organization’s strategy for post-quantum secure infrastructure, alongside classical PQC solutions?</p>
+<div class="metadata"><span>Primary &nbsp; QR</span><span>System Architects, Security Experts</span></div></div></article><article id="Q37" class="primary" data-roles="Security Experts, Risk Analysts" data-section="Security">
+<a class="qid" href="#Q37">Q37</a><div><p class="archived">What security properties or attacker models were evaluated during your QKD system trials, and how did they influence the final configuration or policies?</p>
+<div class="metadata"><span>Primary &nbsp; QR</span><span>Security Experts, Risk Analysts</span></div></div></article><article id="Q38" class="primary" data-roles="System Architects, Security Experts" data-section="Security">
+<a class="qid" href="#Q38">Q38</a><div><p class="archived">What role does QKD play in your cloud infrastructure’s transition to zero-trust or post-quantum security models?</p>
+<div class="metadata"><span>Primary &nbsp; QR</span><span>System Architects, Security Experts</span></div></div></article><article id="F03" class="follow" data-roles="System Architects, Security Experts" data-section="Security">
+<a class="qid" href="#F03">F03</a><div><p class="archived">What trade-offs exist between maintaining quantum-theoretic security and achieving acceptable performance for your digital infrastructure? (E.g., would you ever relax a QKD security setting to gain speed?)</p>
+<div class="metadata"><span>Follow-up &nbsp; QR</span><span>System Architects, Security Experts</span></div></div></article></div></section><section><h3>Model &amp; Architecture Design</h3><div class="listing"><article id="Q39" class="primary" data-roles="System Architects, Security Experts" data-section="Model &amp; Architecture Design">
+<a class="qid" href="#Q39">Q39</a><div><p class="archived">What architectural or system design considerations shaped your QKD network deployment (e.g., topology, placement of trusted nodes, use of quantum repeaters)?</p>
+<div class="metadata"><span>Primary &nbsp; DC</span><span>System Architects, Security Experts</span></div></div></article><article id="Q40" class="primary" data-roles="System Architects, Security Experts" data-section="Model &amp; Architecture Design">
+<a class="qid" href="#Q40">Q40</a><div><p class="archived">How has your overall security architecture incorporated QKD protocols in addition to or instead of classical methods? (For example, do you run QKD parallel to existing VPNs, or did it replace certain PKI elements?)</p>
+<div class="metadata"><span>Primary &nbsp; DC</span><span>System Architects, Security Experts</span></div></div></article><article id="Q41" class="primary" data-roles="System Architects, Security Experts" data-section="Model &amp; Architecture Design">
+<a class="qid" href="#Q41">Q41</a><div><p class="archived">How does your architecture differentiate or combine PQC and QKD mechanisms to secure blockchain data flows (if applicable)?</p>
+<div class="metadata"><span>Primary &nbsp; DC</span><span>System Architects, Security Experts</span></div></div></article><article id="Q42" class="primary" data-roles="System Architects, Security Experts" data-section="Model &amp; Architecture Design">
+<a class="qid" href="#Q42">Q42</a><div><p class="archived">What topological models and protocol designs have you evaluated to support scalable QKD for multi-user or multi-site networks (e.g., hub-and-spoke vs. mesh, trusted repeater chains, etc.)?</p>
+<div class="metadata"><span>Primary &nbsp; DC</span><span>System Architects, Security Experts</span></div></div></article><article id="Q43" class="primary" data-roles="System Architects, Security Experts" data-section="Model &amp; Architecture Design">
+<a class="qid" href="#Q43">Q43</a><div><p class="archived">How is entropy from QKD integrated into your key generation workflows, and how does it affect your hybrid cryptosystem design (if you use QKD-generated randomness for other cryptographic processes)?</p>
+<div class="metadata"><span>Primary &nbsp; DC</span><span>System Architects, Security Experts</span></div></div></article></div></section><section><h3>Performance</h3><div class="listing"><article id="Q44" class="primary" data-roles="System Architects" data-section="Performance">
+<a class="qid" href="#Q44">Q44</a><div><p class="archived">How do performance limitations in classical encryption protocols influence your interest in alternate key provisioning technologies such as QKD? (E.g., is there a latency or throughput issue with current key exchange that you hope QKD will solve?)</p>
+<div class="metadata"><span>Primary &nbsp; PR</span><span>System Architects</span></div></div></article><article id="Q45" class="primary" data-roles="System Architects" data-section="Performance">
+<a class="qid" href="#Q45">Q45</a><div><p class="archived">What performance or scalability challenges arise when deploying QKD across multi-core fiber (MCF) infrastructure potentially used for high-bandwidth networks or blockchain networks?</p>
+<div class="metadata"><span>Primary &nbsp; PR</span><span>System Architects</span></div></div></article><article id="Q46" class="primary" data-roles="System Architects" data-section="Performance">
+<a class="qid" href="#Q46">Q46</a><div><p class="archived">What constraints or adaptations are required for QKD when securing long-latency or deep-space communication links (if applicable to your context, such as satellite QKD or interplanetary communication)?</p>
+<div class="metadata"><span>Primary &nbsp; PR</span><span>System Architects</span></div></div></article><article id="Q47" class="primary" data-roles="System Architects" data-section="Performance">
+<a class="qid" href="#Q47">Q47</a><div><p class="archived">What were the key lessons from deploying QKD over existing optical infrastructure in terms of performance, compatibility, and error rates? (For instance, did you observe significant throughput drop, or need special amplifiers, etc.)</p>
+<div class="metadata"><span>Primary &nbsp; PR</span><span>System Architects</span></div></div></article><article id="F04" class="follow" data-roles="System Architects" data-section="Performance">
+<a class="qid" href="#F04">F04</a><div><p class="archived">What trade-offs exist between maintaining quantum-theoretic security and achieving acceptable performance for your digital infrastructure? (These repeats to ensure performance specialists also address it.)</p>
+<div class="metadata"><span>Follow-up &nbsp; PR</span><span>System Architects</span></div></div></article></div></section></div></main><footer><a href="#top">Return to top</a> &nbsp; / &nbsp; HQI &nbsp; &nbsp; Quantum key distribution</footer>
+<script>
+const one = id=>document.getElementById(id);
+const term = one('term'), role = one('role'), section = one('section');
+function update(){
+ let n=0,f=0;
+ for(const a of document.querySelectorAll('article')){
+  a.hidden=!!((role.value&&!a.dataset.roles.split(', ').includes(role.value))||(section.value&&section.value!==a.dataset.section)||!a.textContent.toLowerCase().includes(term.value.trim().toLowerCase()));
+  if(!a.hidden){a.className==='primary'?n++:f++}
+ }
+ for(const s of document.querySelectorAll('section'))s.hidden=!s.querySelector('article:not([hidden])');
+ one('total').textContent=n+' primary prompt'+(n===1?'':'s')+' · '+f+' follow-up'+(f===1?'':'s');
+}
+for(const field of [term,role,section])field.addEventListener('input',update);
+function reset(){term.value=role.value=section.value='';update()}
+one('reset').onclick=reset;
+one('print').onclick=()=>window.print();
+window.addEventListener('hashchange',()=>{let el=one(location.hash.slice(1));if(el&&el.hidden){reset();el.scrollIntoView()}});
+update();
+</script></body></html>

@@ -1,0 +1,48 @@
+primary_id,candidate_id,working_cell,working_marker,final_marker,selected_working_phrase,selected_final_phrase
+Q01,E01,1!B3,0,1,,
+Q02,E08,1!B4,0,0,,
+Q03,E45,1!B5,0,1,,
+Q04,E06,2!B2,0,1,,
+Q05,E07,2!B3,0,1,,
+Q06,E02,2!B4,0,0,,
+Q07,E09,2!B5,0,0,,
+Q08,E14,2!B6,0,0,SDN,software-defined networking
+Q09,E16,2!B7,0,0,,
+Q10,E20,2!B8,0,0,,
+Q11,E24,2!B9,0,0,,
+Q12,E31,2!B10,0,0,,
+Q13,E38,2!B11,0,0,,
+Q14,E39,2!B12,0,0,,
+Q15,E40,2!B13,0,1,,
+Q16,E41,2!B14,0,0,,
+Q17,E46,2!B15,0,0,,
+Q18,E47,2!B16,0,0,,
+Q19,E48,2!B17,0,0,,
+Q20,E22,2!B18,0,0,,
+Q21,E25,2!B19,0,0,,
+Q22,E26,2!B20,0,0,,
+Q23,E33,2!B21,0,0,,
+Q24,E34,2!B22,0,1,,
+Q25,E36,2!B23,0,0,,
+Q26,E42,2!B24,0,1,,
+Q27,E54,2!B25,0,0,,
+Q28,E21,2!B26,0,0,,
+Q29,E30,2!B27,0,1,,
+Q30,E32,2!B28,0,0,lattice-based PQC,lattice-based post-quantum cryptography
+Q31,E11,2!B29,0,1,,
+Q32,E12,2!B30,0,0,keying,cryptographic key distribution
+Q33,E15,2!B31,0,1,,
+Q34,E17,2!B32,0,1,SDN,software-defined network
+Q35,E35,2!B33,0,0,,
+Q36,E44,2!B34,0,0,,
+Q37,E49,2!B35,0,0,,
+Q38,E50,2!B36,0,0,,
+Q39,E05,2!B37,0,1,system design,placement of trusted nodes
+Q40,E13,2!B38,0,1,,
+Q41,E27,2!B39,0,0,,
+Q42,E29,2!B40,0,1,protocol designs,trusted repeater chains
+Q43,E53,2!B41,0,0,,
+Q44,E18,2!B42,0,1,performance limitations,latency or throughput
+Q45,E28,2!B43,0,0,MCF,multi-core fiber
+Q46,E37,2!B44,0,0,,
+Q47,E43,2!B45,0,1,,

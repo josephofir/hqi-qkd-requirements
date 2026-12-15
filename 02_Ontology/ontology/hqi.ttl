@@ -1,0 +1,1795 @@
+@prefix hqi: <http://example.org/hqi#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+hqi:DomainAssumption a owl:Class .
+
+hqi:F01 a hqi:FollowUp,
+        owl:NamedIndividual ;
+    hqi:promptText "What are the trade-offs between rigorous real-world testing and pressures for rapid deployment of QKD systems?" ;
+    hqi:role "Project Managers",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "9" ;
+    hqi:sourceSection "General Project Questions" .
+
+hqi:F02 a hqi:FollowUp,
+        owl:NamedIndividual ;
+    hqi:promptText "How do diverse stakeholder perspectives and varying levels of technical literacy affect requirements communication and conflict resolution in QKD integration projects?" ;
+    hqi:role "Project Managers",
+        "Requirements Engineers" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR/QR" ;
+    hqi:sourceParagraph "15" ;
+    hqi:sourceSection "Stakeholder Engagement" .
+
+hqi:F03 a hqi:FollowUp,
+        owl:NamedIndividual ;
+    hqi:promptText "What trade-offs exist between maintaining quantum-theoretic security and achieving acceptable performance for your digital infrastructure? (E.g., would you ever relax a QKD security setting to gain speed?)" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "QR" ;
+    hqi:sourceParagraph "57" ;
+    hqi:sourceSection "Security" .
+
+hqi:F04 a hqi:FollowUp,
+        owl:NamedIndividual ;
+    hqi:promptText "What trade-offs exist between maintaining quantum-theoretic security and achieving acceptable performance for your digital infrastructure? (These repeats to ensure performance specialists also address it.)" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "PR" ;
+    hqi:sourceParagraph "70" ;
+    hqi:sourceSection "Performance" .
+
+hqi:SoftGoal a owl:Class .
+
+hqi:affects a owl:ObjectProperty ;
+    rdfs:domain hqi:Requirement ;
+    rdfs:range hqi:Requirement .
+
+hqi:annexRow a owl:DatatypeProperty ;
+    rdfs:domain hqi:Prompt ;
+    rdfs:range xsd:string .
+
+hqi:basis a owl:DatatypeProperty ;
+    rdfs:domain hqi:Mapping ;
+    rdfs:range xsd:string .
+
+hqi:conflictsWith a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:domain hqi:Requirement ;
+    rdfs:range hqi:Requirement .
+
+hqi:cue a owl:DatatypeProperty ;
+    rdfs:domain hqi:Mapping ;
+    rdfs:range xsd:string .
+
+hqi:edge01 a hqi:RelationRecord,
+        owl:NamedIndividual ;
+    hqi:edgeSource hqi:topicSecureKeyRate ;
+    hqi:edgeTarget hqi:topicSecurity ;
+    hqi:predicateName "conflictsWith" ;
+    hqi:provenance "Submitted Figures 7 and 8 and Appendix H" ;
+    hqi:reading "Potential tension between required secret key supply and the conditions of the security argument" .
+
+hqi:edge02 a hqi:RelationRecord,
+        owl:NamedIndividual ;
+    hqi:edgeSource hqi:topicSystemInteroperability ;
+    hqi:edgeTarget hqi:topicIntegrationArchitecture ;
+    hqi:predicateName "conflictsWith" ;
+    hqi:provenance "Submitted Figures 7 and 8" ;
+    hqi:reading "Possible incompatibility between required system interactions and available architectural interfaces" .
+
+hqi:edge03 a hqi:RelationRecord,
+        owl:NamedIndividual ;
+    hqi:edgeSource hqi:topicQuantumChannelParameters ;
+    hqi:edgeTarget hqi:topicSecureKeyRate ;
+    hqi:predicateName "mitigates" ;
+    hqi:provenance "Submitted Appendix H" ;
+    hqi:reading "Channel budget review when assessing a shortfall in usable key supply" .
+
+hqi:edge04 a hqi:RelationRecord,
+        owl:NamedIndividual ;
+    hqi:edgeSource hqi:topicKeyManagementSystemDesign ;
+    hqi:edgeTarget hqi:topicSecureKeyRate ;
+    hqi:predicateName "mitigates" ;
+    hqi:provenance "Submitted Appendix H" ;
+    hqi:reading "Buffering options for transient shortages in usable keys at the consumer" .
+
+hqi:edge05 a hqi:RelationRecord,
+        owl:NamedIndividual ;
+    hqi:edgeSource hqi:topicTrustModelArchitecture ;
+    hqi:edgeTarget hqi:topicSecureKeyRate ;
+    hqi:predicateName "mitigates" ;
+    hqi:provenance "Submitted Appendix H via trusted node assumptions" ;
+    hqi:reading "Trust boundaries for potential relay arrangements subject to separate approval" .
+
+hqi:edge06 a hqi:RelationRecord,
+        owl:NamedIndividual ;
+    hqi:edgeSource hqi:topicInteroperabilityQuality ;
+    hqi:edgeTarget hqi:topicSystemInteroperability ;
+    hqi:predicateName "supports" ;
+    hqi:provenance "Submitted Appendix H" ;
+    hqi:reading "Compatibility criteria supporting the required interaction between systems" .
+
+hqi:edge07 a hqi:RelationRecord,
+        owl:NamedIndividual ;
+    hqi:edgeSource hqi:topicKeyManagement ;
+    hqi:edgeTarget hqi:topicSecurity ;
+    hqi:predicateName "hasQuality" ;
+    hqi:provenance "Revision example applying the submitted facet relation" ;
+    hqi:reading "Required protection of key provisioning" .
+
+hqi:edgeSource a owl:ObjectProperty ;
+    rdfs:domain hqi:RelationRecord ;
+    rdfs:range hqi:Requirement .
+
+hqi:edgeTarget a owl:ObjectProperty ;
+    rdfs:domain hqi:RelationRecord ;
+    rdfs:range hqi:Requirement .
+
+hqi:elicits a owl:ObjectProperty ;
+    rdfs:domain hqi:PrimaryPrompt ;
+    rdfs:range hqi:Requirement .
+
+hqi:hasQuality a owl:ObjectProperty ;
+    rdfs:domain hqi:FunctionalRequirement ;
+    rdfs:range hqi:QualityRequirement .
+
+hqi:interpretation a owl:DatatypeProperty ;
+    rdfs:domain hqi:Mapping ;
+    rdfs:range xsd:string .
+
+hqi:mapQ01_IntegrationArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "TLS or IPSec channels" ;
+    hqi:interpretation "Potential integration targets" ;
+    hqi:mapsPrompt hqi:Q01 ;
+    hqi:mapsTopic hqi:topicIntegrationArchitecture .
+
+hqi:mapQ02_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "secure communication" ;
+    hqi:interpretation "Communications protection" ;
+    hqi:mapsPrompt hqi:Q02 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ03_IntegrationArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "data exchange systems" ;
+    hqi:interpretation "Target systems for adoption" ;
+    hqi:mapsPrompt hqi:Q03 ;
+    hqi:mapsTopic hqi:topicIntegrationArchitecture .
+
+hqi:mapQ04_StakeholderCommunication a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "communicate QKD technology limitations" ;
+    hqi:interpretation "Communication of constraints" ;
+    hqi:mapsPrompt hqi:Q04 ;
+    hqi:mapsTopic hqi:topicStakeholderCommunication .
+
+hqi:mapQ05_StakeholderCommunication a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "stakeholder feedback" ;
+    hqi:interpretation "Stakeholder input" ;
+    hqi:mapsPrompt hqi:Q05 ;
+    hqi:mapsTopic hqi:topicStakeholderCommunication .
+
+hqi:mapQ06_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "manual keying" ;
+    hqi:interpretation "Keying practice" ;
+    hqi:mapsPrompt hqi:Q06 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ06_QuantumThreatProtection a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "post-quantum cryptography" ;
+    hqi:interpretation "Choice of cryptographic protection" ;
+    hqi:mapsPrompt hqi:Q06 ;
+    hqi:mapsTopic hqi:topicQuantumThreatProtection .
+
+hqi:mapQ07_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "key management" ;
+    hqi:interpretation "Key lifecycle" ;
+    hqi:mapsPrompt hqi:Q07 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ07_KeyManagementSystemDesign a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "implementing a QKD-based key management system" ;
+    hqi:interpretation "Key management implementation" ;
+    hqi:mapsPrompt hqi:Q07 ;
+    hqi:mapsTopic hqi:topicKeyManagementSystemDesign .
+
+hqi:mapQ07_Resilience a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "resilience" ;
+    hqi:interpretation "Continuity and recovery" ;
+    hqi:mapsPrompt hqi:Q07 ;
+    hqi:mapsTopic hqi:topicResilience .
+
+hqi:mapQ08_SystemArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "control or management systems" ;
+    hqi:interpretation "Controller placement in the network" ;
+    hqi:mapsPrompt hqi:Q08 ;
+    hqi:mapsTopic hqi:topicSystemArchitecture .
+
+hqi:mapQ09_IntegrationArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "integrating QKD into existing Internet backbone systems" ;
+    hqi:interpretation "Backbone integration" ;
+    hqi:mapsPrompt hqi:Q09 ;
+    hqi:mapsTopic hqi:topicIntegrationArchitecture .
+
+hqi:mapQ10_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "key provisioning" ;
+    hqi:interpretation "Key supply" ;
+    hqi:mapsPrompt hqi:Q10 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ11_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "distributed ledger (blockchain) infrastructures" ;
+    hqi:interpretation "Distributed ledger services" ;
+    hqi:mapsPrompt hqi:Q11 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ11_IntegrationArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "integration strategies" ;
+    hqi:interpretation "Service integration" ;
+    hqi:mapsPrompt hqi:Q11 ;
+    hqi:mapsTopic hqi:topicIntegrationArchitecture .
+
+hqi:mapQ12_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "smart contracts" ;
+    hqi:interpretation "Distributed contract context" ;
+    hqi:mapsPrompt hqi:Q12 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ12_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "confidentiality" ;
+    hqi:interpretation "Confidentiality of contracts" ;
+    hqi:mapsPrompt hqi:Q12 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ13_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "cryptographic guarantees" ;
+    hqi:interpretation "Protection requirements" ;
+    hqi:mapsPrompt hqi:Q13 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ13_SystemArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "coordination protocols" ;
+    hqi:interpretation "Architectural coordination" ;
+    hqi:mapsPrompt hqi:Q13 ;
+    hqi:mapsTopic hqi:topicSystemArchitecture .
+
+hqi:mapQ14_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "key provisioning" ;
+    hqi:interpretation "Key supply" ;
+    hqi:mapsPrompt hqi:Q14 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ15_IntegrationArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "integrating QKD into existing control-plane or physical infrastructure" ;
+    hqi:interpretation "Infrastructure integration" ;
+    hqi:mapsPrompt hqi:Q15 ;
+    hqi:mapsTopic hqi:topicIntegrationArchitecture .
+
+hqi:mapQ15_SystemInteroperability a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "existing control-plane" ;
+    hqi:interpretation "Coordination with existing control systems" ;
+    hqi:mapsPrompt hqi:Q15 ;
+    hqi:mapsTopic hqi:topicSystemInteroperability .
+
+hqi:mapQ16_IntegrationArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "adaptations were needed to integrate QKD" ;
+    hqi:interpretation "Integration adaptations" ;
+    hqi:mapsPrompt hqi:Q16 ;
+    hqi:mapsTopic hqi:topicIntegrationArchitecture .
+
+hqi:mapQ16_PhysicalLayerDesign a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "optical transport network" ;
+    hqi:interpretation "Optical transport adaptations" ;
+    hqi:mapsPrompt hqi:Q16 ;
+    hqi:mapsTopic hqi:topicPhysicalLayerDesign .
+
+hqi:mapQ17_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "key management" ;
+    hqi:interpretation "Key lifecycle" ;
+    hqi:mapsPrompt hqi:Q17 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ17_SystemArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "topology configuration" ;
+    hqi:interpretation "System topology" ;
+    hqi:mapsPrompt hqi:Q17 ;
+    hqi:mapsTopic hqi:topicSystemArchitecture .
+
+hqi:mapQ18_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "threat models" ;
+    hqi:interpretation "Threat identification" ;
+    hqi:mapsPrompt hqi:Q18 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ19_Resilience a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "resilience" ;
+    hqi:interpretation "Continuity during reconfiguration" ;
+    hqi:mapsPrompt hqi:Q19 ;
+    hqi:mapsTopic hqi:topicResilience .
+
+hqi:mapQ20_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "blockchain systems" ;
+    hqi:interpretation "Distributed ledger services" ;
+    hqi:mapsPrompt hqi:Q20 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ20_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "key exchange" ;
+    hqi:interpretation "Key establishment" ;
+    hqi:mapsPrompt hqi:Q20 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ20_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "identity authentication" ;
+    hqi:interpretation "Authentication requirements" ;
+    hqi:mapsPrompt hqi:Q20 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ21_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "blockchain-based timestamping" ;
+    hqi:interpretation "Ledger timestamping" ;
+    hqi:mapsPrompt hqi:Q21 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ21_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "key synchronization" ;
+    hqi:interpretation "Key synchronisation" ;
+    hqi:mapsPrompt hqi:Q21 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ22_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "blockchain overlays" ;
+    hqi:interpretation "Overlay integration" ;
+    hqi:mapsPrompt hqi:Q22 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ22_IntegrationArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "orchestration strategies" ;
+    hqi:interpretation "Network orchestration" ;
+    hqi:mapsPrompt hqi:Q22 ;
+    hqi:mapsTopic hqi:topicIntegrationArchitecture .
+
+hqi:mapQ23_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "blockchain consensus" ;
+    hqi:interpretation "Consensus mechanism" ;
+    hqi:mapsPrompt hqi:Q23 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ24_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "blockchain platforms" ;
+    hqi:interpretation "Distributed ledger services" ;
+    hqi:mapsPrompt hqi:Q24 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ24_TrustModelArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "trust model" ;
+    hqi:interpretation "Trust assumptions" ;
+    hqi:mapsPrompt hqi:Q24 ;
+    hqi:mapsTopic hqi:topicTrustModelArchitecture .
+
+hqi:mapQ25_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "blockchain governance" ;
+    hqi:interpretation "Ledger governance" ;
+    hqi:mapsPrompt hqi:Q25 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ25_IntegrationArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "integration patterns" ;
+    hqi:interpretation "Architecture patterns" ;
+    hqi:mapsPrompt hqi:Q25 ;
+    hqi:mapsTopic hqi:topicIntegrationArchitecture .
+
+hqi:mapQ26_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "blockchain-managed ecosystems" ;
+    hqi:interpretation "Ledger management" ;
+    hqi:mapsPrompt hqi:Q26 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ26_CloudIoTIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "IoT devices" ;
+    hqi:interpretation "Device integration" ;
+    hqi:mapsPrompt hqi:Q26 ;
+    hqi:mapsTopic hqi:topicCloudIoTIntegration .
+
+hqi:mapQ26_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "authenticating and securing" ;
+    hqi:interpretation "Device authentication" ;
+    hqi:mapsPrompt hqi:Q26 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ27_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "quantum blockchain" ;
+    hqi:interpretation "Distributed ledger services" ;
+    hqi:mapsPrompt hqi:Q27 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ27_QuantumThreatProtection a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "post-quantum cryptography" ;
+    hqi:interpretation "Choice of cryptographic protection" ;
+    hqi:mapsPrompt hqi:Q27 ;
+    hqi:mapsTopic hqi:topicQuantumThreatProtection .
+
+hqi:mapQ28_CloudIoTIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "IoT devices" ;
+    hqi:interpretation "Device integration" ;
+    hqi:mapsPrompt hqi:Q28 ;
+    hqi:mapsTopic hqi:topicCloudIoTIntegration .
+
+hqi:mapQ28_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "distribute and manage QKD-derived keys" ;
+    hqi:interpretation "Key distribution" ;
+    hqi:mapsPrompt hqi:Q28 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ28_ResourceUtilization a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "memory, compute constraints" ;
+    hqi:interpretation "Device resources" ;
+    hqi:mapsPrompt hqi:Q28 ;
+    hqi:mapsTopic hqi:topicResourceUtilization .
+
+hqi:mapQ29_CloudIoTIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "cloud-based services" ;
+    hqi:interpretation "Cloud services" ;
+    hqi:mapsPrompt hqi:Q29 ;
+    hqi:mapsTopic hqi:topicCloudIoTIntegration .
+
+hqi:mapQ29_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "attack surfaces" ;
+    hqi:interpretation "Attack surface assessment" ;
+    hqi:mapsPrompt hqi:Q29 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ30_CloudIoTIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "cloud storage" ;
+    hqi:interpretation "Storage services" ;
+    hqi:mapsPrompt hqi:Q30 ;
+    hqi:mapsTopic hqi:topicCloudIoTIntegration .
+
+hqi:mapQ30_QuantumThreatProtection a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "post-quantum cryptography" ;
+    hqi:interpretation "Choice of cryptographic protection" ;
+    hqi:mapsPrompt hqi:Q30 ;
+    hqi:mapsTopic hqi:topicQuantumThreatProtection .
+
+hqi:mapQ30_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "securing cloud storage" ;
+    hqi:interpretation "Storage protection" ;
+    hqi:mapsPrompt hqi:Q30 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ31_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "secure outbound communications" ;
+    hqi:interpretation "Link protection" ;
+    hqi:mapsPrompt hqi:Q31 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ32_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "managing cryptographic key distribution" ;
+    hqi:interpretation "Key distribution" ;
+    hqi:mapsPrompt hqi:Q32 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ32_Scalability a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "scaling" ;
+    hqi:interpretation "Distribution at scale" ;
+    hqi:mapsPrompt hqi:Q32 ;
+    hqi:mapsTopic hqi:topicScalability .
+
+hqi:mapQ33_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "distributing and managing keys" ;
+    hqi:interpretation "Key distribution" ;
+    hqi:mapsPrompt hqi:Q33 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ33_Scalability a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "large-scale" ;
+    hqi:interpretation "Distribution at scale" ;
+    hqi:mapsPrompt hqi:Q33 ;
+    hqi:mapsTopic hqi:topicScalability .
+
+hqi:mapQ34_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "key exchanges" ;
+    hqi:interpretation "Key establishment" ;
+    hqi:mapsPrompt hqi:Q34 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ34_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "security posture" ;
+    hqi:interpretation "Enterprise network protection" ;
+    hqi:mapsPrompt hqi:Q34 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ35_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "secure credential propagation" ;
+    hqi:interpretation "Identity and access protection" ;
+    hqi:mapsPrompt hqi:Q35 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ36_QuantumThreatProtection a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "post-quantum secure infrastructure" ;
+    hqi:interpretation "Post-quantum protection" ;
+    hqi:mapsPrompt hqi:Q36 ;
+    hqi:mapsTopic hqi:topicQuantumThreatProtection .
+
+hqi:mapQ37_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "security properties" ;
+    hqi:interpretation "Security assessment" ;
+    hqi:mapsPrompt hqi:Q37 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ38_CloudIoTIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "cloud infrastructure" ;
+    hqi:interpretation "Cloud services" ;
+    hqi:mapsPrompt hqi:Q38 ;
+    hqi:mapsTopic hqi:topicCloudIoTIntegration .
+
+hqi:mapQ38_QuantumThreatProtection a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "post-quantum security models" ;
+    hqi:interpretation "Post-quantum protection" ;
+    hqi:mapsPrompt hqi:Q38 ;
+    hqi:mapsTopic hqi:topicQuantumThreatProtection .
+
+hqi:mapQ38_TrustModelArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "zero-trust" ;
+    hqi:interpretation "Trust assumptions" ;
+    hqi:mapsPrompt hqi:Q38 ;
+    hqi:mapsTopic hqi:topicTrustModelArchitecture .
+
+hqi:mapQ39_SystemArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "system design" ;
+    hqi:interpretation "System topology" ;
+    hqi:mapsPrompt hqi:Q39 ;
+    hqi:mapsTopic hqi:topicSystemArchitecture .
+
+hqi:mapQ39_TrustModelArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "placement of trusted nodes" ;
+    hqi:interpretation "Trust boundary placement" ;
+    hqi:mapsPrompt hqi:Q39 ;
+    hqi:mapsTopic hqi:topicTrustModelArchitecture .
+
+hqi:mapQ40_IntegrationArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "incorporated QKD protocols" ;
+    hqi:interpretation "Protocol integration" ;
+    hqi:mapsPrompt hqi:Q40 ;
+    hqi:mapsTopic hqi:topicIntegrationArchitecture .
+
+hqi:mapQ40_Security a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "security architecture" ;
+    hqi:interpretation "Protection architecture" ;
+    hqi:mapsPrompt hqi:Q40 ;
+    hqi:mapsTopic hqi:topicSecurity .
+
+hqi:mapQ41_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "blockchain data flows" ;
+    hqi:interpretation "Distributed ledger services" ;
+    hqi:mapsPrompt hqi:Q41 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ41_IntegrationArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "combine PQC and QKD mechanisms" ;
+    hqi:interpretation "Hybrid integration" ;
+    hqi:mapsPrompt hqi:Q41 ;
+    hqi:mapsTopic hqi:topicIntegrationArchitecture .
+
+hqi:mapQ41_QuantumThreatProtection a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "PQC and QKD" ;
+    hqi:interpretation "Choice of cryptographic protection" ;
+    hqi:mapsPrompt hqi:Q41 ;
+    hqi:mapsTopic hqi:topicQuantumThreatProtection .
+
+hqi:mapQ42_Scalability a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "scalable QKD" ;
+    hqi:interpretation "Multi-site scaling" ;
+    hqi:mapsPrompt hqi:Q42 ;
+    hqi:mapsTopic hqi:topicScalability .
+
+hqi:mapQ42_SystemArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "topological models" ;
+    hqi:interpretation "System topology" ;
+    hqi:mapsPrompt hqi:Q42 ;
+    hqi:mapsTopic hqi:topicSystemArchitecture .
+
+hqi:mapQ42_TrustModelArchitecture a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "trusted repeater chains" ;
+    hqi:interpretation "Trust assumptions" ;
+    hqi:mapsPrompt hqi:Q42 ;
+    hqi:mapsTopic hqi:topicTrustModelArchitecture .
+
+hqi:mapQ43_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "key generation workflows" ;
+    hqi:interpretation "Key generation process" ;
+    hqi:mapsPrompt hqi:Q43 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ43_KeyManagementSystemDesign a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "hybrid cryptosystem design" ;
+    hqi:interpretation "Architecture of key generation" ;
+    hqi:mapsPrompt hqi:Q43 ;
+    hqi:mapsTopic hqi:topicKeyManagementSystemDesign .
+
+hqi:mapQ44_KeyManagement a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "key provisioning" ;
+    hqi:interpretation "Key supply" ;
+    hqi:mapsPrompt hqi:Q44 ;
+    hqi:mapsTopic hqi:topicKeyManagement .
+
+hqi:mapQ44_Latency a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "latency" ;
+    hqi:interpretation "Transfer delay" ;
+    hqi:mapsPrompt hqi:Q44 ;
+    hqi:mapsTopic hqi:topicLatency .
+
+hqi:mapQ44_Throughput a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "throughput" ;
+    hqi:interpretation "Transfer rate" ;
+    hqi:mapsPrompt hqi:Q44 ;
+    hqi:mapsTopic hqi:topicThroughput .
+
+hqi:mapQ45_BlockchainIntegration a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "blockchain networks" ;
+    hqi:interpretation "Potential ledger deployment" ;
+    hqi:mapsPrompt hqi:Q45 ;
+    hqi:mapsTopic hqi:topicBlockchainIntegration .
+
+hqi:mapQ45_PhysicalLayerDesign a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "multi-core fiber" ;
+    hqi:interpretation "Transmission medium" ;
+    hqi:mapsPrompt hqi:Q45 ;
+    hqi:mapsTopic hqi:topicPhysicalLayerDesign .
+
+hqi:mapQ45_Scalability a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "scalability" ;
+    hqi:interpretation "Fibre network scaling" ;
+    hqi:mapsPrompt hqi:Q45 ;
+    hqi:mapsTopic hqi:topicScalability .
+
+hqi:mapQ46_Distance a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "context" ;
+    hqi:cue "deep-space communication links" ;
+    hqi:interpretation "Extended reach" ;
+    hqi:mapsPrompt hqi:Q46 ;
+    hqi:mapsTopic hqi:topicDistance .
+
+hqi:mapQ46_Latency a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "long-latency" ;
+    hqi:interpretation "Transfer delay" ;
+    hqi:mapsPrompt hqi:Q46 ;
+    hqi:mapsTopic hqi:topicLatency .
+
+hqi:mapQ47_InteroperabilityQuality a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "compatibility" ;
+    hqi:interpretation "Compatibility with installed equipment" ;
+    hqi:mapsPrompt hqi:Q47 ;
+    hqi:mapsTopic hqi:topicInteroperabilityQuality .
+
+hqi:mapQ47_PhysicalLayerDesign a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "optical infrastructure" ;
+    hqi:interpretation "Transmission medium" ;
+    hqi:mapsPrompt hqi:Q47 ;
+    hqi:mapsTopic hqi:topicPhysicalLayerDesign .
+
+hqi:mapQ47_Throughput a hqi:Mapping,
+        owl:NamedIndividual ;
+    hqi:basis "explicit" ;
+    hqi:cue "throughput" ;
+    hqi:interpretation "Transfer rate" ;
+    hqi:mapsPrompt hqi:Q47 ;
+    hqi:mapsTopic hqi:topicThroughput .
+
+hqi:mapsPrompt a owl:ObjectProperty ;
+    rdfs:domain hqi:Mapping ;
+    rdfs:range hqi:PrimaryPrompt .
+
+hqi:mapsTopic a owl:ObjectProperty ;
+    rdfs:domain hqi:Mapping ;
+    rdfs:range hqi:Requirement .
+
+hqi:mitigates a owl:ObjectProperty ;
+    rdfs:domain hqi:Requirement ;
+    rdfs:range hqi:Requirement .
+
+hqi:model a owl:Ontology ;
+    owl:versionInfo "HQI QKD revision 1" .
+
+hqi:predicateName a owl:DatatypeProperty ;
+    rdfs:domain hqi:RelationRecord ;
+    rdfs:range xsd:string .
+
+hqi:promptText a owl:DatatypeProperty ;
+    rdfs:domain hqi:Prompt ;
+    rdfs:range xsd:string .
+
+hqi:provenance a owl:DatatypeProperty ;
+    rdfs:domain hqi:RelationRecord ;
+    rdfs:range xsd:string .
+
+hqi:reading a owl:DatatypeProperty ;
+    rdfs:domain hqi:RelationRecord ;
+    rdfs:range xsd:string .
+
+hqi:requires a owl:ObjectProperty ;
+    rdfs:domain hqi:Requirement ;
+    rdfs:range hqi:Requirement .
+
+hqi:role a owl:DatatypeProperty ;
+    rdfs:domain hqi:Prompt ;
+    rdfs:range xsd:string .
+
+hqi:roleSource a owl:DatatypeProperty ;
+    rdfs:domain hqi:Prompt ;
+    rdfs:range xsd:string .
+
+hqi:sourceFacet a owl:DatatypeProperty ;
+    rdfs:domain hqi:Prompt ;
+    rdfs:range xsd:string .
+
+hqi:sourceParagraph a owl:DatatypeProperty ;
+    rdfs:domain hqi:Prompt ;
+    rdfs:range xsd:string .
+
+hqi:sourceSection a owl:DatatypeProperty ;
+    rdfs:domain hqi:Prompt ;
+    rdfs:range xsd:string .
+
+hqi:stage a owl:DatatypeProperty ;
+    rdfs:domain hqi:Prompt ;
+    rdfs:range xsd:string .
+
+hqi:supports a owl:ObjectProperty ;
+    rdfs:domain hqi:Requirement ;
+    rdfs:range hqi:Requirement .
+
+hqi:topicCompliance a hqi:Compliance,
+        owl:NamedIndividual ;
+    rdfs:label "Compliance" .
+
+hqi:topicDataIntegrityDesign a hqi:DataIntegrityDesign,
+        owl:NamedIndividual ;
+    rdfs:label "Data integrity design" .
+
+hqi:topicPrivacy a hqi:Privacy,
+        owl:NamedIndividual ;
+    rdfs:label "Privacy" .
+
+hqi:topicUsability a hqi:Usability,
+        owl:NamedIndividual ;
+    rdfs:label "Usability" .
+
+hqi:BlockchainIntegration a owl:Class ;
+    rdfs:label "Blockchain integration" ;
+    rdfs:subClassOf hqi:FunctionalRequirement .
+
+hqi:CloudIoTIntegration a owl:Class ;
+    rdfs:label "Cloud and IoT integration" ;
+    rdfs:subClassOf hqi:FunctionalRequirement .
+
+hqi:Compliance a owl:Class ;
+    rdfs:label "Compliance" ;
+    rdfs:subClassOf hqi:QualityRequirement .
+
+hqi:DataIntegrityDesign a owl:Class ;
+    rdfs:label "Data integrity design" ;
+    rdfs:subClassOf hqi:DesignConstraint .
+
+hqi:Distance a owl:Class ;
+    rdfs:label "Distance" ;
+    rdfs:subClassOf hqi:PerformanceRequirement .
+
+hqi:IntegrationArchitecture a owl:Class ;
+    rdfs:label "Integration architecture" ;
+    rdfs:subClassOf hqi:DesignConstraint .
+
+hqi:InteroperabilityQuality a owl:Class ;
+    rdfs:label "Interoperability quality" ;
+    rdfs:subClassOf hqi:QualityRequirement .
+
+hqi:KeyManagement a owl:Class ;
+    rdfs:label "Key management" ;
+    rdfs:subClassOf hqi:FunctionalRequirement .
+
+hqi:KeyManagementSystemDesign a owl:Class ;
+    rdfs:label "Key management system design" ;
+    rdfs:subClassOf hqi:DesignConstraint .
+
+hqi:Latency a owl:Class ;
+    rdfs:label "Latency" ;
+    rdfs:subClassOf hqi:PerformanceRequirement .
+
+hqi:PhysicalLayerDesign a owl:Class ;
+    rdfs:label "Physical layer design" ;
+    rdfs:subClassOf hqi:DesignConstraint .
+
+hqi:Privacy a owl:Class ;
+    rdfs:label "Privacy" ;
+    rdfs:subClassOf hqi:QualityRequirement .
+
+hqi:Q01 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "1!B3" ;
+    hqi:elicits hqi:topicIntegrationArchitecture ;
+    hqi:promptText "What key drivers or use cases led your organization to explore QKD-based solutions (e.g., secure TLS or IPSec channels)?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "7" ;
+    hqi:sourceSection "General Project Questions" ;
+    hqi:stage "Analysis" .
+
+hqi:Q02 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "1!B4" ;
+    hqi:elicits hqi:topicSecurity ;
+    hqi:promptText "How did your organization assess its readiness for adopting QKD-based secure communication?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "8" ;
+    hqi:sourceSection "General Project Questions" ;
+    hqi:stage "Analysis" .
+
+hqi:Q03 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "1!B5" ;
+    hqi:elicits hqi:topicIntegrationArchitecture ;
+    hqi:promptText "What are the operational drivers for adopting QKD in your data exchange systems (e.g., critical infrastructure or enterprise network)?" ;
+    hqi:role "Network Engineers",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "10" ;
+    hqi:sourceSection "General Project Questions" ;
+    hqi:stage "Analysis" .
+
+hqi:Q04 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B2" ;
+    hqi:elicits hqi:topicStakeholderCommunication ;
+    hqi:promptText "What challenges did your team face when trying to communicate QKD technology limitations or expectations to other stakeholders (e.g., management, customers)?" ;
+    hqi:role "Project Managers",
+        "Requirements Engineers" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR/QR" ;
+    hqi:sourceParagraph "13" ;
+    hqi:sourceSection "Stakeholder Engagement" ;
+    hqi:stage "Analysis" .
+
+hqi:Q05 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B3" ;
+    hqi:elicits hqi:topicStakeholderCommunication ;
+    hqi:promptText "What forms of stakeholder feedback were incorporated into the QKD validation process (for example, during a metropolitan testbed deployment)?" ;
+    hqi:role "Requirements Engineers",
+        "Testbed Coordinators" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR/QR" ;
+    hqi:sourceParagraph "14" ;
+    hqi:sourceSection "Stakeholder Engagement" ;
+    hqi:stage "Analysis" .
+
+hqi:Q08 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B6" ;
+    hqi:elicits hqi:topicSystemArchitecture ;
+    hqi:promptText "What role can software-defined networking (SDN) control or management systems play in the deployment and adaptability of QKD networks?" ;
+    hqi:role "Network Engineers",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "20" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q09 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B7" ;
+    hqi:elicits hqi:topicIntegrationArchitecture ;
+    hqi:promptText "What infrastructure-level trade-offs need to be considered when integrating QKD into existing Internet backbone systems?" ;
+    hqi:role "Network Engineers",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "21" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q10 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B8" ;
+    hqi:elicits hqi:topicKeyManagement ;
+    hqi:promptText "How has your organization implemented (or planned to implement) QKD for key provisioning, and what operational challenges or benefits have been observed?" ;
+    hqi:role "Operations Managers",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "22" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q14 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B12" ;
+    hqi:elicits hqi:topicKeyManagement ;
+    hqi:promptText "How might QKD enhance trust scoring or key provisioning in decentralized identity or reputation systems relevant to your organization?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "26" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q18 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B16" ;
+    hqi:elicits hqi:topicSecurity ;
+    hqi:promptText "What specific operational or threat models motivated your consideration of QKD in a defense context (or similarly high-security context)?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "30" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q19 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B17" ;
+    hqi:elicits hqi:topicResilience ;
+    hqi:promptText "What impact did QKD integration have on your grid or network’s resilience, particularly under partitioning or reconfiguration events?" ;
+    hqi:role "Operations Managers",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "31" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q23 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B21" ;
+    hqi:elicits hqi:topicBlockchainIntegration ;
+    hqi:promptText "How can QKD-generated quantum randomness enhance entropy sources or randomness validation in blockchain consensus mechanisms?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "37" ;
+    hqi:sourceSection "Domain-Specific Integration: Blockchain" ;
+    hqi:stage "Analysis" .
+
+hqi:Q31 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B29" ;
+    hqi:elicits hqi:topicSecurity ;
+    hqi:promptText "How does your organization currently secure outbound communications, and what limitations exist in your link-layer encryption (e.g., MACsec) deployment that QKD might address?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "QR" ;
+    hqi:sourceParagraph "49" ;
+    hqi:sourceSection "Security" ;
+    hqi:stage "Analysis" .
+
+hqi:Q35 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B33" ;
+    hqi:elicits hqi:topicSecurity ;
+    hqi:promptText "How does QKD support identity management or secure credential propagation in any digital twin or simulation environments your organization uses?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "QR" ;
+    hqi:sourceParagraph "53" ;
+    hqi:sourceSection "Security" ;
+    hqi:stage "Analysis" .
+
+hqi:Q36 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B34" ;
+    hqi:elicits hqi:topicQuantumThreatProtection ;
+    hqi:promptText "How is QKD positioned within your organization’s strategy for post-quantum secure infrastructure, alongside classical PQC solutions?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "QR" ;
+    hqi:sourceParagraph "54" ;
+    hqi:sourceSection "Security" ;
+    hqi:stage "Analysis" .
+
+hqi:Q37 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B35" ;
+    hqi:elicits hqi:topicSecurity ;
+    hqi:promptText "What security properties or attacker models were evaluated during your QKD system trials, and how did they influence the final configuration or policies?" ;
+    hqi:role "Risk Analysts",
+        "Security Experts" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "QR" ;
+    hqi:sourceParagraph "55" ;
+    hqi:sourceSection "Security" ;
+    hqi:stage "Analysis" .
+
+hqi:QuantumChannelParameters a owl:Class ;
+    rdfs:label "Quantum channel parameters" ;
+    rdfs:subClassOf hqi:DesignConstraint .
+
+hqi:QuantumThreatProtection a owl:Class ;
+    rdfs:label "Quantum threat protection" ;
+    rdfs:subClassOf hqi:QualityRequirement .
+
+hqi:Resilience a owl:Class ;
+    rdfs:label "Resilience" ;
+    rdfs:subClassOf hqi:QualityRequirement .
+
+hqi:ResourceUtilization a owl:Class ;
+    rdfs:label "Resource utilisation" ;
+    rdfs:subClassOf hqi:PerformanceRequirement .
+
+hqi:Scalability a owl:Class ;
+    rdfs:label "Scalability" ;
+    rdfs:subClassOf hqi:PerformanceRequirement .
+
+hqi:SecureKeyRate a owl:Class ;
+    rdfs:label "Secure key rate" ;
+    rdfs:subClassOf hqi:PerformanceRequirement .
+
+hqi:Security a owl:Class ;
+    rdfs:label "Security" ;
+    rdfs:subClassOf hqi:QualityRequirement .
+
+hqi:StakeholderCommunication a owl:Class ;
+    rdfs:label "Stakeholder communication" ;
+    rdfs:subClassOf hqi:FunctionalRequirement .
+
+hqi:SystemArchitecture a owl:Class ;
+    rdfs:label "System architecture" ;
+    rdfs:subClassOf hqi:DesignConstraint .
+
+hqi:SystemInteroperability a owl:Class ;
+    rdfs:label "System interoperability" ;
+    rdfs:subClassOf hqi:FunctionalRequirement .
+
+hqi:Throughput a owl:Class ;
+    rdfs:label "Throughput" ;
+    rdfs:subClassOf hqi:PerformanceRequirement .
+
+hqi:TrustModelArchitecture a owl:Class ;
+    rdfs:label "Trust model architecture" ;
+    rdfs:subClassOf hqi:DesignConstraint .
+
+hqi:Usability a owl:Class ;
+    rdfs:label "Usability" ;
+    rdfs:subClassOf hqi:QualityRequirement .
+
+hqi:topicQuantumChannelParameters a hqi:QuantumChannelParameters,
+        owl:NamedIndividual ;
+    rdfs:label "Quantum channel parameters" ;
+    hqi:mitigates hqi:topicSecureKeyRate .
+
+hqi:Q06 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B4" ;
+    hqi:elicits hqi:topicKeyManagement,
+        hqi:topicQuantumThreatProtection ;
+    hqi:promptText "Why was QKD preferred over post-quantum cryptography (PQC) or manual keying methods in your distributed energy or similar infrastructure?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "18" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Elicitation" .
+
+hqi:Q11 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B9" ;
+    hqi:elicits hqi:topicBlockchainIntegration,
+        hqi:topicIntegrationArchitecture ;
+    hqi:promptText "What are the proposed integration strategies between QKD-based key services and distributed ledger (blockchain) infrastructures in your use case?" ;
+    hqi:role "Blockchain Specialists",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "23" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q12 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B10" ;
+    hqi:elicits hqi:topicBlockchainIntegration,
+        hqi:topicSecurity ;
+    hqi:promptText "How might QKD improve the confidentiality and verifiability of smart contracts in distributed systems your organization uses?" ;
+    hqi:role "Blockchain Specialists",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "24" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q13 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B11" ;
+    hqi:elicits hqi:topicSecurity,
+        hqi:topicSystemArchitecture ;
+    hqi:promptText "What novel data structures or coordination protocols in your systems might require QKD to maintain cryptographic guarantees (that classical methods can’t easily provide)?" ;
+    hqi:role "Application Architects",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "25" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q15 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B13" ;
+    hqi:elicits hqi:topicIntegrationArchitecture,
+        hqi:topicSystemInteroperability ;
+    hqi:promptText "What technical challenges and benefits did you observe when integrating QKD into existing control-plane or physical infrastructure (e.g., electrical grid, telecom backbone)?" ;
+    hqi:role "Network Engineers",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "27" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q16 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B14" ;
+    hqi:elicits hqi:topicIntegrationArchitecture,
+        hqi:topicPhysicalLayerDesign ;
+    hqi:promptText "What technical adaptations were needed to integrate QKD into your optical transport network, and how did it impact your network’s control or management plane?" ;
+    hqi:role "Network Engineers",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "28" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q17 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B15" ;
+    hqi:elicits hqi:topicKeyManagement,
+        hqi:topicSystemArchitecture ;
+    hqi:promptText "How did the SDN controller (if used) influence QKD key management, topology configuration, or link monitoring in your deployment?" ;
+    hqi:role "Network Engineers",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "29" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q21 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B19" ;
+    hqi:elicits hqi:topicBlockchainIntegration,
+        hqi:topicKeyManagement ;
+    hqi:promptText "What approaches have been evaluated to ensure key synchronization when using QKD for blockchain-based timestamping or transactions?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "35" ;
+    hqi:sourceSection "Domain-Specific Integration: Blockchain" ;
+    hqi:stage "Analysis" .
+
+hqi:Q22 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B20" ;
+    hqi:elicits hqi:topicBlockchainIntegration,
+        hqi:topicIntegrationArchitecture ;
+    hqi:promptText "What network orchestration strategies have been explored for integrating QKD into software-defined blockchain overlays or consortium networks?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "36" ;
+    hqi:sourceSection "Domain-Specific Integration: Blockchain" ;
+    hqi:stage "Analysis" .
+
+hqi:Q24 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B22" ;
+    hqi:elicits hqi:topicBlockchainIntegration,
+        hqi:topicTrustModelArchitecture ;
+    hqi:promptText "What role does QKD play in the trust model of any quantum-enabled blockchain platforms you’ve considered (e.g., securing communication between nodes)?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "38" ;
+    hqi:sourceSection "Domain-Specific Integration: Blockchain" ;
+    hqi:stage "Analysis" .
+
+hqi:Q25 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B23" ;
+    hqi:elicits hqi:topicBlockchainIntegration,
+        hqi:topicIntegrationArchitecture ;
+    hqi:promptText "What integration patterns support the use of QKD in improving decentralized blockchain governance or data routing (if applicable)?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "39" ;
+    hqi:sourceSection "Domain-Specific Integration: Blockchain" ;
+    hqi:stage "Analysis" .
+
+hqi:Q27 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B25" ;
+    hqi:elicits hqi:topicBlockchainIntegration,
+        hqi:topicQuantumThreatProtection ;
+    hqi:promptText "What organizational factors influence your decision between adopting post-quantum cryptography vs. “quantum blockchain” approaches (integrating QKD) for securing distributed ledger systems?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "41" ;
+    hqi:sourceSection "Domain-Specific Integration: Blockchain" ;
+    hqi:stage "Analysis" .
+
+hqi:Q29 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B27" ;
+    hqi:elicits hqi:topicCloudIoTIntegration,
+        hqi:topicSecurity ;
+    hqi:promptText "What attack surfaces are mitigated by adopting side-channel-resistant QKD schemes in your cloud-based services (e.g., protection against cloud hypervisor attacks via quantum keys)?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "45" ;
+    hqi:sourceSection "Domain-Specific Integration: Cloud & IoT" ;
+    hqi:stage "Analysis" .
+
+hqi:Q32 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B30" ;
+    hqi:elicits hqi:topicKeyManagement,
+        hqi:topicScalability ;
+    hqi:promptText "What challenges have you encountered in scaling or managing cryptographic key distribution, and how would a quantum-secure approach improve this process?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "QR" ;
+    hqi:sourceParagraph "50" ;
+    hqi:sourceSection "Security" ;
+    hqi:stage "Analysis" .
+
+hqi:Q33 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B31" ;
+    hqi:elicits hqi:topicKeyManagement,
+        hqi:topicScalability ;
+    hqi:promptText "What challenges are faced when distributing and managing keys across dynamic or large-scale quantum-secure networks (for instance, in a multinational corporate network or between data centers)?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "QR" ;
+    hqi:sourceParagraph "51" ;
+    hqi:sourceSection "Security" ;
+    hqi:stage "Analysis" .
+
+hqi:Q34 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B32" ;
+    hqi:elicits hqi:topicKeyManagement,
+        hqi:topicSecurity ;
+    hqi:promptText "How can QKD integration improve the security posture in software-defined network (SDN) managed enterprise or government networks? (E.g., securing control traffic or key exchanges in SDN contexts.)" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "QR" ;
+    hqi:sourceParagraph "52" ;
+    hqi:sourceSection "Security" ;
+    hqi:stage "Analysis" .
+
+hqi:Q39 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B37" ;
+    hqi:elicits hqi:topicSystemArchitecture,
+        hqi:topicTrustModelArchitecture ;
+    hqi:promptText "What architectural or system design considerations shaped your QKD network deployment (e.g., topology, placement of trusted nodes, use of quantum repeaters)?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "DC" ;
+    hqi:sourceParagraph "60" ;
+    hqi:sourceSection "Model & Architecture Design" ;
+    hqi:stage "Analysis" .
+
+hqi:Q40 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B38" ;
+    hqi:elicits hqi:topicIntegrationArchitecture,
+        hqi:topicSecurity ;
+    hqi:promptText "How has your overall security architecture incorporated QKD protocols in addition to or instead of classical methods? (For example, do you run QKD parallel to existing VPNs, or did it replace certain PKI elements?)" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "DC" ;
+    hqi:sourceParagraph "61" ;
+    hqi:sourceSection "Model & Architecture Design" ;
+    hqi:stage "Analysis" .
+
+hqi:Q43 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B41" ;
+    hqi:elicits hqi:topicKeyManagement,
+        hqi:topicKeyManagementSystemDesign ;
+    hqi:promptText "How is entropy from QKD integrated into your key generation workflows, and how does it affect your hybrid cryptosystem design (if you use QKD-generated randomness for other cryptographic processes)?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "DC" ;
+    hqi:sourceParagraph "64" ;
+    hqi:sourceSection "Model & Architecture Design" ;
+    hqi:stage "Analysis" .
+
+hqi:Q46 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B44" ;
+    hqi:elicits hqi:topicDistance,
+        hqi:topicLatency ;
+    hqi:promptText "What constraints or adaptations are required for QKD when securing long-latency or deep-space communication links (if applicable to your context, such as satellite QKD or interplanetary communication)?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "PR" ;
+    hqi:sourceParagraph "68" ;
+    hqi:sourceSection "Performance" ;
+    hqi:stage "Analysis" .
+
+hqi:topicDistance a hqi:Distance,
+        owl:NamedIndividual ;
+    rdfs:label "Distance" .
+
+hqi:topicResourceUtilization a hqi:ResourceUtilization,
+        owl:NamedIndividual ;
+    rdfs:label "Resource utilisation" .
+
+hqi:Q07 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B5" ;
+    hqi:elicits hqi:topicKeyManagement,
+        hqi:topicKeyManagementSystemDesign,
+        hqi:topicResilience ;
+    hqi:promptText "What planning and resilience factors were most critical in implementing a QKD-based key management system in your organization?" ;
+    hqi:role "Network Engineers",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "19" ;
+    hqi:sourceSection "General Integration Considerations" ;
+    hqi:stage "Analysis" .
+
+hqi:Q20 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B18" ;
+    hqi:elicits hqi:topicBlockchainIntegration,
+        hqi:topicKeyManagement,
+        hqi:topicSecurity ;
+    hqi:promptText "How can QKD-based key exchange improve identity authentication or consensus reliability in blockchain systems you are involved with?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "34" ;
+    hqi:sourceSection "Domain-Specific Integration: Blockchain" ;
+    hqi:stage "Analysis" .
+
+hqi:Q26 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B24" ;
+    hqi:elicits hqi:topicBlockchainIntegration,
+        hqi:topicCloudIoTIntegration,
+        hqi:topicSecurity ;
+    hqi:promptText "How can QKD assist in authenticating and securing IoT devices in blockchain-managed ecosystems (e.g., supply chain IoT devices recording data on a ledger)?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "40" ;
+    hqi:sourceSection "Domain-Specific Integration: Blockchain" ;
+    hqi:stage "Analysis" .
+
+hqi:Q28 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B26" ;
+    hqi:elicits hqi:topicCloudIoTIntegration,
+        hqi:topicKeyManagement,
+        hqi:topicResourceUtilization ;
+    hqi:promptText "How does your system distribute and manage QKD-derived keys across low-power or embedded IoT devices, if at all? Are there specific challenges in those environments (memory, compute constraints)?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "44" ;
+    hqi:sourceSection "Domain-Specific Integration: Cloud & IoT" ;
+    hqi:stage "Analysis" .
+
+hqi:Q30 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B28" ;
+    hqi:elicits hqi:topicCloudIoTIntegration,
+        hqi:topicQuantumThreatProtection,
+        hqi:topicSecurity ;
+    hqi:promptText "What are the key technical or operational differences you’ve seen when securing cloud storage with QKD versus using lattice-based post-quantum cryptography? Do you use both in a complementary way?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "FR" ;
+    hqi:sourceParagraph "46" ;
+    hqi:sourceSection "Domain-Specific Integration: Cloud & IoT" ;
+    hqi:stage "Analysis" .
+
+hqi:Q38 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B36" ;
+    hqi:elicits hqi:topicCloudIoTIntegration,
+        hqi:topicQuantumThreatProtection,
+        hqi:topicTrustModelArchitecture ;
+    hqi:promptText "What role does QKD play in your cloud infrastructure’s transition to zero-trust or post-quantum security models?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "item" ;
+    hqi:sourceFacet "QR" ;
+    hqi:sourceParagraph "56" ;
+    hqi:sourceSection "Security" ;
+    hqi:stage "Analysis" .
+
+hqi:Q41 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B39" ;
+    hqi:elicits hqi:topicBlockchainIntegration,
+        hqi:topicIntegrationArchitecture,
+        hqi:topicQuantumThreatProtection ;
+    hqi:promptText "How does your architecture differentiate or combine PQC and QKD mechanisms to secure blockchain data flows (if applicable)?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "DC" ;
+    hqi:sourceParagraph "62" ;
+    hqi:sourceSection "Model & Architecture Design" ;
+    hqi:stage "Analysis" .
+
+hqi:Q42 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B40" ;
+    hqi:elicits hqi:topicScalability,
+        hqi:topicSystemArchitecture,
+        hqi:topicTrustModelArchitecture ;
+    hqi:promptText "What topological models and protocol designs have you evaluated to support scalable QKD for multi-user or multi-site networks (e.g., hub-and-spoke vs. mesh, trusted repeater chains, etc.)?" ;
+    hqi:role "Security Experts",
+        "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "DC" ;
+    hqi:sourceParagraph "63" ;
+    hqi:sourceSection "Model & Architecture Design" ;
+    hqi:stage "Analysis" .
+
+hqi:Q44 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B42" ;
+    hqi:elicits hqi:topicKeyManagement,
+        hqi:topicLatency,
+        hqi:topicThroughput ;
+    hqi:promptText "How do performance limitations in classical encryption protocols influence your interest in alternate key provisioning technologies such as QKD? (E.g., is there a latency or throughput issue with current key exchange that you hope QKD will solve?)" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "PR" ;
+    hqi:sourceParagraph "66" ;
+    hqi:sourceSection "Performance" ;
+    hqi:stage "Analysis" .
+
+hqi:Q45 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B43" ;
+    hqi:elicits hqi:topicBlockchainIntegration,
+        hqi:topicPhysicalLayerDesign,
+        hqi:topicScalability ;
+    hqi:promptText "What performance or scalability challenges arise when deploying QKD across multi-core fiber (MCF) infrastructure potentially used for high-bandwidth networks or blockchain networks?" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "PR" ;
+    hqi:sourceParagraph "67" ;
+    hqi:sourceSection "Performance" ;
+    hqi:stage "Analysis" .
+
+hqi:Q47 a hqi:PrimaryPrompt,
+        owl:NamedIndividual ;
+    hqi:annexRow "2!B45" ;
+    hqi:elicits hqi:topicInteroperabilityQuality,
+        hqi:topicPhysicalLayerDesign,
+        hqi:topicThroughput ;
+    hqi:promptText "What were the key lessons from deploying QKD over existing optical infrastructure in terms of performance, compatibility, and error rates? (For instance, did you observe significant throughput drop, or need special amplifiers, etc.)" ;
+    hqi:role "System Architects" ;
+    hqi:roleSource "section" ;
+    hqi:sourceFacet "PR" ;
+    hqi:sourceParagraph "69" ;
+    hqi:sourceSection "Performance" ;
+    hqi:stage "Analysis" .
+
+hqi:topicInteroperabilityQuality a hqi:InteroperabilityQuality,
+        owl:NamedIndividual ;
+    rdfs:label "Interoperability quality" ;
+    hqi:supports hqi:topicSystemInteroperability .
+
+hqi:FollowUp a owl:Class ;
+    rdfs:subClassOf hqi:Prompt .
+
+hqi:topicLatency a hqi:Latency,
+        owl:NamedIndividual ;
+    rdfs:label "Latency" .
+
+hqi:topicResilience a hqi:Resilience,
+        owl:NamedIndividual ;
+    rdfs:label "Resilience" .
+
+hqi:topicStakeholderCommunication a hqi:StakeholderCommunication,
+        owl:NamedIndividual ;
+    rdfs:label "Stakeholder communication" .
+
+hqi:topicThroughput a hqi:Throughput,
+        owl:NamedIndividual ;
+    rdfs:label "Throughput" .
+
+hqi:topicKeyManagementSystemDesign a hqi:KeyManagementSystemDesign,
+        owl:NamedIndividual ;
+    rdfs:label "Key management system design" ;
+    hqi:mitigates hqi:topicSecureKeyRate .
+
+hqi:topicSystemInteroperability a hqi:SystemInteroperability,
+        owl:NamedIndividual ;
+    rdfs:label "System interoperability" ;
+    hqi:conflictsWith hqi:topicIntegrationArchitecture .
+
+hqi:FunctionalRequirement a owl:Class ;
+    rdfs:label "FR" ;
+    rdfs:subClassOf hqi:Requirement .
+
+hqi:PerformanceRequirement a owl:Class ;
+    rdfs:label "PR" ;
+    rdfs:subClassOf hqi:Requirement .
+
+hqi:topicPhysicalLayerDesign a hqi:PhysicalLayerDesign,
+        owl:NamedIndividual ;
+    rdfs:label "Physical layer design" .
+
+hqi:DesignConstraint a owl:Class ;
+    rdfs:label "DC" ;
+    rdfs:subClassOf hqi:Requirement .
+
+hqi:topicSecureKeyRate a hqi:SecureKeyRate,
+        owl:NamedIndividual ;
+    rdfs:label "Secure key rate" ;
+    hqi:conflictsWith hqi:topicSecurity .
+
+hqi:QualityRequirement a owl:Class ;
+    rdfs:label "QR" ;
+    rdfs:subClassOf hqi:Requirement .
+
+hqi:topicScalability a hqi:Scalability,
+        owl:NamedIndividual ;
+    rdfs:label "Scalability" .
+
+hqi:topicTrustModelArchitecture a hqi:TrustModelArchitecture,
+        owl:NamedIndividual ;
+    rdfs:label "Trust model architecture" ;
+    hqi:mitigates hqi:topicSecureKeyRate .
+
+hqi:Prompt a owl:Class .
+
+hqi:topicCloudIoTIntegration a hqi:CloudIoTIntegration,
+        owl:NamedIndividual ;
+    rdfs:label "Cloud and IoT integration" .
+
+hqi:topicSystemArchitecture a hqi:SystemArchitecture,
+        owl:NamedIndividual ;
+    rdfs:label "System architecture" .
+
+hqi:RelationRecord a owl:Class .
+
+hqi:topicQuantumThreatProtection a hqi:QuantumThreatProtection,
+        owl:NamedIndividual ;
+    rdfs:label "Quantum threat protection" .
+
+hqi:Requirement a owl:Class .
+
+hqi:topicIntegrationArchitecture a hqi:IntegrationArchitecture,
+        owl:NamedIndividual ;
+    rdfs:label "Integration architecture" .
+
+hqi:topicBlockchainIntegration a hqi:BlockchainIntegration,
+        owl:NamedIndividual ;
+    rdfs:label "Blockchain integration" .
+
+hqi:topicKeyManagement a hqi:KeyManagement,
+        owl:NamedIndividual ;
+    rdfs:label "Key management" ;
+    hqi:hasQuality hqi:topicSecurity .
+
+hqi:topicSecurity a hqi:Security,
+        owl:NamedIndividual ;
+    rdfs:label "Security" .
+
+hqi:PrimaryPrompt a owl:Class ;
+    rdfs:subClassOf hqi:Prompt .
+
+hqi:Mapping a owl:Class .
+

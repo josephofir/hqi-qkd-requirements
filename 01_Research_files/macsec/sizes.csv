@@ -1,0 +1,9 @@
+peer_ids,baseline_bytes,extended_bytes,difference_bytes,design
+1,64,92,28,revision sensitivity
+2,76,104,28,repository configuration
+3,88,116,28,revision sensitivity
+4,100,128,28,revision sensitivity
+5,112,140,28,revision sensitivity
+6,124,152,28,revision sensitivity
+7,136,164,28,revision sensitivity
+8,148,176,28,revision sensitivity

@@ -1,0 +1,67 @@
+@prefix hqi: <http://example.org/hqi#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+hqi:PrimaryShape a sh:NodeShape ;
+    sh:targetClass hqi:PrimaryPrompt ;
+    sh:property [ sh:path hqi:elicits ; sh:minCount 1 ; sh:class hqi:Requirement ] ;
+    sh:property [ sh:path hqi:stage ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( "Analysis" "Elicitation" ) ] ;
+    sh:property [ sh:path hqi:annexRow ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] .
+
+hqi:PromptShape a sh:NodeShape ;
+    sh:targetClass hqi:Prompt ;
+    sh:property [ sh:path hqi:promptText ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path hqi:role ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path hqi:sourceParagraph ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ] .
+
+hqi:FollowUpShape a sh:NodeShape ;
+    sh:targetClass hqi:FollowUp ;
+    sh:property [ sh:path hqi:elicits ; sh:maxCount 0 ] .
+
+hqi:MappingShape a sh:NodeShape ;
+    sh:targetClass hqi:Mapping ;
+    sh:property [ sh:path hqi:mapsPrompt ; sh:minCount 1 ; sh:maxCount 1 ; sh:class hqi:PrimaryPrompt ] ;
+    sh:property [ sh:path hqi:mapsTopic ; sh:minCount 1 ; sh:maxCount 1 ; sh:class hqi:Requirement ] ;
+    sh:property [ sh:path hqi:cue ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path hqi:basis ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( "explicit" "context" ) ] ;
+    sh:sparql [
+      sh:message "Every mapping must preserve a matching graph edge and an exact source cue." ;
+      sh:select """
+        PREFIX hqi: <http://example.org/hqi#>
+        SELECT $this WHERE {
+          $this hqi:mapsPrompt ?q ; hqi:mapsTopic ?topic ; hqi:cue ?cue .
+          ?q hqi:promptText ?text .
+          FILTER (!CONTAINS(?text, ?cue) || NOT EXISTS { ?q hqi:elicits ?topic })
+        }
+      """
+    ] .
+
+hqi:TraceShape a sh:NodeShape ;
+    sh:targetSubjectsOf hqi:elicits ;
+    sh:class hqi:PrimaryPrompt ;
+    sh:sparql [
+      sh:message "Each elicitation edge requires an annotation record for the same prompt and topic." ;
+      sh:select """
+        PREFIX hqi: <http://example.org/hqi#>
+        SELECT $this WHERE {
+          $this hqi:elicits ?topic .
+          FILTER NOT EXISTS { ?mapping a hqi:Mapping ; hqi:mapsPrompt $this ; hqi:mapsTopic ?topic }
+        }
+      """
+    ] .
+
+hqi:ConflictShape a sh:NodeShape ;
+    sh:targetSubjectsOf hqi:conflictsWith ;
+    sh:class hqi:Requirement ;
+    sh:property [ sh:path hqi:conflictsWith ; sh:class hqi:Requirement ] ;
+    sh:sparql [
+      sh:message "Conflict edges in this release always connect two distinct requirement topic individuals." ;
+      sh:select """
+        PREFIX hqi: <http://example.org/hqi#>
+        SELECT $this WHERE { $this hqi:conflictsWith $this }
+      """
+    ] .

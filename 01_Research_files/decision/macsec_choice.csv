@@ -1,0 +1,145 @@
+coding,mandatory,budget,inclusion,unit,subclasses,reachable,matched,denominator,nondominated,weight_min,weight_max,optimal_at_0.90,example
+combined,Q31,9,neither,responses,19,19,0,22,1,19/21,1,0,A
+combined,Q31,9,Q01,responses,18,19,11,22,1,19/21,19/21,0,
+combined,Q31,9,Q03,responses,18,19,11,22,1,19/21,19/21,0,B
+combined,Q31,9,both,responses,17,19,22,22,1,0,19/21,1,C
+combined,Q31,9,neither,contributors,19,19,0,13,1,209/222,1,0,A
+combined,Q31,9,Q01,contributors,18,19,11,13,1,38/51,209/222,1,
+combined,Q31,9,Q03,contributors,18,19,11,13,1,38/51,209/222,1,B
+combined,Q31,9,both,contributors,17,19,13,13,1,0,38/51,0,C
+combined,Q31,9,neither,complete_turn_responses,19,19,0,20,1,209/229,1,0,A
+combined,Q31,9,Q01,complete_turn_responses,18,19,9,20,0,,,0,
+combined,Q31,9,Q03,complete_turn_responses,18,19,11,20,1,171/191,209/229,1,B
+combined,Q31,9,both,complete_turn_responses,17,19,20,20,1,0,171/191,0,C
+combined,Q31,10,neither,responses,19,19,0,22,0,1,1,0,
+combined,Q31,10,Q01,responses,19,19,11,22,1,19/21,1,0,
+combined,Q31,10,Q03,responses,19,19,11,22,1,19/21,1,0,
+combined,Q31,10,both,responses,18,19,22,22,1,0,19/21,1,D
+combined,Q31,10,neither,contributors,19,19,0,13,0,1,1,0,
+combined,Q31,10,Q01,contributors,19,19,11,13,1,38/51,1,1,
+combined,Q31,10,Q03,contributors,19,19,11,13,1,38/51,1,1,
+combined,Q31,10,both,contributors,18,19,13,13,1,0,38/51,0,D
+combined,Q31,10,neither,complete_turn_responses,19,19,0,20,0,1,1,0,
+combined,Q31,10,Q01,complete_turn_responses,19,19,9,20,0,1,1,0,
+combined,Q31,10,Q03,complete_turn_responses,19,19,11,20,1,171/191,1,1,
+combined,Q31,10,both,complete_turn_responses,18,19,20,20,1,0,171/191,0,D
+combined,Q31,11,neither,responses,19,19,0,22,0,1,1,0,
+combined,Q31,11,Q01,responses,19,19,11,22,0,1,1,0,
+combined,Q31,11,Q03,responses,19,19,11,22,0,1,1,0,
+combined,Q31,11,both,responses,19,19,22,22,1,0,1,1,E
+combined,Q31,11,neither,contributors,19,19,0,13,0,1,1,0,
+combined,Q31,11,Q01,contributors,19,19,11,13,0,1,1,0,
+combined,Q31,11,Q03,contributors,19,19,11,13,0,1,1,0,
+combined,Q31,11,both,contributors,19,19,13,13,1,0,1,1,E
+combined,Q31,11,neither,complete_turn_responses,19,19,0,20,0,1,1,0,
+combined,Q31,11,Q01,complete_turn_responses,19,19,9,20,0,1,1,0,
+combined,Q31,11,Q03,complete_turn_responses,19,19,11,20,0,1,1,0,
+combined,Q31,11,both,complete_turn_responses,19,19,20,20,1,0,1,1,E
+combined,Q04 Q31,9,neither,responses,19,19,0,22,1,19/21,1,0,A
+combined,Q04 Q31,9,Q01,responses,18,19,11,22,1,19/23,19/21,1,
+combined,Q04 Q31,9,Q03,responses,18,19,11,22,1,19/23,19/21,1,B
+combined,Q04 Q31,9,both,responses,16,19,22,22,1,0,19/23,0,
+combined,Q04 Q31,9,neither,contributors,19,19,0,13,1,209/222,1,0,A
+combined,Q04 Q31,9,Q01,contributors,18,19,11,13,1,19/32,209/222,1,
+combined,Q04 Q31,9,Q03,contributors,18,19,11,13,1,19/32,209/222,1,B
+combined,Q04 Q31,9,both,contributors,16,19,13,13,1,0,19/32,0,
+combined,Q04 Q31,9,neither,complete_turn_responses,19,19,0,20,1,209/229,1,0,A
+combined,Q04 Q31,9,Q01,complete_turn_responses,18,19,9,20,0,,,0,
+combined,Q04 Q31,9,Q03,complete_turn_responses,18,19,11,20,1,171/211,209/229,1,B
+combined,Q04 Q31,9,both,complete_turn_responses,16,19,20,20,1,0,171/211,0,
+combined,Q04 Q31,10,neither,responses,19,19,0,22,0,1,1,0,
+combined,Q04 Q31,10,Q01,responses,19,19,11,22,1,19/21,1,0,
+combined,Q04 Q31,10,Q03,responses,19,19,11,22,1,19/21,1,0,
+combined,Q04 Q31,10,both,responses,18,19,22,22,1,0,19/21,1,D
+combined,Q04 Q31,10,neither,contributors,19,19,0,13,0,1,1,0,
+combined,Q04 Q31,10,Q01,contributors,19,19,11,13,1,38/51,1,1,
+combined,Q04 Q31,10,Q03,contributors,19,19,11,13,1,38/51,1,1,
+combined,Q04 Q31,10,both,contributors,18,19,13,13,1,0,38/51,0,D
+combined,Q04 Q31,10,neither,complete_turn_responses,19,19,0,20,0,1,1,0,
+combined,Q04 Q31,10,Q01,complete_turn_responses,19,19,9,20,0,1,1,0,
+combined,Q04 Q31,10,Q03,complete_turn_responses,19,19,11,20,1,171/191,1,1,
+combined,Q04 Q31,10,both,complete_turn_responses,18,19,20,20,1,0,171/191,0,D
+combined,Q04 Q31,11,neither,responses,19,19,0,22,0,1,1,0,
+combined,Q04 Q31,11,Q01,responses,19,19,11,22,0,1,1,0,
+combined,Q04 Q31,11,Q03,responses,19,19,11,22,0,1,1,0,
+combined,Q04 Q31,11,both,responses,19,19,22,22,1,0,1,1,E
+combined,Q04 Q31,11,neither,contributors,19,19,0,13,0,1,1,0,
+combined,Q04 Q31,11,Q01,contributors,19,19,11,13,0,1,1,0,
+combined,Q04 Q31,11,Q03,contributors,19,19,11,13,0,1,1,0,
+combined,Q04 Q31,11,both,contributors,19,19,13,13,1,0,1,1,E
+combined,Q04 Q31,11,neither,complete_turn_responses,19,19,0,20,0,1,1,0,
+combined,Q04 Q31,11,Q01,complete_turn_responses,19,19,9,20,0,1,1,0,
+combined,Q04 Q31,11,Q03,complete_turn_responses,19,19,11,20,0,1,1,0,
+combined,Q04 Q31,11,both,complete_turn_responses,19,19,20,20,1,0,1,1,E
+explicit,Q31,9,neither,responses,17,17,0,22,1,17/19,1,1,
+explicit,Q31,9,Q01,responses,16,17,11,22,1,17/19,17/19,0,
+explicit,Q31,9,Q03,responses,16,17,11,22,1,17/19,17/19,0,
+explicit,Q31,9,both,responses,15,17,22,22,1,0,17/19,0,
+explicit,Q31,9,neither,contributors,17,17,0,13,1,187/200,1,0,
+explicit,Q31,9,Q01,contributors,16,17,11,13,1,34/47,187/200,1,
+explicit,Q31,9,Q03,contributors,16,17,11,13,1,34/47,187/200,1,
+explicit,Q31,9,both,contributors,15,17,13,13,1,0,34/47,0,
+explicit,Q31,9,neither,complete_turn_responses,17,17,0,20,1,187/207,1,0,
+explicit,Q31,9,Q01,complete_turn_responses,16,17,9,20,0,,,0,
+explicit,Q31,9,Q03,complete_turn_responses,16,17,11,20,1,153/173,187/207,1,
+explicit,Q31,9,both,complete_turn_responses,15,17,20,20,1,0,153/173,0,
+explicit,Q31,10,neither,responses,17,17,0,22,0,1,1,0,
+explicit,Q31,10,Q01,responses,17,17,11,22,1,17/19,1,1,
+explicit,Q31,10,Q03,responses,17,17,11,22,1,17/19,1,1,
+explicit,Q31,10,both,responses,16,17,22,22,1,0,17/19,0,
+explicit,Q31,10,neither,contributors,17,17,0,13,0,1,1,0,
+explicit,Q31,10,Q01,contributors,17,17,11,13,1,34/47,1,1,
+explicit,Q31,10,Q03,contributors,17,17,11,13,1,34/47,1,1,
+explicit,Q31,10,both,contributors,16,17,13,13,1,0,34/47,0,
+explicit,Q31,10,neither,complete_turn_responses,17,17,0,20,0,1,1,0,
+explicit,Q31,10,Q01,complete_turn_responses,17,17,9,20,0,1,1,0,
+explicit,Q31,10,Q03,complete_turn_responses,17,17,11,20,1,153/173,1,1,
+explicit,Q31,10,both,complete_turn_responses,16,17,20,20,1,0,153/173,0,
+explicit,Q31,11,neither,responses,17,17,0,22,0,1,1,0,
+explicit,Q31,11,Q01,responses,17,17,11,22,0,1,1,0,
+explicit,Q31,11,Q03,responses,17,17,11,22,0,1,1,0,
+explicit,Q31,11,both,responses,17,17,22,22,1,0,1,1,
+explicit,Q31,11,neither,contributors,17,17,0,13,0,1,1,0,
+explicit,Q31,11,Q01,contributors,17,17,11,13,0,1,1,0,
+explicit,Q31,11,Q03,contributors,17,17,11,13,0,1,1,0,
+explicit,Q31,11,both,contributors,17,17,13,13,1,0,1,1,
+explicit,Q31,11,neither,complete_turn_responses,17,17,0,20,0,1,1,0,
+explicit,Q31,11,Q01,complete_turn_responses,17,17,9,20,0,1,1,0,
+explicit,Q31,11,Q03,complete_turn_responses,17,17,11,20,0,1,1,0,
+explicit,Q31,11,both,complete_turn_responses,17,17,20,20,1,0,1,1,
+explicit,Q04 Q31,9,neither,responses,17,17,0,22,1,17/19,1,1,
+explicit,Q04 Q31,9,Q01,responses,16,17,11,22,1,17/19,17/19,0,
+explicit,Q04 Q31,9,Q03,responses,16,17,11,22,1,17/19,17/19,0,
+explicit,Q04 Q31,9,both,responses,15,17,22,22,1,0,17/19,0,
+explicit,Q04 Q31,9,neither,contributors,17,17,0,13,1,187/200,1,0,
+explicit,Q04 Q31,9,Q01,contributors,16,17,11,13,1,34/47,187/200,1,
+explicit,Q04 Q31,9,Q03,contributors,16,17,11,13,1,34/47,187/200,1,
+explicit,Q04 Q31,9,both,contributors,15,17,13,13,1,0,34/47,0,
+explicit,Q04 Q31,9,neither,complete_turn_responses,17,17,0,20,1,187/207,1,0,
+explicit,Q04 Q31,9,Q01,complete_turn_responses,16,17,9,20,0,,,0,
+explicit,Q04 Q31,9,Q03,complete_turn_responses,16,17,11,20,1,153/173,187/207,1,
+explicit,Q04 Q31,9,both,complete_turn_responses,15,17,20,20,1,0,153/173,0,
+explicit,Q04 Q31,10,neither,responses,17,17,0,22,0,1,1,0,
+explicit,Q04 Q31,10,Q01,responses,17,17,11,22,1,17/19,1,1,
+explicit,Q04 Q31,10,Q03,responses,17,17,11,22,1,17/19,1,1,
+explicit,Q04 Q31,10,both,responses,16,17,22,22,1,0,17/19,0,
+explicit,Q04 Q31,10,neither,contributors,17,17,0,13,0,1,1,0,
+explicit,Q04 Q31,10,Q01,contributors,17,17,11,13,1,34/47,1,1,
+explicit,Q04 Q31,10,Q03,contributors,17,17,11,13,1,34/47,1,1,
+explicit,Q04 Q31,10,both,contributors,16,17,13,13,1,0,34/47,0,
+explicit,Q04 Q31,10,neither,complete_turn_responses,17,17,0,20,0,1,1,0,
+explicit,Q04 Q31,10,Q01,complete_turn_responses,17,17,9,20,0,1,1,0,
+explicit,Q04 Q31,10,Q03,complete_turn_responses,17,17,11,20,1,153/173,1,1,
+explicit,Q04 Q31,10,both,complete_turn_responses,16,17,20,20,1,0,153/173,0,
+explicit,Q04 Q31,11,neither,responses,17,17,0,22,0,1,1,0,
+explicit,Q04 Q31,11,Q01,responses,17,17,11,22,0,1,1,0,
+explicit,Q04 Q31,11,Q03,responses,17,17,11,22,0,1,1,0,
+explicit,Q04 Q31,11,both,responses,17,17,22,22,1,0,1,1,
+explicit,Q04 Q31,11,neither,contributors,17,17,0,13,0,1,1,0,
+explicit,Q04 Q31,11,Q01,contributors,17,17,11,13,0,1,1,0,
+explicit,Q04 Q31,11,Q03,contributors,17,17,11,13,0,1,1,0,
+explicit,Q04 Q31,11,both,contributors,17,17,13,13,1,0,1,1,
+explicit,Q04 Q31,11,neither,complete_turn_responses,17,17,0,20,0,1,1,0,
+explicit,Q04 Q31,11,Q01,complete_turn_responses,17,17,9,20,0,1,1,0,
+explicit,Q04 Q31,11,Q03,complete_turn_responses,17,17,11,20,0,1,1,0,
+explicit,Q04 Q31,11,both,complete_turn_responses,17,17,20,20,1,0,1,1,

@@ -1,0 +1,5 @@
+test,prompt_id,peer_identifiers,layout,criterion,limit_bytes,observed_bytes,criterion_outcome,evidence
+Serialisation boundary test,Q31,2,Baseline,Encoded size at most the specified limit,103,76,within limit,macsec/sizes.csv
+Serialisation boundary test,Q31,2,Extended,Encoded size at most the specified limit,103,104,exceeds limit,macsec/sizes.csv
+Serialisation boundary test,Q31,2,Baseline,Encoded size at most the specified limit,104,76,within limit,macsec/sizes.csv
+Serialisation boundary test,Q31,2,Extended,Encoded size at most the specified limit,104,104,within limit,macsec/sizes.csv

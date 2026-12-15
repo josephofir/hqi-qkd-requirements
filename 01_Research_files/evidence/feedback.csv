@@ -1,0 +1,5 @@
+concern,matrix_row,comparison_class,explicit_ids,context_ids,working_ids,proposed_id,interpretation
+Resilience,7,Resilience,Q07 Q19,,E09 E48,,Q19 broadens the grid question to networks and retains partition and reconfiguration as examples.
+Compliance auditing,6,Compliance,,,,N02,The aggregate assessment rates compliance fully across all three dimensions. The proposed N02 asks for obligations and supporting evidence.
+Integration without trusted nodes,,TrustModelArchitecture,Q24 Q38 Q39 Q42,,E05,,Q39 addresses trusted node placement and Q42 addresses trusted repeater chains. These are related architectural questions with a broader scope than the reported concern.
+Mitigation of quantum threats,9,QuantumThreatProtection,Q36 Q38,Q06 Q27 Q30 Q41,E32,,Q30 adds complementary use of cryptographic mechanisms to the working comparison. Objectives and trade-offs retain partial ratings.

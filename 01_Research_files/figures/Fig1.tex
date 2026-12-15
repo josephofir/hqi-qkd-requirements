@@ -1,0 +1,52 @@
+% Two aligned projections of a readiness decision, drawn in iStar notation.
+% Panel (a) is an SD view. Panel (b) expands the adopter's rationale.
+\begin{tikzpicture}[x=1bp,y=-1bp,line width=.65bp,draw=black,
+ every node/.style={font=\sffamily\fontsize{10.3}{12}\selectfont,inner sep=0bp,align=center},
+ panel/.style={font=\sffamily\bfseries\fontsize{10.8}{12}\selectfont,anchor=west},
+ actor/.style={circle,minimum size=59bp,draw},
+ item/.style={draw,minimum height=31bp,minimum width=78bp},
+ link/.style={-{Stealth[width=4.6bp,length=5.3bp]}},
+ labeltext/.style={font=\rmfamily\itshape\fontsize{10.5}{11}\selectfont,fill=white,inner sep=1bp}]
+ \path[use as bounding box] (0,0) rectangle (458,264);
+ \node[panel] at (0,8) {(a)\quad Strategic dependency (SD)};
+ \draw[black!55,line width=.35bp] (181,8)--(458,8);
+ \node[actor] at (33,58) {Network\\operator};
+ \node[item] at (131,58) {Optical trial\\results};
+ \node[actor] at (229,58) {Adopter};
+ \node[item] at (327,58) {Security\\criteria};
+ \node[actor] at (425,58) {Security\\team};
+ % The D faces the provider. The dependency at left is mirror-imaged.
+ \foreach \x/\sense in {77.25/-1,184.75/-1,273.25/1,380.75/1}{
+  \begin{scope}[shift={(\x,58)},xscale=\sense]
+   \draw (-14.75,0)--(14.75,0);
+   \draw[fill=white] (-3,-4.3)--(-.6,-4.3) arc[start angle=90,end angle=-90,radius=4.3bp]--(-3,4.3)--cycle;
+  \end{scope}}
+ \node[panel] at (0,112) {(b)\quad Strategic rationale (SR) excerpt for the adopter};
+ \draw[black!55,line width=.35bp] (285,112)--(458,112);
+ % One goal refined by the two assessment tasks.
+ \draw (61,202) ellipse [x radius=58bp,y radius=25bp];
+ \node at (61,202) {Readiness\\assessed \textit{(Q02)}};
+ \draw[line width=1bp] (121,196)--(121,208);
+ \draw (121,202)--(145,202);
+ \draw (170,165)--(145,165)--(145,239)--(170,239);
+ \foreach \y in {165,239}{
+  \draw (170,\y)--++(10,-19)--++(98,0)--++(10,19)--++(-10,19)--++(-98,0)--cycle;}
+ \node at (229,165) {Assess optical\\performance \textit{(Q47)}};
+ \node at (229,239) {Review security\\properties \textit{(Q37)}};
+ % Quality contours and conditional contribution judgements from F01.
+ \def\hqiquality#1#2{%
+  \begin{scope}[shift={(401,#1)}]
+   \draw (-49,0) .. controls (-55,-13) and (-35,-22) .. (-23,-17)
+   .. controls (-10,-23) and (10,-23) .. (23,-17)
+   .. controls (35,-22) and (55,-13) .. (49,0)
+   .. controls (55,13) and (35,22) .. (23,17)
+   .. controls (10,23) and (-10,23) .. (-23,17)
+   .. controls (-35,22) and (-55,13) .. (-49,0)--cycle;
+   \node at (0,0) {#2};
+  \end{scope}}
+ \hqiquality{149}{Confidence\\in readiness}
+ \hqiquality{212}{Timely\\deployment}
+ \draw[link] (285.3,159.8)--(351.5,149) node[labeltext,pos=.48,above=2.5bp] {help};
+ \draw[link] (284,173)--(351.5,212) node[labeltext,pos=.43,below left=1.7bp] {hurt};
+ \node[font=\sffamily\itshape\fontsize{9.6}{11}\selectfont] at (401,251) {Trade-off F01};
+\end{tikzpicture}

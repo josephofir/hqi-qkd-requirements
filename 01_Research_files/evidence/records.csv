@@ -1,0 +1,49 @@
+record,archive_row,archive_label,archive_year,domain,score,in_window,appendix_e_label,appendix_e_year,priority,normalised_labels,recorded_years
+1,2,Applying QKD to Improve Next-generation Network Infrastructures,2019,Infrastructure,3,yes,Applying QKD to Improve Next-generation Network Infrastructures,2019,9,same,same
+2,5,Toward Quantum Secured Distributed Energy Resources,2022,Infrastructure,3,yes,Toward Quantum Secured Distributed Energy Resources,2022,9,same,same
+5,8,"Analysis, Design and Implementation of an End-to-End QKD Link",2020,Infrastructure,3,yes,"Analysis, Design and Implementation of an End-to-End QKD Link",2021,7,same,different
+6,11,How to Choose the Best QKD Network Technology,2021,Infrastructure,2,yes,How to Choose the Best QKD Network Technology,2021,8,same,same
+7,14,Experimental Validation of DV-QKD-Based Qline Architecture,2023,Infrastructure,3,yes,Experimental Validation of DV-QKD-Based Qline Architecture,2023,7,same,same
+8,17,Application and Development of QKD-Based Quantum Secure Communication,2023,Infrastructure,2,yes,Application and Development of QKD-based Secure Communication,2023,8,different,same
+9,20,Key Management Systems for Large-Scale QKD Networks,2023,Infrastructure,3,yes,Key Management Systems for Large-Scale QKD Networks,2023,8,same,same
+11,23,L2 Security—MACsec,2020,MACsec,2,yes,L2 Security—MACsec,2018,9,same,different
+12,26,MACsec – A Different Solution to Encrypt Network Traffic,2020,MACsec,1,yes,MACsec: A Different Solution to Encrypt Network Traffic,2020,8,same,same
+13,29,ISO/IEC 27001:2022 – Information Security Management Systems,2022,Standards,2,yes,Secure Communication and Quantum Key Distribution,2021,8,different,different
+14,32,Secure and Efficient Tunneling of MACsec for Modern Industrial Use Cases,2022,MACsec,3,yes,QKD over Software-Defined Networks,2022,8,different,same
+15,35,Security Considerations and Proposal for MACsec Key Establishment,2006,MACsec,1,earlier,Key Management in Quantum Networks,2019,7,different,different
+16,38,Sending-or-Not-Sending with Independent Lasers: Secure Twin-Field QKD Over 509 km,2019,QKD,3,yes,QKD and the Internet Backbone,2021,7,different,different
+17,41,Zigzag Approach to Higher Key Rate of SNS-TF QKD with Finite Key Effects,2019,QKD,2,yes,Quantum-Secure SDN Infrastructure,2020,9,different,different
+18,44,The Performance Analysis of MACsec in Different Network Environments,2024,MACsec,3,yes,Performance Analysis of MACsec in Network Environments,2020,8,different,different
+20,47,Using QKD in MACsec for Secure Ethernet Networks,2021,MACsec,3,yes,Using QKD in MACsec for Secure Ethernet,2021,9,different,same
+21,50,Leveraging Quantum Key Distribution for Securing MACsec Communications,2023,MACsec,3,yes,QKD-Integrated Secure IoT Architectures,2021,7,different,different
+22,53,Secure and Scalable Internet of Things Model Using Post-Quantum MACsec,2024,MACsec,3,yes,Quantum Blockchain and Authentication,2022,8,different,different
+24,56,Optimal Key Forwarding Strategy in QKD Behaviours,2024,QKD,2,yes,Quantum Ledger Infrastructure,2023,7,different,different
+25,59,Software-Defined Networking Orchestration for Interoperable Key Management of Quantum Key Distribution Networks,2023,SDN,3,yes,QKD Key Synchronization in Blockchain,2023,8,different,same
+26,62,Towards quantum‐secure software defined networks,2024,SDN,2,yes,Quantum-Secure SDN Overlay for Blockchain,2023,7,different,different
+27,65,Quantum-Key-Distribution (QKD) Networks Enabled by Software-Defined Networks (SDN),2019,SDN,2,yes,Quantum-Resistant Ledger Protocols,2020,5,different,different
+28,68,Monitoring and Physical-Layer Attack Mitigation in SDN-Controlled Quantum Key Distribution Networks,2019,SDN,3,yes,QKD Using Multi-Core Fiber,2022,6,different,different
+29,72,Secure Encryption System Based on Quantum Access Network,2023,QKD,3,yes,Quantum Access Networks,2023,8,different,same
+30,75,Enhancing the Cloud Security Using Side Channel Attack Free QKD with Entangled Fuzzy Logic,2022,Cloud,2,yes,Side-Channel Attack-Free QKD for Cloud,2022,9,different,same
+31,78,Quantum blockchain based on asymmetric quantum encryption and a stake vote consensus algorithm,2022,Blockchain,3,yes,Quantum-Enhanced Smart Contracts,2022,6,different,same
+32,82,A Hybrid Encryption Scheme for Quantum Secure Video Conferencing Combined with Blockchain,2022,Blockchain,3,yes,Post-Quantum Secure Cloud Storage,2022,5,different,same
+33,85,Quantum Blockchain with Blind Quantum Computation and Delegated Verification,2023,Blockchain,3,yes,Quantum Randomness and Blockchain,2023,7,different,same
+34,88,Advanced Blockchain-Enabled Deep Quantum Computing Model for Secured Machine-to-Machine Communication,2024,Blockchain,2,yes,Blockchain-Enabled Quantum Computing Framework,2023,5,different,different
+35,91,Quantum-Enhanced Blockchain and Digital Twin Integration for Enhanced Healthcare Data Security,2024,Blockchain,3,yes,Digital Twin Enhanced Quantum Blockchain,2023,6,different,different
+36,94,Decentralization Using Quantum Blockchain: A Theoretical Analysis,2022,Blockchain,1,yes,Decentralization Using Quantum Blockchain,2021,7,different,different
+37,97,A Quantum Blind Multi-Signature Method for the Industrial Blockchain,2021,Blockchain,2,yes,QKD for Interplanetary Data Integrity,2023,5,different,different
+38,100,Origami Store: UC-Secure Foldable Datachains for Threshold Ledger Consensus,2023,Blockchain,3,yes,Origami UC-Secure Foldable Datachains,2022,6,different,different
+39,103,Challenges and Solutions for Secure Key Management and Monitoring: Review of the Cerberis3 QKD System,2024,QKD,3,yes,Quantum Reputation Framework,2021,6,different,different
+40,106,Integrated distributed sensing and quantum communication networks,2024,QKD,3,yes,Secure Networking with QKD for Critical Infrastructure,2024,9,different,same
+41,109,Ultrafast quantum key distribution using fully parallelized quantum channels,2023,QKD,3,yes,Integrated QKD for Optical Backbone,2022,8,different,different
+42,110,"Generic Quantum Blockchain-Envisioned Security Framework for IoT Environment: Architecture, Security Benefits and Future Research",2024,Blockchain,1,yes,Quantum Blockchain for IoT Security,2021,7,different,different
+43,113,"Blockchain Technology: Security Issues, Healthcare Applications, Challenges and Future Trends",2023,Blockchain,1,yes,Quantum Communication over Optical Networks,2022,9,different,different
+44,116,The Quantum Governance Stack: Models of Governance for Quantum Information Technologies,2022,Governance,1,yes,Post-Quantum Strategies for Digital Infrastructure,2023,7,different,different
+45,118,Quantum Cryptography and U.S. Digital Security: A Comprehensive Review: Investigating the Potential of Quantum Technologies in Creating Unbreakable Encryption and Their Future in National Security,2024,QKD,1,yes,QKD-Enabled Secure Healthcare Systems,2024,8,different,same
+46,120,Efficient Quantum Digital Signatures without Symmetrization Step,2021,QKD,2,yes,QKD Over Fiber and SDN,2021,9,different,same
+47,123,Privacy-preserving Intelligent Resource Allocation for Federated Edge Learning in Quantum Internet2022,2022,QKD,2,yes,QKD for Defense Applications,2022,7,different,same
+48,127,Enabling Resilient Quantum-Secured Microgrids Through Software-Defined Networking,2022,SDN,3,yes,Quantum-Secured Microgrids,2023,9,different,different
+49,131,Quantum key distribution and security studies,2023,QKD,3,yes,Quantum Key Distribution and Security Studies,2023,7,same,same
+50,132,Countermeasure against Detector Blinding Attack with Secret Key Leakage Estimation,2025,QKD,3,yes,Quantum Readiness in Cloud Deployments,2024,9,different,different
+51,136,Quantum-secured blockchain,2018,Blockchain,3,earlier,QKD Deployment Challenges,2022,7,different,different
+53,139,A Secure Scheme Based on a Hybrid of Classical-Quantum Communications Protocols for Managing Classical Blockchains,2023,Blockchain,2,yes,Entropy-Driven Key Generation in Hybrid Systems,2024,6,different,different
+54,143,A Survey and Comparison of Post-quantum and Quantum Blockchains,2025,Blockchain,1,yes,A Survey and Comparison of Post-quantum and Quantum Blockchains,2023,3,same,different

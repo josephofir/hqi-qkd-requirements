@@ -1,0 +1,26 @@
+facet,class,label
+FR,KeyManagement,Key management
+FR,BlockchainIntegration,Blockchain integration
+FR,CloudIoTIntegration,Cloud and IoT integration
+FR,StakeholderCommunication,Stakeholder communication
+FR,SystemInteroperability,System interoperability
+QR,Security,Security
+QR,Privacy,Privacy
+QR,Resilience,Resilience
+QR,Compliance,Compliance
+QR,InteroperabilityQuality,Interoperability quality
+QR,Usability,Usability
+QR,QuantumThreatProtection,Quantum threat protection
+DC,PhysicalLayerDesign,Physical layer design
+DC,QuantumChannelParameters,Quantum channel parameters
+DC,DataIntegrityDesign,Data integrity design
+DC,KeyManagementSystemDesign,Key management system design
+DC,SystemArchitecture,System architecture
+DC,TrustModelArchitecture,Trust model architecture
+DC,IntegrationArchitecture,Integration architecture
+PR,Throughput,Throughput
+PR,Distance,Distance
+PR,SecureKeyRate,Secure key rate
+PR,Scalability,Scalability
+PR,ResourceUtilization,Resource utilisation
+PR,Latency,Latency

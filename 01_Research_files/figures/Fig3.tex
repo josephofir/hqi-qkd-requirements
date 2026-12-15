@@ -1,0 +1,29 @@
+% The solid graph corresponds to the result of Query 08. N06 is a proposal.
+\begin{tikzpicture}[x=1bp,y=-1bp,line width=.62bp,
+  every node/.style={inner sep=0pt,font=\sffamily\fontsize{10.2}{12}\selectfont,align=center},
+  question/.style={draw,minimum width=138bp,minimum height=35bp},
+  arrow/.style={-{Stealth[length=5.7bp,width=5.2bp]}},
+  relation/.style={font=\rmfamily\itshape\fontsize{10.5}{12}\selectfont}]
+  \path[use as bounding box] (0,0) rectangle (458,250);
+  \def\questionnode#1#2#3{%
+    \node[question] at (72,#1) {\textbf{#2}\\#3};
+    \draw[arrow] (141,#1)--(234.5,#1) node[relation,above=3bp,midway] {elicits};}
+  \def\topicnode#1#2#3#4{%
+    \draw (345,#1) ellipse [x radius=110.5bp,y radius=19.5bp];
+    \node at (345,#1) {#2 \textit{(#3)}\\{\ttfamily\fontsize{9.5}{11}\selectfont #4}};}
+  \questionnode{21}{Q10}{Key provisioning}
+  \questionnode{90}{Q31}{Outbound link protection}
+  \questionnode{228}{Q07}{Planning for resilience}
+  \topicnode{21}{Key management}{FR}{?function}
+  \topicnode{90}{Security}{QR}{?quality}
+  \topicnode{159}{Secure key rate}{PR}{?rate}
+  \topicnode{228}{Key management system design}{DC}{?design}
+  \draw[arrow] (345,40.5)--(345,70.5) node[relation,midway,right=6bp] {hasQuality};
+  \draw[{Stealth[length=5.7bp,width=5.2bp]}-{Stealth[length=5.7bp,width=5.2bp]}]
+       (345,109.5)--(345,139.5) node[relation,midway,right=6bp] {conflictsWith};
+  \draw[arrow] (345,208.5)--(345,178.5) node[relation,midway,right=6bp] {mitigates};
+  \node[question,dash pattern=on 3.2bp off 2.4bp] at (72,159)
+       {\textbf{N06} \textit{(proposed)}\\Minimum key rate};
+  \draw[arrow,dash pattern=on 3.2bp off 2.4bp] (141,159)--(234.5,159)
+       node[relation,above=3bp,midway] {would address};
+\end{tikzpicture}

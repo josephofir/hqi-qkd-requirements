@@ -1,0 +1,7 @@
+id,class,proposed_probe
+N01,Privacy,Which participants may access key service metadata and how long may they retain it?
+N02,Compliance,Which obligations govern the key service and what evidence demonstrates compliance with each obligation?
+N03,Usability,Which key management tasks must operators complete and how will you assess their usability?
+N04,QuantumChannelParameters,Which channel parameters and operating ranges must the proposed quantum link accommodate?
+N05,DataIntegrityDesign,Which integrity checks must the integration design apply to key identifiers and associated metadata?
+N06,SecureKeyRate,What minimum secure key rate must the link sustain under each specified operating condition?

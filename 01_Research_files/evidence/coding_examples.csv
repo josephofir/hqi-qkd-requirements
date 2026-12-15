@@ -1,0 +1,4 @@
+example,archive_id,topic,initial_codes,primary_theme,secondary_theme
+1,9,KMS communication interfaces for key management and software-defined control,"API-INTERFACE, SCALE-NETWORK, KMS-INTEGRATION, SDN-AGENT, STANDARDS-ALIGN",T1,
+2,21,Multi-vendor interoperability tests for MACsec key delivery,"MULTI-VENDOR, INTEROP-TESTS, SUCCESS-VALIDATION, COMMERCIAL-READY, STANDARDS-COMPLIANCE",T1,T2
+3,16,Key-rate performance over 509 km of optical fibre,"DISTANCE-RECORD, RATE-OPTIMIZATION, EXPERIMENTAL-PROOF, PERFORMANCE-BREAKTHROUGH, REPEATERLESS-ARCH",T3,T2

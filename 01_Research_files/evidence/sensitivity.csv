@@ -1,0 +1,27 @@
+scenario,code,original_count,original_denominator,removed_ids,retained_denominator,min_count,max_count,min_percent,max_percent
+archive years,T1,23,26,51,25,22,23,88.0,92.0
+first publication scenario,T1,23,26,51,25,22,23,88.0,92.0
+archive years,T2,22,26,51,25,21,22,84.0,88.0
+first publication scenario,T2,22,26,51,25,21,22,84.0,88.0
+archive years,T3,20,26,51,25,19,20,76.0,80.0
+first publication scenario,T3,20,26,51,25,19,20,76.0,80.0
+archive years,T4,18,26,51,25,17,18,68.0,72.0
+first publication scenario,T4,18,26,51,25,17,18,68.0,72.0
+archive years,T5,16,26,51,25,15,16,60.0,64.0
+first publication scenario,T5,16,26,51,25,15,16,60.0,64.0
+archive years,C1,23,48,15 51,46,21,23,45.7,50.0
+first publication scenario,C1,23,48,12 15 51,45,20,23,44.4,51.1
+archive years,C2,21,48,15 51,46,19,21,41.3,45.7
+first publication scenario,C2,21,48,12 15 51,45,18,21,40.0,46.7
+archive years,C3,19,48,15 51,46,17,19,37.0,41.3
+first publication scenario,C3,19,48,12 15 51,45,16,19,35.6,42.2
+archive years,C4,16,48,15 51,46,14,16,30.4,34.8
+first publication scenario,C4,16,48,12 15 51,45,13,16,28.9,35.6
+archive years,C5,14,48,15 51,46,12,14,26.1,30.4
+first publication scenario,C5,14,48,12 15 51,45,11,14,24.4,31.1
+archive years,C6,12,48,15 51,46,10,12,21.7,26.1
+first publication scenario,C6,12,48,12 15 51,45,9,12,20.0,26.7
+archive years,C7,9,48,15 51,46,7,9,15.2,19.6
+first publication scenario,C7,9,48,12 15 51,45,6,9,13.3,20.0
+archive years,C8,8,48,15 51,46,6,8,13.0,17.4
+first publication scenario,C8,8,48,12 15 51,45,5,8,11.1,17.8

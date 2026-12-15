@@ -1,0 +1,3 @@
+population,all_records,primary_records,follow_up_records,key_management_records,global_guides,global_min,global_max,global_omitting_all_key_management,application_guides,application_min,application_max,application_matching_all_key_management,application_omitting_all_key_management,guide_a_records,guide_a_key_management,guide_b_records,guide_b_key_management,same_role_pairs,pairs_with_unequal_primary_counts,max_absolute_primary_gap,pairs_separated_by_all_key_management_records
+coding_register,166,119,47,22,94,13,39,94,44,61,112,12,6,112,22,81,0,237,220,38,12
+complete_turn_matches,150,108,42,20,94,10,34,94,44,53,101,12,6,101,20,72,0,237,232,36,12

@@ -1,0 +1,3 @@
+-r requirements.txt
+pyshacl==0.40.2
+owlrl==7.6.2

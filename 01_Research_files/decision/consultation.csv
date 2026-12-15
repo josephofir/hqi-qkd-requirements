@@ -1,0 +1,4 @@
+option,required,budget,covered,retained,selected_questions,omitted_subclasses
+A,Q31,10,19,4,Q04 Q07 Q08 Q15 Q28 Q31 Q38 Q45 Q46 Q47,None
+B,Q31,9,18,4,Q04 Q07 Q08 Q15 Q31 Q38 Q45 Q46 Q47,ResourceUtilization
+C,Q31,9,19,1,Q04 Q07 Q15 Q27 Q28 Q31 Q42 Q46 Q47,None

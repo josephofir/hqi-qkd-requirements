@@ -1,0 +1,90 @@
+primary_id,annex_row,topic,final_cue,same_prompt_normalised,exact,all_tokens
+Q01,1!B3,IntegrationArchitecture,TLS or IPSec channels,0,1,1
+Q02,1!B4,Security,secure communication,1,1,1
+Q03,1!B5,IntegrationArchitecture,data exchange systems,0,1,1
+Q04,2!B2,StakeholderCommunication,communicate QKD technology limitations,0,1,1
+Q05,2!B3,StakeholderCommunication,stakeholder feedback,0,1,1
+Q06,2!B4,QuantumThreatProtection,post-quantum cryptography,0,1,1
+Q06,2!B4,KeyManagement,manual keying,0,1,1
+Q07,2!B5,KeyManagement,key management,0,1,1
+Q07,2!B5,Resilience,resilience,0,1,1
+Q07,2!B5,KeyManagementSystemDesign,implementing a QKD-based key management system,0,1,1
+Q08,2!B6,SystemArchitecture,control or management systems,0,1,1
+Q09,2!B7,IntegrationArchitecture,integrating QKD into existing Internet backbone systems,1,0,1
+Q10,2!B8,KeyManagement,key provisioning,0,1,1
+Q11,2!B9,BlockchainIntegration,distributed ledger (blockchain) infrastructures,0,0,0
+Q11,2!B9,IntegrationArchitecture,integration strategies,0,1,1
+Q12,2!B10,Security,confidentiality,0,1,1
+Q12,2!B10,BlockchainIntegration,smart contracts,0,1,1
+Q13,2!B11,SystemArchitecture,coordination protocols,0,1,1
+Q13,2!B11,Security,cryptographic guarantees,0,1,1
+Q14,2!B12,KeyManagement,key provisioning,0,1,1
+Q15,2!B13,IntegrationArchitecture,integrating QKD into existing control-plane or physical infrastructure,0,0,1
+Q15,2!B13,SystemInteroperability,existing control-plane,0,1,1
+Q16,2!B14,IntegrationArchitecture,adaptations were needed to integrate QKD,0,1,1
+Q16,2!B14,PhysicalLayerDesign,optical transport network,0,1,1
+Q17,2!B15,KeyManagement,key management,0,1,1
+Q17,2!B15,SystemArchitecture,topology configuration,0,1,1
+Q18,2!B16,Security,threat models,0,1,1
+Q19,2!B17,Resilience,resilience,0,1,1
+Q20,2!B18,BlockchainIntegration,blockchain systems,0,1,1
+Q20,2!B18,Security,identity authentication,0,1,1
+Q20,2!B18,KeyManagement,key exchange,0,1,1
+Q21,2!B19,BlockchainIntegration,blockchain-based timestamping,0,1,1
+Q21,2!B19,KeyManagement,key synchronization,0,1,1
+Q22,2!B20,BlockchainIntegration,blockchain overlays,0,1,1
+Q22,2!B20,IntegrationArchitecture,orchestration strategies,0,1,1
+Q23,2!B21,BlockchainIntegration,blockchain consensus,0,1,1
+Q24,2!B22,BlockchainIntegration,blockchain platforms,0,1,1
+Q24,2!B22,TrustModelArchitecture,trust model,0,1,1
+Q25,2!B23,BlockchainIntegration,blockchain governance,0,1,1
+Q25,2!B23,IntegrationArchitecture,integration patterns,0,1,1
+Q26,2!B24,BlockchainIntegration,blockchain-managed ecosystems,0,1,1
+Q26,2!B24,CloudIoTIntegration,IoT devices,0,1,1
+Q26,2!B24,Security,authenticating and securing,0,1,1
+Q27,2!B25,QuantumThreatProtection,post-quantum cryptography,0,1,1
+Q27,2!B25,BlockchainIntegration,quantum blockchain,0,1,1
+Q28,2!B26,CloudIoTIntegration,IoT devices,0,1,1
+Q28,2!B26,KeyManagement,distribute and manage QKD-derived keys,0,0,0
+Q28,2!B26,ResourceUtilization,"memory, compute constraints",0,0,0
+Q29,2!B27,CloudIoTIntegration,cloud-based services,0,0,0
+Q29,2!B27,Security,attack surfaces,0,1,1
+Q30,2!B28,CloudIoTIntegration,cloud storage,0,1,1
+Q30,2!B28,QuantumThreatProtection,post-quantum cryptography,0,0,0
+Q30,2!B28,Security,securing cloud storage,0,1,1
+Q31,2!B29,Security,secure outbound communications,0,0,0
+Q32,2!B30,Scalability,scaling,0,1,1
+Q32,2!B30,KeyManagement,managing cryptographic key distribution,0,0,0
+Q33,2!B31,Scalability,large-scale,0,1,1
+Q33,2!B31,KeyManagement,distributing and managing keys,0,1,1
+Q34,2!B32,Security,security posture,0,1,1
+Q34,2!B32,KeyManagement,key exchanges,0,0,0
+Q35,2!B33,Security,secure credential propagation,0,1,1
+Q36,2!B34,QuantumThreatProtection,post-quantum secure infrastructure,0,1,1
+Q37,2!B35,Security,security properties,0,1,1
+Q38,2!B36,CloudIoTIntegration,cloud infrastructure,0,1,0
+Q38,2!B36,QuantumThreatProtection,post-quantum security models,0,0,0
+Q38,2!B36,TrustModelArchitecture,zero-trust,0,1,1
+Q39,2!B37,SystemArchitecture,system design,0,1,1
+Q39,2!B37,TrustModelArchitecture,placement of trusted nodes,0,0,0
+Q40,2!B38,IntegrationArchitecture,incorporated QKD protocols,0,1,1
+Q40,2!B38,Security,security architecture,0,1,1
+Q41,2!B39,BlockchainIntegration,blockchain data flows,0,1,1
+Q41,2!B39,QuantumThreatProtection,PQC and QKD,0,1,1
+Q41,2!B39,IntegrationArchitecture,combine PQC and QKD mechanisms,0,1,1
+Q42,2!B40,Scalability,scalable QKD,0,1,1
+Q42,2!B40,SystemArchitecture,topological models,0,1,1
+Q42,2!B40,TrustModelArchitecture,trusted repeater chains,0,0,0
+Q43,2!B41,KeyManagement,key generation workflows,0,1,1
+Q43,2!B41,KeyManagementSystemDesign,hybrid cryptosystem design,0,0,0
+Q44,2!B42,KeyManagement,key provisioning,0,1,1
+Q44,2!B42,Throughput,throughput,0,0,0
+Q44,2!B42,Latency,latency,0,0,0
+Q45,2!B43,Scalability,scalability,0,1,1
+Q45,2!B43,PhysicalLayerDesign,multi-core fiber,0,0,0
+Q45,2!B43,BlockchainIntegration,blockchain networks,0,1,1
+Q46,2!B44,Latency,long-latency,0,1,1
+Q46,2!B44,Distance,deep-space communication links,0,1,1
+Q47,2!B45,PhysicalLayerDesign,optical infrastructure,0,1,1
+Q47,2!B45,InteroperabilityQuality,compatibility,0,1,1
+Q47,2!B45,Throughput,throughput,0,0,0

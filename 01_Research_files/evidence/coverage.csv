@@ -1,0 +1,49 @@
+row,facet,category,dimension,before,after
+1,Functional,Key management,Objectives,full,full
+1,Functional,Key management,Trade-offs,full,full
+1,Functional,Key management,RE stages,full,full
+2,Functional,Architecture design,Objectives,partial,full
+2,Functional,Architecture design,Trade-offs,minimal or absent,full
+2,Functional,Architecture design,RE stages,partial,full
+3,Functional,System interoperability,Objectives,minimal or absent,full
+3,Functional,System interoperability,Trade-offs,minimal or absent,full
+3,Functional,System interoperability,RE stages,minimal or absent,full
+4,Quality,Security,Objectives,full,full
+4,Quality,Security,Trade-offs,partial,full
+4,Quality,Security,RE stages,full,full
+5,Quality,Privacy,Objectives,full,full
+5,Quality,Privacy,Trade-offs,minimal or absent,full
+5,Quality,Privacy,RE stages,full,full
+6,Quality,Compliance,Objectives,partial,full
+6,Quality,Compliance,Trade-offs,minimal or absent,full
+6,Quality,Compliance,RE stages,partial,full
+7,Quality,Resilience,Objectives,partial,full
+7,Quality,Resilience,Trade-offs,minimal or absent,full
+7,Quality,Resilience,RE stages,partial,full
+8,Quality,Usability,Objectives,partial,full
+8,Quality,Usability,Trade-offs,minimal or absent,full
+8,Quality,Usability,RE stages,partial,full
+9,Quality,Quantum threat protection,Objectives,minimal or absent,partial
+9,Quality,Quantum threat protection,Trade-offs,minimal or absent,partial
+9,Quality,Quantum threat protection,RE stages,minimal or absent,full
+10,Quality,Resource efficiency,Objectives,partial,full
+10,Quality,Resource efficiency,Trade-offs,minimal or absent,full
+10,Quality,Resource efficiency,RE stages,partial,full
+11,Design,Data integrity,Objectives,full,full
+11,Design,Data integrity,Trade-offs,minimal or absent,full
+11,Design,Data integrity,RE stages,full,full
+12,Design,Quantum channel parameters,Objectives,partial,full
+12,Design,Quantum channel parameters,Trade-offs,minimal or absent,full
+12,Design,Quantum channel parameters,RE stages,partial,full
+13,Design,Cryptographic algorithms,Objectives,full,full
+13,Design,Cryptographic algorithms,Trade-offs,minimal or absent,full
+13,Design,Cryptographic algorithms,RE stages,full,full
+14,Performance,Latency,Objectives,full,full
+14,Performance,Latency,Trade-offs,minimal or absent,full
+14,Performance,Latency,RE stages,full,full
+15,Performance,Key generation rate (SKR),Objectives,full,full
+15,Performance,Key generation rate (SKR),Trade-offs,minimal or absent,full
+15,Performance,Key generation rate (SKR),RE stages,full,full
+16,Performance,QBER tolerance,Objectives,full,full
+16,Performance,QBER tolerance,Trade-offs,minimal or absent,full
+16,Performance,QBER tolerance,RE stages,full,full

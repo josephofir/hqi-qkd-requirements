@@ -1,0 +1,90 @@
+id,class,basis,cue,interpretation
+Q01,IntegrationArchitecture,context,TLS or IPSec channels,Potential integration targets
+Q02,Security,explicit,secure communication,Communications protection
+Q03,IntegrationArchitecture,context,data exchange systems,Target systems for adoption
+Q04,StakeholderCommunication,explicit,communicate QKD technology limitations,Communication of constraints
+Q05,StakeholderCommunication,explicit,stakeholder feedback,Stakeholder input
+Q06,QuantumThreatProtection,context,post-quantum cryptography,Choice of cryptographic protection
+Q06,KeyManagement,explicit,manual keying,Keying practice
+Q07,KeyManagement,explicit,key management,Key lifecycle
+Q07,Resilience,explicit,resilience,Continuity and recovery
+Q07,KeyManagementSystemDesign,explicit,implementing a QKD-based key management system,Key management implementation
+Q08,SystemArchitecture,context,control or management systems,Controller placement in the network
+Q09,IntegrationArchitecture,explicit,integrating QKD into existing Internet backbone systems,Backbone integration
+Q10,KeyManagement,explicit,key provisioning,Key supply
+Q11,BlockchainIntegration,explicit,distributed ledger (blockchain) infrastructures,Distributed ledger services
+Q11,IntegrationArchitecture,explicit,integration strategies,Service integration
+Q12,Security,explicit,confidentiality,Confidentiality of contracts
+Q12,BlockchainIntegration,context,smart contracts,Distributed contract context
+Q13,SystemArchitecture,context,coordination protocols,Architectural coordination
+Q13,Security,explicit,cryptographic guarantees,Protection requirements
+Q14,KeyManagement,explicit,key provisioning,Key supply
+Q15,IntegrationArchitecture,explicit,integrating QKD into existing control-plane or physical infrastructure,Infrastructure integration
+Q15,SystemInteroperability,context,existing control-plane,Coordination with existing control systems
+Q16,IntegrationArchitecture,explicit,adaptations were needed to integrate QKD,Integration adaptations
+Q16,PhysicalLayerDesign,context,optical transport network,Optical transport adaptations
+Q17,KeyManagement,explicit,key management,Key lifecycle
+Q17,SystemArchitecture,explicit,topology configuration,System topology
+Q18,Security,explicit,threat models,Threat identification
+Q19,Resilience,explicit,resilience,Continuity during reconfiguration
+Q20,BlockchainIntegration,explicit,blockchain systems,Distributed ledger services
+Q20,Security,explicit,identity authentication,Authentication requirements
+Q20,KeyManagement,explicit,key exchange,Key establishment
+Q21,BlockchainIntegration,explicit,blockchain-based timestamping,Ledger timestamping
+Q21,KeyManagement,explicit,key synchronization,Key synchronisation
+Q22,BlockchainIntegration,explicit,blockchain overlays,Overlay integration
+Q22,IntegrationArchitecture,explicit,orchestration strategies,Network orchestration
+Q23,BlockchainIntegration,explicit,blockchain consensus,Consensus mechanism
+Q24,BlockchainIntegration,explicit,blockchain platforms,Distributed ledger services
+Q24,TrustModelArchitecture,explicit,trust model,Trust assumptions
+Q25,BlockchainIntegration,explicit,blockchain governance,Ledger governance
+Q25,IntegrationArchitecture,explicit,integration patterns,Architecture patterns
+Q26,BlockchainIntegration,explicit,blockchain-managed ecosystems,Ledger management
+Q26,CloudIoTIntegration,explicit,IoT devices,Device integration
+Q26,Security,explicit,authenticating and securing,Device authentication
+Q27,QuantumThreatProtection,context,post-quantum cryptography,Choice of cryptographic protection
+Q27,BlockchainIntegration,explicit,quantum blockchain,Distributed ledger services
+Q28,CloudIoTIntegration,explicit,IoT devices,Device integration
+Q28,KeyManagement,explicit,distribute and manage QKD-derived keys,Key distribution
+Q28,ResourceUtilization,explicit,"memory, compute constraints",Device resources
+Q29,CloudIoTIntegration,explicit,cloud-based services,Cloud services
+Q29,Security,explicit,attack surfaces,Attack surface assessment
+Q30,CloudIoTIntegration,explicit,cloud storage,Storage services
+Q30,QuantumThreatProtection,context,post-quantum cryptography,Choice of cryptographic protection
+Q30,Security,explicit,securing cloud storage,Storage protection
+Q31,Security,explicit,secure outbound communications,Link protection
+Q32,Scalability,explicit,scaling,Distribution at scale
+Q32,KeyManagement,explicit,managing cryptographic key distribution,Key distribution
+Q33,Scalability,explicit,large-scale,Distribution at scale
+Q33,KeyManagement,explicit,distributing and managing keys,Key distribution
+Q34,Security,explicit,security posture,Enterprise network protection
+Q34,KeyManagement,explicit,key exchanges,Key establishment
+Q35,Security,explicit,secure credential propagation,Identity and access protection
+Q36,QuantumThreatProtection,explicit,post-quantum secure infrastructure,Post-quantum protection
+Q37,Security,explicit,security properties,Security assessment
+Q38,CloudIoTIntegration,explicit,cloud infrastructure,Cloud services
+Q38,QuantumThreatProtection,explicit,post-quantum security models,Post-quantum protection
+Q38,TrustModelArchitecture,explicit,zero-trust,Trust assumptions
+Q39,SystemArchitecture,explicit,system design,System topology
+Q39,TrustModelArchitecture,explicit,placement of trusted nodes,Trust boundary placement
+Q40,IntegrationArchitecture,explicit,incorporated QKD protocols,Protocol integration
+Q40,Security,explicit,security architecture,Protection architecture
+Q41,BlockchainIntegration,explicit,blockchain data flows,Distributed ledger services
+Q41,QuantumThreatProtection,context,PQC and QKD,Choice of cryptographic protection
+Q41,IntegrationArchitecture,explicit,combine PQC and QKD mechanisms,Hybrid integration
+Q42,Scalability,explicit,scalable QKD,Multi-site scaling
+Q42,SystemArchitecture,explicit,topological models,System topology
+Q42,TrustModelArchitecture,explicit,trusted repeater chains,Trust assumptions
+Q43,KeyManagement,explicit,key generation workflows,Key generation process
+Q43,KeyManagementSystemDesign,context,hybrid cryptosystem design,Architecture of key generation
+Q44,KeyManagement,explicit,key provisioning,Key supply
+Q44,Throughput,explicit,throughput,Transfer rate
+Q44,Latency,explicit,latency,Transfer delay
+Q45,Scalability,explicit,scalability,Fibre network scaling
+Q45,PhysicalLayerDesign,explicit,multi-core fiber,Transmission medium
+Q45,BlockchainIntegration,context,blockchain networks,Potential ledger deployment
+Q46,Latency,explicit,long-latency,Transfer delay
+Q46,Distance,context,deep-space communication links,Extended reach
+Q47,PhysicalLayerDesign,explicit,optical infrastructure,Transmission medium
+Q47,InteroperabilityQuality,explicit,compatibility,Compatibility with installed equipment
+Q47,Throughput,explicit,throughput,Transfer rate

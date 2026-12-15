@@ -1,0 +1,49 @@
+archive_id,comparison,reference_url,qualification
+1,title lookup,https://doi.org/10.1109/EuCNC.2019.8802060,
+2,label variant,https://doi.org/10.3390/en15030714,Full title includes a subtitle on PQC and QKD
+5,title lookup,https://doi.org/10.1007/978-94-024-2021-0_6,
+6,label variant,https://doi.org/10.1117/12.2599218,Longer title on three satellite scenarios
+7,label variant,https://doi.org/10.1049/icp.2023.2351,Longer title on the Berlin OpenQKD testbed
+8,title lookup,https://doi.org/10.3390/e25040627,
+9,label variant,https://doi.org/10.1145/3600160.3605050,Expanded QKD abbreviation
+11,asset comparison,https://www.keysight.com/zz/en/assets/3121-1137/application-notes/Keysight-MACsec-Test-Suite.pdf,"Product-level comparison based on the Keysight title only"
+12,title lookup,https://developers.redhat.com/blog/2016/10/14/macsec-a-different-solution-to-encrypt-network-traffic,"Red Hat article dated 2016 and updated in 2024, archived year 2020"
+13,title lookup,https://www.iso.org/standard/27001,"ISO standard, official overview"
+14,title lookup,https://arxiv.org/abs/2205.12748,"Preprint record, 2022"
+15,title lookup,https://grouper.ieee.org/groups/802/1/files/public/docs2006/af-weis-key-management-lks-051506.pdf,"IEEE working group contribution, 2006"
+16,label variant,https://doi.org/10.1103/PhysRevLett.124.070501,"Expanded QKD abbreviation, 2020 journal publication"
+17,label variant,https://doi.org/10.1088/1367-2630/ab81b7,"Expanded abbreviations, 2020 journal publication"
+18,title lookup,https://doi.org/10.14293/PR2199.000736.v1,"Electronic preprint, 2024"
+20,title lookup,https://doi.org/10.1049/qtc2.12006,
+21,title lookup,https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202302271682567949,JST bibliographic record
+22,title lookup,https://doi.org/10.3390/app14104215,
+24,title lookup,https://doi.org/10.1038/s41598-024-64994-6,
+25,title lookup,https://doi.org/10.3390/e25060943,
+26,title lookup,https://doi.org/10.1049/qtc2.12073,"Online publication in 2023, issue in 2024"
+27,title lookup,https://doi.org/10.3390/app9102081,
+28,title lookup,https://doi.org/10.1364/JOCN.11.00A209,
+29,title lookup,https://doi.org/10.1117/12.3056766,"SPIE publication in 2025, eight users and QNSC in abstract"
+30,title lookup,https://doi.org/10.3233/JIFS-220398,
+31,title lookup,https://doi.org/10.1038/s41598-022-12412-0,
+32,title lookup,https://doi.org/10.3390/math10173037,
+33,excerpt comparison,https://doi.org/10.1038/s41598-023-32701-6,"Quantum-resistance in blockchain networks, LACChain and Falcon-512 excerpt, archive title differs"
+34,title lookup,https://doi.org/10.21203/rs.3.rs-5165842/v1,Research Square preprint
+35,title lookup,https://doi.org/10.21203/rs.3.rs-4707183/v1,Research Square preprint indexed in secondary sources
+36,title lookup,https://doi.org/10.1109/TQE.2022.3207111,
+37,title lookup,https://doi.org/10.3390/e23111520,
+38,excerpt comparison,https://doi.org/10.1109/ACCESS.2021.3085413,"Origami Store for the Quantum Era, O-store and signature comparison, archive subtitle differs"
+39,label variant,https://doi.org/10.3390/quantum6030027,Expanded QKD abbreviation
+40,title lookup,https://doi.org/10.34133/research.0416,
+41,title lookup,https://doi.org/10.1364/OE.469053,
+42,title lookup,https://doi.org/10.1109/OJCS.2024.3397307,
+43,title lookup,https://doi.org/10.3390/electronics12030546,
+44,title lookup,https://doi.org/10.1007/s44206-022-00019-x,
+45,title lookup,https://doi.org/10.51594/csitrj.v5i2.790,
+46,title lookup,https://doi.org/10.1364/OE.420667,
+47,label variant,https://doi.org/10.1109/JSTSP.2022.3224591,"Title matched after removing appended year digits, 2023 issue"
+48,title lookup,https://doi.org/10.1109/TQE.2022.3216530,
+49,title lookup,https://www.proceedings.com/content/070/070432webtoc.pdf#page=6,"2023 conference contents, page 158"
+50,title lookup,https://arxiv.org/abs/2505.12974,"Preprint record, 2025"
+51,title lookup,https://doi.org/10.1088/2058-9565/aabc6b,"IOP article, 2018"
+53,title lookup,https://doi.org/10.3390/e25050811,
+54,title lookup,https://doi.org/10.1109/COMST.2023.3325761,"First publication in 2023, issue in 2024"

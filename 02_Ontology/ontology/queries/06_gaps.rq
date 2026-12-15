@@ -1,0 +1,12 @@
+PREFIX hqi: <http://example.org/hqi#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?category WHERE {
+  ?category rdfs:subClassOf/rdfs:subClassOf hqi:Requirement .
+  FILTER NOT EXISTS {
+    ?question a hqi:PrimaryPrompt ;
+              hqi:elicits ?topic .
+    ?topic a ?category .
+  }
+}
+ORDER BY ?category

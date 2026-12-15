@@ -1,0 +1,67 @@
+% The figure validation script checks the 25 leaf rows against the link inventory.
+% Each row gives y, subclass, explicit links, contextual links and a proposed probe.
+\begin{tikzpicture}[x=1bp,y=-1bp,line width=.55bp,
+  every node/.style={font=\sffamily\fontsize{9.75}{11.3}\selectfont,inner sep=0pt,align=center},
+  spine/.style={draw=black!80,line width=.54bp},
+  edge/.style={spine,-{Triangle[open,length=5.5bp,width=6bp]}},
+  facet/.style={draw,rectangle,minimum width=83bp,minimum height=42bp,fill=white},
+  smallnumber/.style={font=\sffamily\fontsize{9.1}{10.6}\selectfont}]
+  \path[use as bounding box] (0,0) rectangle (458,428);
+  \draw[line width=.7bp] (1,1)--(457,1);
+  \node[anchor=west] at (3,13){\textbf{Class hierarchy}};
+  \node[anchor=west] at (151,13){\textbf{Subclass}};
+  \fill (302,10) rectangle (315,16);
+  \node[anchor=west] at (319,13){Explicit};
+  \fill[black!35] (357,10) rectangle (370,16);
+  \node[anchor=west] at (374,13){Contextual};
+  \node at (441,13) {\textbf{Probe}};
+  \draw (1,25)--(457,25);
+  \foreach \y in {108,218,328}{\draw[black!40,line width=.37bp] (47,\y)--(457,\y);}
+  \node[draw,rotate=90,minimum width=87bp,minimum height=21bp] at (12,218) {\bfseries Requirement};
+  \draw[edge] (35,218)--(22.5,218);
+  \draw[spine] (35,67)--(35,378);
+  \def\branch#1#2#3#4#5{%
+    \draw[spine] (35,#1)--(47,#1);
+    \node[facet] at (88.5,#1) {#2\\[-.3pt]\textit{#3}};
+    \draw[edge] (141,#1)--(130,#1);
+    \draw[spine] (141,#4)--(141,#5);
+  }
+  \branch{67}{Functional\\requirement}{FR}{37}{97}
+  \branch{163}{Quality\\requirement}{QR}{118}{208}
+  \branch{273}{Design\\constraint}{DC}{228}{318}
+  \branch{378}{Performance\\requirement}{PR}{340.5}{415.5}
+  \def\hqirow#1#2#3#4#5{%
+    \draw[spine] (141,#1)--(147,#1);
+    \node[anchor=west] at (151,#1){#2};
+    \ifnum#3>0\fill (302,{#1-3}) rectangle ({302+8*#3},{#1+3});\fi
+    \ifnum#4>0\fill[black!35] ({302+8*#3},{#1-3}) rectangle ({302+8*(#3+#4)},{#1+3});\fi
+    \node[smallnumber,anchor=west] at ({306+8*(#3+#4)},#1)
+         {\ifnum#4=0 #3\else #3\,{+}\,#4\fi};
+    \node[smallnumber] at (441,#1){#5};}
+  \hqirow{37}{Key management}{13}{0}{}
+  \hqirow{52}{Blockchain integration}{10}{2}{}
+  \hqirow{67}{Cloud and IoT integration}{5}{0}{}
+  \hqirow{82}{Stakeholder communication}{2}{0}{}
+  \hqirow{97}{System interoperability}{0}{1}{}
+  \hqirow{118}{Security}{13}{0}{}
+  \hqirow{133}{Privacy}{0}{0}{N01}
+  \hqirow{148}{Resilience}{2}{0}{}
+  \hqirow{163}{Compliance}{0}{0}{N02}
+  \hqirow{178}{Interoperability quality}{1}{0}{}
+  \hqirow{193}{Usability}{0}{0}{N03}
+  \hqirow{208}{Quantum threat protection}{2}{4}{}
+  \hqirow{228}{Physical layer design}{2}{1}{}
+  \hqirow{243}{Quantum channel parameters}{0}{0}{N04}
+  \hqirow{258}{Data integrity design}{0}{0}{N05}
+  \hqirow{273}{Key management system design}{1}{1}{}
+  \hqirow{288}{System architecture}{3}{2}{}
+  \hqirow{303}{Trust model architecture}{4}{0}{}
+  \hqirow{318}{Integration architecture}{8}{2}{}
+  \hqirow{340.5}{Throughput}{2}{0}{}
+  \hqirow{355.5}{Distance}{0}{1}{}
+  \hqirow{370.5}{Secure key rate}{0}{0}{N06}
+  \hqirow{385.5}{Scalability}{4}{0}{}
+  \hqirow{400.5}{Resource utilisation}{1}{0}{}
+  \hqirow{415.5}{Latency}{2}{0}{}
+  \draw[line width=.7bp] (1,427) -- (457,427);
+\end{tikzpicture}

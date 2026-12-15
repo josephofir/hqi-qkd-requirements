@@ -1,0 +1,11 @@
+PREFIX hqi: <http://example.org/hqi#>
+
+SELECT ?function ?quality ?rate ?design WHERE {
+  hqi:Q10 hqi:elicits ?function .
+  ?function hqi:hasQuality ?quality .
+  hqi:Q31 hqi:elicits ?quality .
+  ?quality (hqi:conflictsWith|^hqi:conflictsWith) ?rate .
+  ?design hqi:mitigates ?rate .
+  hqi:Q07 hqi:elicits ?design .
+}
+ORDER BY ?design

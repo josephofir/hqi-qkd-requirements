@@ -1,0 +1,8 @@
+from,relation,to,source,interpretation
+SecureKeyRate,conflictsWith,Security,Submitted Figures 7 and 8 and Appendix H,Potential tension between required secret key supply and the conditions of the security argument
+SystemInteroperability,conflictsWith,IntegrationArchitecture,Submitted Figures 7 and 8,Possible incompatibility between required system interactions and available architectural interfaces
+QuantumChannelParameters,mitigates,SecureKeyRate,Submitted Appendix H,Channel budget review when assessing a shortfall in usable key supply
+KeyManagementSystemDesign,mitigates,SecureKeyRate,Submitted Appendix H,Buffering options for transient shortages in usable keys at the consumer
+TrustModelArchitecture,mitigates,SecureKeyRate,Submitted Appendix H via trusted node assumptions,Trust boundaries for potential relay arrangements subject to separate approval
+InteroperabilityQuality,supports,SystemInteroperability,Submitted Appendix H,Compatibility criteria supporting the required interaction between systems
+KeyManagement,hasQuality,Security,Revision example applying the submitted facet relation,Required protection of key provisioning
